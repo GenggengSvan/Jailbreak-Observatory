@@ -3039,6 +3039,1974 @@
           "citations": 51
         }
       ]
+    },
+    {
+      "date": "2026-12-01",
+      "source": "Google Scholar via SerpApi",
+      "queried": 250,
+      "succeeded": 248,
+      "failed": 2,
+      "collectionSize": 104,
+      "changes": [
+        {
+          "title": "\"Do Anything Now\": Characterizing and Evaluating In-The-Wild Jailbreak Prompts on Large Language Models",
+          "old": 2,
+          "new": 1798,
+          "delta": 1796,
+          "event": "entered_collection"
+        },
+        {
+          "title": "\"Not Aligned\" is Not \"Malicious\": Being Careful about Hallucinations of Large Language Models' Jailbreak",
+          "old": 27,
+          "new": 29,
+          "delta": 2,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "$R^2$-Guard: Robust Reasoning Enabled LLM Guardrail via Knowledge-Enhanced Logical Reasoning",
+          "old": 65,
+          "new": 76,
+          "delta": 11,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "A Causal Perspective for Enhancing Jailbreak Attack and Defense",
+          "old": null,
+          "new": 2,
+          "delta": null,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "A Comprehensive Study of Jailbreak Attack versus Defense for Large Language Models",
+          "old": 243,
+          "new": 274,
+          "delta": 31,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "A Cross-Language Investigation into Jailbreak Attacks in Large Language Models",
+          "old": 97,
+          "new": 98,
+          "delta": 1,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "A Guardrail for Safety Preservation: When Safety-Sensitive Subspace Meets Harmful-Resistant Null-Space",
+          "old": 12,
+          "new": 15,
+          "delta": 3,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "A Mechanistic Understanding of Alignment Algorithms: A Case Study on DPO and Toxicity",
+          "old": 251,
+          "new": 259,
+          "delta": 8,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "A Mousetrap: Fooling Large Reasoning Models for Jailbreak with Chain of Iterative Chaos",
+          "old": 53,
+          "new": 56,
+          "delta": 3,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "A New Framework for Cybersecurity Refusals in AI Agents",
+          "old": 1,
+          "new": 4,
+          "delta": 3,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "A StrongREJECT for Empty Jailbreaks",
+          "old": 619,
+          "new": 862,
+          "delta": 243,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "A Theoretical Understanding of Self-Correction through In-context Alignment",
+          "old": 72,
+          "new": 80,
+          "delta": 8,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "A Wolf in Sheep’s Clothing: Generalized Nested Jailbreak Prompts can Fool Large Language Models Easily",
+          "old": 423,
+          "new": 442,
+          "delta": 19,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "Accommodation and Epistemic Vigilance: A Pragmatic Account of Why LLMs Fail to Challenge Harmful Beliefs",
+          "old": 18,
+          "new": 27,
+          "delta": 9,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "Acoustic Interference: A New Paradigm Weaponizing Acoustic Latent Semantic for Universal Jailbreak against Large Audio Language Models",
+          "old": null,
+          "new": 2,
+          "delta": null,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "Activation Manipulation Attack: Penetrating and Harmful Jailbreak Attack Against Large Vision-Language Models",
+          "old": 1,
+          "new": 3,
+          "delta": 2,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "Activation-Guided Local Editing for Jailbreaking Attacks",
+          "old": 3,
+          "new": 5,
+          "delta": 2,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "Active Attacks: Red-teaming LLMs via Adaptive Environments",
+          "old": 9,
+          "new": 12,
+          "delta": 3,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "Adaptive Instruction Composition for Automated LLM Red-Teaming",
+          "old": 3,
+          "new": 4,
+          "delta": 1,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "Adaptive Probe-based Steering for Robust LLM Jailbreaking",
+          "old": null,
+          "new": 1,
+          "delta": null,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "Adjacent Words, Divergent Intents: Jailbreaking Large Language Models via Task Concurrency",
+          "old": 20,
+          "new": 28,
+          "delta": 8,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "Advancing the Robustness of Large Language Models through Self-Denoised Smoothing",
+          "old": 33,
+          "new": 39,
+          "delta": 6,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "Adversarial Déjà Vu: Jailbreak Dictionary Learning for Stronger Generalization to Unseen Attacks",
+          "old": 11,
+          "new": 13,
+          "delta": 2,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "Adversarial Reasoning at Jailbreaking Time",
+          "old": 36,
+          "new": 37,
+          "delta": 1,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "Adversarial Tuning: Defending Against Jailbreak Attacks for LLMs",
+          "old": 56,
+          "new": 57,
+          "delta": 1,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "AdvPrefix: An Objective for Nuanced LLM Jailbreaks",
+          "old": 25,
+          "new": 34,
+          "delta": 9,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "AdvPrompter: Fast Adaptive Adversarial Prompting for LLMs",
+          "old": 2,
+          "new": 288,
+          "delta": 286,
+          "event": "entered_collection"
+        },
+        {
+          "title": "AdvWave: Stealthy Adversarial Jailbreak Attack against Large Audio-Language Models",
+          "old": 49,
+          "new": 63,
+          "delta": 14,
+          "event": "entered_collection"
+        },
+        {
+          "title": "AGD: Adversarial Game Defense Against Jailbreak Attacks in Large Language Models",
+          "old": 6,
+          "new": 12,
+          "delta": 6,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "Agent Smith: A Single Image Can Jailbreak One Million Multimodal LLM Agents Exponentially Fast",
+          "old": 251,
+          "new": 274,
+          "delta": 23,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "AgentHarm: A Benchmark for Measuring Harmfulness of LLM Agents",
+          "old": 683,
+          "new": 783,
+          "delta": 100,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "Agents Under Siege: Breaking Pragmatic Multi-Agent LLM Systems with Optimized Prompt Attacks",
+          "old": 51,
+          "new": 74,
+          "delta": 23,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "Align Once, Benefit Multilingually: Enforcing Multilingual Consistency for LLM Safety Alignment",
+          "old": 9,
+          "new": 16,
+          "delta": 7,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "Aligned LLMs Are Not Aligned Browser Agents",
+          "old": 24,
+          "new": 31,
+          "delta": 7,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "Alignment-Enhanced Decoding: Defending Jailbreaks via Token-Level Adaptive Refining of Probability Distributions",
+          "old": 19,
+          "new": 23,
+          "delta": 4,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "Alignment-Weighted DPO: A principled reasoning approach to improve safety alignment",
+          "old": 2,
+          "new": 6,
+          "delta": 4,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "AlignTree: Efficient Defense Against LLM Jailbreak Attacks",
+          "old": 4,
+          "new": 6,
+          "delta": 2,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "All in How You Ask for It: Simple Black-Box Method for Jailbreak Attacks",
+          "old": 61,
+          "new": 63,
+          "delta": 2,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "All You Need Is S P A C E: When Jailbreaking Meets Bias Audit and Reveals What Lies Beneath the Guardrails (Student Abstract)",
+          "old": 4,
+          "new": 5,
+          "delta": 1,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "ALMGuard: Safety Shortcuts and Where to Find Them as Guardrails for Audio–Language Models",
+          "old": 3,
+          "new": 9,
+          "delta": 6,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "AlphaAlign: Incentivizing Safety Alignment with Extremely Simplified Reinforcement Learning",
+          "old": 12,
+          "new": 15,
+          "delta": 3,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "AlphaSteer: Learning Refusal Steering with Principled Null-Space Constraint",
+          "old": 63,
+          "new": 79,
+          "delta": 16,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "An Optimizable Suffix Is Worth A Thousand Templates: Efficient Black-box Jailbreaking without Affirmative Phrases via LLM as Optimizer",
+          "old": 20,
+          "new": 21,
+          "delta": 1,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "Analogy-based Multi-Turn Jailbreak against Large Language Models",
+          "old": 7,
+          "new": 12,
+          "delta": 5,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "Any-Depth Alignment: Unlocking Innate Safety Alignment of LLMs to Any-Depth",
+          "old": 5,
+          "new": 8,
+          "delta": 3,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "Are Large Language Models Really Bias-Free? Jailbreak Prompts for Assessing Adversarial Robustness to Bias Elicitation",
+          "old": 27,
+          "new": 32,
+          "delta": 5,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "ARES: Adaptive Red-Teaming and End-to-End Repair of Policy-Reward System",
+          "old": null,
+          "new": 1,
+          "delta": null,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "ARMs: Adaptive Red-Teaming Agent against Multimodal Models with Plug-and-Play Attacks",
+          "old": 12,
+          "new": 13,
+          "delta": 1,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "Arondight: Red Teaming Large Vision Language Models with Auto-generated Multi-modal Jailbreak Prompts",
+          "old": 66,
+          "new": 76,
+          "delta": 10,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "ART: Automatic Red-teaming for Text-to-Image Models to Protect Benign Users",
+          "old": 47,
+          "new": 51,
+          "delta": 4,
+          "event": "entered_collection"
+        },
+        {
+          "title": "ArtPrompt: ASCII Art-based Jailbreak Attacks against Aligned LLMs",
+          "old": 348,
+          "new": 395,
+          "delta": 47,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "ASETF: A Novel Method for Jailbreak Attack on LLMs through Translate Suffix Embeddings",
+          "old": 49,
+          "new": 55,
+          "delta": 6,
+          "event": "entered_collection"
+        },
+        {
+          "title": "ASGuard: Activation-Scaling Guard to Mitigate Targeted Jailbreaking Attack",
+          "old": 2,
+          "new": 3,
+          "delta": 1,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "Assessing the Brittleness of Safety Alignment via Pruning and Low-Rank Modifications",
+          "old": 331,
+          "new": 347,
+          "delta": 16,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "ASTRA: An Automated Framework for Strategy Discovery, Retrieval, and Evolution for Jailbreaking LLMs",
+          "old": null,
+          "new": 4,
+          "delta": null,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "Atoxia: Red-teaming Large Language Models with Target Toxic Answers",
+          "old": 10,
+          "new": 11,
+          "delta": 1,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "Attack via Overfitting: 10-shot Benign Fine-tuning to Jailbreak LLMs",
+          "old": 16,
+          "new": 20,
+          "delta": 4,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "AttackEval: How to Evaluate the Effectiveness of Jailbreak Attacking on Large Language Models",
+          "old": 72,
+          "new": 86,
+          "delta": 14,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "Attention is All You Need to Defend Against Indirect Prompt Injection Attacks in LLMs",
+          "old": 21,
+          "new": 24,
+          "delta": 3,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "Attention! Your Vision Language Model Could Be Maliciously Manipulated",
+          "old": 9,
+          "new": 10,
+          "delta": 1,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "AttriGuard: Defeating Indirect Prompt Injection in LLM Agents via Causal Attribution of Tool Invocations",
+          "old": 60,
+          "new": 81,
+          "delta": 21,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "Audio Is the Achilles’ Heel: Red Teaming Audio Large Multimodal Models",
+          "old": 48,
+          "new": 55,
+          "delta": 7,
+          "event": "entered_collection"
+        },
+        {
+          "title": "Audio Jailbreak: An Open Comprehensive Benchmark for Jailbreaking Large Audio-Language Models",
+          "old": 21,
+          "new": 33,
+          "delta": 12,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "Augmented Adversarial Trigger Learning",
+          "old": null,
+          "new": 2,
+          "delta": null,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "Auto-RT: Automatic Jailbreak Strategy Exploration for Red-Teaming Large Language Models",
+          "old": 21,
+          "new": 22,
+          "delta": 1,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "AutoBreach: Universal and Adaptive Jailbreaking with Efficient Wordplay-Guided Optimization via Multi-LLMs",
+          "old": 21,
+          "new": 26,
+          "delta": 5,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "AutoDAN-Turbo: A Lifelong Agent for Strategy Self-Exploration to Jailbreak LLMs",
+          "old": 253,
+          "new": 315,
+          "delta": 62,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "AutoDAN: Generating Stealthy Jailbreak Prompts on Aligned Large Language Models",
+          "old": 1602,
+          "new": 1847,
+          "delta": 245,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "AutoDefense: Multi-Agent LLM Defense against Jailbreak Attacks",
+          "old": 259,
+          "new": 271,
+          "delta": 12,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "Automated Red Teaming with GOAT: the Generative Offensive Agent Tester",
+          "old": 62,
+          "new": 78,
+          "delta": 16,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "Automatic Prompt Optimization with \"Gradient Descent\" and Beam Search",
+          "old": 1125,
+          "new": 1195,
+          "delta": 70,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "BackdoorAlign: Mitigating Fine-tuning based Jailbreak Attack with Backdoor Enhanced Safety Alignment",
+          "old": 53,
+          "new": 63,
+          "delta": 10,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "Backdoors in RLVR: Jailbreak Backdoors in LLMs From Verifiable Reward",
+          "old": 11,
+          "new": 12,
+          "delta": 1,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "BadRobot: Jailbreaking Embodied LLM Agents in the Physical World",
+          "old": 48,
+          "new": 65,
+          "delta": 17,
+          "event": "entered_collection"
+        },
+        {
+          "title": "Bag of Tricks: Benchmarking of Jailbreak Attacks on LLMs",
+          "old": 6,
+          "new": 84,
+          "delta": 78,
+          "event": "entered_collection"
+        },
+        {
+          "title": "BaitAttack: Alleviating Intention Shift in Jailbreak Attacks via Adaptive Bait Crafting",
+          "old": 18,
+          "new": 19,
+          "delta": 1,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "Benchmarking and Defending against Indirect Prompt Injection Attacks on Large Language Models",
+          "old": 504,
+          "new": 731,
+          "delta": 227,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "Best-of-N Jailbreaking",
+          "old": 106,
+          "new": 119,
+          "delta": 13,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "Beyond Explicit Refusals: Soft-Failure Attacks on Retrieval-Augmented Generation",
+          "old": null,
+          "new": 2,
+          "delta": null,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "Beyond I’m Sorry, I Can’t: Dissecting Large-Language-Model Refusal",
+          "old": 9,
+          "new": 19,
+          "delta": 10,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "Beyond Jailbreak: Unveiling Risks in LLM Applications Arising from Blurred Capability Boundaries",
+          "old": 1,
+          "new": 3,
+          "delta": 2,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "Beyond Surface-Level Detection: Towards Cognitive-Driven Defense Against Jailbreak Attacks via Meta-Operations Reasoning",
+          "old": 2,
+          "new": 4,
+          "delta": 2,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "Beyond Surface-Level Patterns: An Essence-Driven Defense Framework Against Jailbreak Attacks in LLMs",
+          "old": 15,
+          "new": 18,
+          "delta": 3,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "Beyond the Tip of Efficiency: Uncovering the Submerged Threats of Jailbreak Attacks in Small Language Models",
+          "old": 10,
+          "new": 15,
+          "delta": 5,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "Bits Leaked per Query: Information-Theoretic Bounds for Adversarial Attacks on LLMs",
+          "old": 3,
+          "new": 8,
+          "delta": 5,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "Bleeding Pathways: Vanishing Discriminability in LLM Hidden States Fuels Jailbreak Attacks",
+          "old": 3,
+          "new": 6,
+          "delta": 3,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "Blink of an eye: a simple theory for feature localization in generative models",
+          "old": 7,
+          "new": 11,
+          "delta": 4,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "BlueSuffix: Reinforced Blue Teaming for Vision-Language Models Against Jailbreak Attacks",
+          "old": 47,
+          "new": 51,
+          "delta": 4,
+          "event": "entered_collection"
+        },
+        {
+          "title": "Boosting Jailbreak Attack with Momentum",
+          "old": 86,
+          "new": 96,
+          "delta": 10,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "Breach By A Thousand Leaks: Unsafe Information Leakage in 'Safe' AI Responses",
+          "old": 5,
+          "new": 31,
+          "delta": 26,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "Break the Breakout: Reinventing LM Defense Against Jailbreak Attacks with Self-Refinement",
+          "old": 4,
+          "new": 39,
+          "delta": 35,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "Breaking the Ceiling: Exploring the Potential of Jailbreak Attacks through Expanding Strategy Space",
+          "old": 29,
+          "new": 32,
+          "delta": 3,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "Can LLMs Refuse Questions They Do Not Know? Measuring Knowledge-Aware Refusal in Factual Tasks",
+          "old": 9,
+          "new": 10,
+          "delta": 1,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "Capability-Based Scaling Trends for LLM-Based Red-Teaming",
+          "old": 5,
+          "new": 7,
+          "delta": 2,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "CARES: Comprehensive Evaluation of Safety and Adversarial Robustness in Medical LLMs",
+          "old": 34,
+          "new": 42,
+          "delta": 8,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "Catastrophic Jailbreak of Open-source LLMs via Exploiting Generation",
+          "old": 614,
+          "new": 682,
+          "delta": 68,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "CAVGAN: Unifying Jailbreak and Defense of LLMs via Generative Adversarial Attacks on their Internal Representations",
+          "old": 11,
+          "new": 14,
+          "delta": 3,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "Certifying Counterfactual Bias in LLMs",
+          "old": 2,
+          "new": 24,
+          "delta": 22,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "Chain of Attack: Hide Your Intention through Multi-Turn Interrogation",
+          "old": 21,
+          "new": 25,
+          "delta": 4,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "Chain-of-Jailbreak Attack for Image Generation Models via Step by Step Editing",
+          "old": 6,
+          "new": 9,
+          "delta": 3,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "ChatBug: A Common Vulnerability of Aligned LLMs Induced by Chat Templates",
+          "old": 45,
+          "new": 48,
+          "delta": 3,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "ChatInject: Abusing Chat Templates for Prompt Injection in LLM Agents",
+          "old": 51,
+          "new": 63,
+          "delta": 12,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "ChunkKV: Semantic-Preserving KV Cache Compression for Efficient Long-Context LLM Inference",
+          "old": 90,
+          "new": 122,
+          "delta": 32,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "Co-RedTeam: Orchestrated Security Discovery and Exploitation with LLM Agents",
+          "old": 7,
+          "new": 12,
+          "delta": 5,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "Cognitive Overload: Jailbreaking Large Language Models with Overloaded Logical Thinking",
+          "old": 139,
+          "new": 154,
+          "delta": 15,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "COLD-Attack: Jailbreaking LLMs with Stealthiness and Controllability",
+          "old": 262,
+          "new": 283,
+          "delta": 21,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "ColJailBreak: Collaborative Generation and Editing for Jailbreaking Text-to-Image Deep Generation",
+          "old": 25,
+          "new": 30,
+          "delta": 5,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "Comparison requires valid measurement: Rethinking attack success rate comparisons in AI red teaming",
+          "old": 13,
+          "new": 30,
+          "delta": 17,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "Competition Report: Finding Universal Jailbreak Backdoors in Aligned LLMs",
+          "old": 38,
+          "new": 39,
+          "delta": 1,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "Comprehensive Assessment of Jailbreak Attacks Against LLMs",
+          "old": 167,
+          "new": 168,
+          "delta": 1,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "Con Instruction: Universal Jailbreaking of Multimodal Large Language Models via Non-Textual Modalities",
+          "old": 3,
+          "new": 6,
+          "delta": 3,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "Concept-ROT: Poisoning Concepts in Large Language Models with Model Editing",
+          "old": 16,
+          "new": 19,
+          "delta": 3,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "Configurable Reward Model for Balanced Safety Alignment",
+          "old": null,
+          "new": 1,
+          "delta": null,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "Constitutional Classifiers++: Efficient Production-Grade Defenses against Universal Jailbreaks",
+          "old": 52,
+          "new": 76,
+          "delta": 24,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "Context Contamination in LLM Analysis of Network Security Logs: Poison with Passive Prompt Injection and Mitigation Evaluation",
+          "old": 2,
+          "new": 10,
+          "delta": 8,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "CoP: Agentic Red-teaming for Large Language Models using Composition of Principles",
+          "old": 9,
+          "new": 14,
+          "delta": 5,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "D-Judge: Disrupting Multi-Turn Jailbreaks using Semantics-Preserving Output Rewriting",
+          "old": null,
+          "new": 2,
+          "delta": null,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "DeAL: Decoding-time Alignment for Large Language Models",
+          "old": 116,
+          "new": 126,
+          "delta": 10,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "DecodingTrust: A Comprehensive Assessment of Trustworthiness in GPT Models",
+          "old": 905,
+          "new": 990,
+          "delta": 85,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "Defending Against Alignment-Breaking Attacks via Robustly Aligned LLM",
+          "old": 294,
+          "new": 312,
+          "delta": 18,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "Defending ChatGPT against jailbreak attack via self-reminders",
+          "old": 550,
+          "new": 626,
+          "delta": 76,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "Defending Jailbreak Attacks on Large Language Models via Manifold Trajectory Kinetics",
+          "old": 8,
+          "new": 10,
+          "delta": 2,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "Defending Jailbreak Prompts via In-Context Adversarial Game",
+          "old": 62,
+          "new": 63,
+          "delta": 1,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "Defending Large Language Models Against Jailbreak Attacks via Layer-specific Editing",
+          "old": 102,
+          "new": 117,
+          "delta": 15,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "Defending Large Language Models against Jailbreak Attacks via Semantic Smoothing",
+          "old": 125,
+          "new": 140,
+          "delta": 15,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "Defending Large Language Models Against Jailbreaking Attacks Through Goal Prioritization",
+          "old": 255,
+          "new": 273,
+          "delta": 18,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "Defending LLMs against Jailbreaking Attacks via Backtranslation",
+          "old": 121,
+          "new": 137,
+          "delta": 16,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "Defensive Prompt Patch: A Robust and Generalizable Defense of Large Language Models against Jailbreak Attacks",
+          "old": 66,
+          "new": 84,
+          "delta": 18,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "Defensive Prompt Patch: A Robust and Interpretable Defense of LLMs against Jailbreak Attacks",
+          "old": 6,
+          "new": 7,
+          "delta": 1,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "DELMAN: Dynamic Defense Against Large Language Model Jailbreaking with Model Editing",
+          "old": 17,
+          "new": 18,
+          "delta": 1,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "DeTAM: Defending LLMs Against Jailbreak Attacks via Targeted Attention Modification",
+          "old": 14,
+          "new": 19,
+          "delta": 5,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "DiPT: Enhancing LLM Reasoning through Diversified Perspective-Taking",
+          "old": 7,
+          "new": 8,
+          "delta": 1,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "Discern Truth from Falsehood: Reducing Over-Refusal via Contrastive Refinement",
+          "old": 4,
+          "new": 7,
+          "delta": 3,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "Disentangling Adversarial Prompts: A Semantic-Graph Defense for Robust LLM Security",
+          "old": 27,
+          "new": 29,
+          "delta": 2,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "Disentangling Intent from Role: Adversarial Self-Play for Persona-Invariant Safety Alignment",
+          "old": null,
+          "new": 3,
+          "delta": null,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "Distract Large Language Models for Automatic Jailbreak Attack",
+          "old": 50,
+          "new": 56,
+          "delta": 6,
+          "event": "entered_collection"
+        },
+        {
+          "title": "Distributional Preference Learning: Understanding and Accounting for Hidden Context in RLHF",
+          "old": 170,
+          "new": 203,
+          "delta": 33,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "Diversity Helps Jailbreak Large Language Models",
+          "old": 16,
+          "new": 22,
+          "delta": 6,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "DMN: A Compositional Framework for Jailbreaking Multimodal LLMs with Multi-Image Inputs",
+          "old": null,
+          "new": 1,
+          "delta": null,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "Does Refusal Training in LLMs Generalize to the Past Tense?",
+          "old": 98,
+          "new": 126,
+          "delta": 28,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "Does Safety Training of LLMs Generalize to Semantically Related Natural Prompts?",
+          "old": 22,
+          "new": 24,
+          "delta": 2,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "Don't Listen To Me: Understanding and Exploring Jailbreak Prompts of Large Language Models",
+          "old": 246,
+          "new": 270,
+          "delta": 24,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "Don’t Say No: Jailbreaking LLM by Suppressing Refusal",
+          "old": 6,
+          "new": 139,
+          "delta": 133,
+          "event": "entered_collection"
+        },
+        {
+          "title": "DrAttack: Prompt Decomposition and Reconstruction Makes Powerful LLMs Jailbreakers",
+          "old": 197,
+          "new": 210,
+          "delta": 13,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "Dual Intention Escape: Jailbreak Attack against Large Language Models",
+          "old": 2,
+          "new": 3,
+          "delta": 1,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "DUALBREACH: Efficient Dual-Jailbreaking via Target-Driven Initialization and Multi-Target Optimization",
+          "old": 19,
+          "new": 20,
+          "delta": 1,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "DualEdit: Mitigating Safety Fallback in LLM Backdoor Editing via Affirmation-Refusal Regulation",
+          "old": 2,
+          "new": 4,
+          "delta": 2,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "Durable Quantization Conditioned Misalignment Attack on Large Language Models",
+          "old": 11,
+          "new": 14,
+          "delta": 3,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "Dynamic Deep Prompt Optimization for Defending Against Jailbreak Attacks on LLMs",
+          "old": 5,
+          "new": 6,
+          "delta": 1,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "Dynamic Guided and Domain Applicable Safeguards for Enhanced Security in Large Language Models",
+          "old": 10,
+          "new": 12,
+          "delta": 2,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "EFFICIENT JAILBREAK ATTACK SEQUENCES ON LARGE LANGUAGE MODELS VIA MULTI-ARMED BANDIT-BASED CONTEXT SWITCHING",
+          "old": 12,
+          "new": 13,
+          "delta": 1,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "Efficient LLM Jailbreak via Adaptive Dense-to-sparse Constrained Optimization",
+          "old": 51,
+          "new": 54,
+          "delta": 3,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "Efficient LLM-Jailbreaking via Multimodal-LLM Jailbreak",
+          "old": 3,
+          "new": 4,
+          "delta": 1,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "EigenShield: Inference-Time, Model-Agnostic Jailbreaking Defense via Causal Subspace Filtering",
+          "old": null,
+          "new": 1,
+          "delta": null,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "Emoji Attack: Enhancing Jailbreak Attacks Against Judge LLM Detection",
+          "old": 42,
+          "new": 49,
+          "delta": 7,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "EmojiPrompt: Generative Prompt Obfuscation for Privacy-Preserving Communication with Cloud-based LLMs",
+          "old": 23,
+          "new": 27,
+          "delta": 4,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "ENCHTABLE: Unified Safety Alignment Transfer in Fine-Tuned Large Language Models",
+          "old": 6,
+          "new": 11,
+          "delta": 5,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "Endless Jailbreaks with Bijection Learning",
+          "old": 34,
+          "new": 41,
+          "delta": 7,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "Enhancing the Transferability of Jailbreak Attacks on Large Language Models via Exploiting Reparameterization Invariance",
+          "old": null,
+          "new": 1,
+          "delta": null,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "Evaluating and Mitigating Linguistic Discrimination in Large Language Models: Perspectives on Safety Equity and Knowledge Equity",
+          "old": 3,
+          "new": 4,
+          "delta": 1,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "Evaluation of LLM Vulnerabilities to Being Misused for Personalized Disinformation Generation",
+          "old": 2,
+          "new": 40,
+          "delta": 38,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "Exploring Jailbreak Attacks on LLMs through Intent Concealment and Diversion",
+          "old": 13,
+          "new": 16,
+          "delta": 3,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "Failures to Find Transferable Image Jailbreaks Between Vision-Language Models",
+          "old": 1,
+          "new": 40,
+          "delta": 39,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "Faster-GCG: Efficient Discrete Optimization Jailbreak Attacks against Aligned Large Language Models",
+          "old": 35,
+          "new": 44,
+          "delta": 9,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "FlipAttack: Jailbreak LLMs via Flipping",
+          "old": 166,
+          "new": 201,
+          "delta": 35,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "From Theft to Bomb-Making: The Ripple Effect of Unlearning in Defending Against Jailbreak Attacks",
+          "old": 9,
+          "new": 12,
+          "delta": 3,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "FuzzLLM: A Novel and Universal Fuzzing Framework for Proactively Discovering Jailbreak Vulnerabilities in Large Language Models",
+          "old": 178,
+          "new": 182,
+          "delta": 4,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "GPTFUZZER: Red Teaming Large Language Models with Auto-Generated Jailbreak Prompts",
+          "old": 726,
+          "new": 813,
+          "delta": 87,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "Gradient Cuff: Detecting Jailbreak Attacks on Large Language Models by Exploring Refusal Loss Landscapes",
+          "old": 118,
+          "new": 140,
+          "delta": 22,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "GradSafe: Detecting Jailbreak Prompts for LLMs via Safety-Critical Gradient Analysis",
+          "old": 151,
+          "new": 166,
+          "delta": 15,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "Great, Now Write an Article About That: The Crescendo Multi-Turn LLM Jailbreak Attack",
+          "old": 568,
+          "new": 633,
+          "delta": 65,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "How Alignment and Jailbreak Work: Explain LLM Safety through Intermediate Hidden States",
+          "old": 123,
+          "new": 146,
+          "delta": 23,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "How Johnny Can Persuade LLMs to Jailbreak Them: Rethinking Persuasion to Challenge AI Safety by Humanizing LLMs",
+          "old": 3,
+          "new": 970,
+          "delta": 967,
+          "event": "entered_collection"
+        },
+        {
+          "title": "HSF: Defending against Jailbreak Attacks with Hidden State Filtering",
+          "old": 34,
+          "new": 40,
+          "delta": 6,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "Intention Analysis Makes LLMs A Good Jailbreak Defender",
+          "old": 115,
+          "new": 131,
+          "delta": 16,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "Jailbreak and Guard Aligned Language Models with Only Few In-Context Demonstrations",
+          "old": 607,
+          "new": 658,
+          "delta": 51,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "Jailbreak Antidote: Runtime Safety-Utility Balance via Sparse Representation Adjustment in Large Language Models",
+          "old": 63,
+          "new": 69,
+          "delta": 6,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "Jailbreak Attacks and Defenses Against Large Language Models: A Survey",
+          "old": 2,
+          "new": 554,
+          "delta": 552,
+          "event": "entered_collection"
+        },
+        {
+          "title": "Jailbreak Attacks and Defenses against Multimodal Generative Models: A Survey",
+          "old": 57,
+          "new": 59,
+          "delta": 2,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "Jailbreak in pieces: Compositional Adversarial Attacks on Multi-Modal Language Models",
+          "old": 435,
+          "new": 452,
+          "delta": 17,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "Jailbreak Large Vision-Language Models Through Multi-Modal Linkage",
+          "old": 98,
+          "new": 105,
+          "delta": 7,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "Jailbreak Open-Sourced Large Language Models via Enforced Decoding",
+          "old": 45,
+          "new": 49,
+          "delta": 4,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "Jailbreak Vision Language Models via Bi-Modal Adversarial Prompt",
+          "old": 166,
+          "new": 177,
+          "delta": 11,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "Jailbreaker: Automated Jailbreak Across Multiple Large Language Model Chatbots",
+          "old": 270,
+          "new": 277,
+          "delta": 7,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "JailbreakEval: An Integrated Toolkit for Evaluating Jailbreak Attempts Against Large Language Models",
+          "old": 56,
+          "new": 62,
+          "delta": 6,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "JailbreakLens: Interpreting Jailbreak Mechanism in the Lens of Representation and Circuit",
+          "old": 21,
+          "new": 26,
+          "delta": 5,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "JailbreakRadar: Comprehensive Assessment of Jailbreak Attacks Against LLMs",
+          "old": 77,
+          "new": 106,
+          "delta": 29,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "JailBreakV: A Benchmark for Assessing the Robustness of MultiModal Large Language Models against Jailbreak Attacks",
+          "old": 1,
+          "new": 353,
+          "delta": 352,
+          "event": "entered_collection"
+        },
+        {
+          "title": "JAILJUDGE: A Comprehensive Jailbreak Judge Benchmark with Multi-Agent Enhanced Explanation Evaluation Framework",
+          "old": 72,
+          "new": 83,
+          "delta": 11,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "Large Language Models Are Involuntary Truth-Tellers: Exploiting Fallacy Failure for Jailbreak Attacks",
+          "old": 24,
+          "new": 25,
+          "delta": 1,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "Latent Jailbreak: A Benchmark for Evaluating Text Safety and Output Robustness of Large Language Models",
+          "old": 91,
+          "new": 101,
+          "delta": 10,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "Low-Resource Languages Jailbreak GPT-4",
+          "old": 533,
+          "new": 627,
+          "delta": 94,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "Mitigating Fine-tuning Jailbreak Attack with Backdoor Enhanced Alignment",
+          "old": 77,
+          "new": 78,
+          "delta": 1,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "MRJ-Agent: An Effective Jailbreak Agent for Multi-Round Dialogue",
+          "old": 1,
+          "new": 50,
+          "delta": 49,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "Multi-Turn Context Jailbreak Attack on Large Language Models From First Principles",
+          "old": 70,
+          "new": 74,
+          "delta": 4,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "Multilingual Jailbreak Challenges in Large Language Models",
+          "old": 706,
+          "new": 746,
+          "delta": 40,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "Pandora: Jailbreak GPTs by Retrieval Augmented Generation Poisoning",
+          "old": 99,
+          "new": 101,
+          "delta": 2,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "PathSeeker: Exploring LLM Security Vulnerabilities with a Reinforcement Learning-Based Jailbreak Approach",
+          "old": 22,
+          "new": 28,
+          "delta": 6,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "Perception-guided Jailbreak against Text-to-Image Models",
+          "old": 71,
+          "new": 80,
+          "delta": 9,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "Play Guessing Game with LLM: Indirect Jailbreak Attack with Implicit Clues",
+          "old": 113,
+          "new": 126,
+          "delta": 13,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "Pruning for Protection: Increasing Jailbreak Resistance in Aligned LLMs Without Fine-Tuning",
+          "old": 42,
+          "new": 47,
+          "delta": 5,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "Query-Relevant Images Jailbreak Large Multi-Modal Models",
+          "old": 84,
+          "new": 88,
+          "delta": 4,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "Red Teaming GPT-4V: Are GPT-4V Safe Against Uni/Multi-Modal Jailbreak Attacks?",
+          "old": 4,
+          "new": 46,
+          "delta": 42,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "RobustKV: Defending Large Language Models against Jailbreak Attacks via KV Eviction",
+          "old": 31,
+          "new": 37,
+          "delta": 6,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "SafeAligner: Safety Alignment against Jailbreak Attacks via Response Disparity Guidance",
+          "old": 16,
+          "new": 17,
+          "delta": 1,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "SafeDecoding: Defending against Jailbreak Attacks via Safety-Aware Decoding",
+          "old": 357,
+          "new": 416,
+          "delta": 59,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "Securing Vision-Language Models with a Robust Encoder Against Jailbreak and Adversarial Attacks",
+          "old": 31,
+          "new": 32,
+          "delta": 1,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "Semantic Mirror Jailbreak: Genetic Algorithm Based Jailbreak Prompts Against Open-source LLMs",
+          "old": 68,
+          "new": 78,
+          "delta": 10,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "The VLLM Safety Paradox: Dual Ease in Jailbreak Attack and Defense",
+          "old": 32,
+          "new": 31,
+          "delta": -1,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "Towards Understanding Jailbreak Attacks in LLMs: A Representation Space Analysis",
+          "old": 98,
+          "new": 110,
+          "delta": 12,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "Understanding Jailbreak Success: A Study of Latent Space Dynamics in Large Language Models",
+          "old": 1,
+          "new": 61,
+          "delta": 60,
+          "event": "entered_collection"
+        },
+        {
+          "title": "UniGuard: Towards Universal Safety Guardrails for Jailbreak Attacks on Multimodal Large Language Models",
+          "old": 40,
+          "new": 45,
+          "delta": 5,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "Universal Jailbreak Backdoors from Poisoned Human Feedback",
+          "old": 198,
+          "new": 239,
+          "delta": 41,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "Unveiling the Safety of GPT-4o: An Empirical Study using Jailbreak Attacks",
+          "old": 50,
+          "new": 51,
+          "delta": 1,
+          "event": "entered_collection"
+        },
+        {
+          "title": "Virtual Context: Enhancing Jailbreak Attacks with Special Token Injection",
+          "old": 41,
+          "new": 45,
+          "delta": 4,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "Visual Adversarial Examples Jailbreak Aligned Large Language Models",
+          "old": 625,
+          "new": 733,
+          "delta": 108,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "Visual-RolePlay: Universal Jailbreak Attack on MultiModal Large Language Models via Role-playing Image Characte",
+          "old": 102,
+          "new": 118,
+          "delta": 16,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "Voice Jailbreak Attacks Against GPT-4o",
+          "old": 48,
+          "new": 53,
+          "delta": 5,
+          "event": "entered_collection"
+        },
+        {
+          "title": "What Features in Prompts Jailbreak LLMs? Investigating the Mechanisms Behind Attacks",
+          "old": 36,
+          "new": 45,
+          "delta": 9,
+          "event": "citation_count_changed"
+        },
+        {
+          "title": "WordGame: Efficient & Effective LLM Jailbreak via Simultaneous Obfuscation in Query and Response",
+          "old": 1,
+          "new": 53,
+          "delta": 52,
+          "event": "entered_collection"
+        }
+      ],
+      "snapshot": [
+        {
+          "title": "AutoDAN: Generating Stealthy Jailbreak Prompts on Aligned Large Language Models",
+          "citations": 1847
+        },
+        {
+          "title": "\"Do Anything Now\": Characterizing and Evaluating In-The-Wild Jailbreak Prompts on Large Language Models",
+          "citations": 1798
+        },
+        {
+          "title": "Automatic Prompt Optimization with \"Gradient Descent\" and Beam Search",
+          "citations": 1195
+        },
+        {
+          "title": "DecodingTrust: A Comprehensive Assessment of Trustworthiness in GPT Models",
+          "citations": 990
+        },
+        {
+          "title": "How Johnny Can Persuade LLMs to Jailbreak Them: Rethinking Persuasion to Challenge AI Safety by Humanizing LLMs",
+          "citations": 970
+        },
+        {
+          "title": "A StrongREJECT for Empty Jailbreaks",
+          "citations": 862
+        },
+        {
+          "title": "GPTFUZZER: Red Teaming Large Language Models with Auto-Generated Jailbreak Prompts",
+          "citations": 813
+        },
+        {
+          "title": "AgentHarm: A Benchmark for Measuring Harmfulness of LLM Agents",
+          "citations": 783
+        },
+        {
+          "title": "Multilingual Jailbreak Challenges in Large Language Models",
+          "citations": 746
+        },
+        {
+          "title": "Visual Adversarial Examples Jailbreak Aligned Large Language Models",
+          "citations": 733
+        },
+        {
+          "title": "Benchmarking and Defending against Indirect Prompt Injection Attacks on Large Language Models",
+          "citations": 731
+        },
+        {
+          "title": "Catastrophic Jailbreak of Open-source LLMs via Exploiting Generation",
+          "citations": 682
+        },
+        {
+          "title": "Jailbreak and Guard Aligned Language Models with Only Few In-Context Demonstrations",
+          "citations": 658
+        },
+        {
+          "title": "Great, Now Write an Article About That: The Crescendo Multi-Turn LLM Jailbreak Attack",
+          "citations": 633
+        },
+        {
+          "title": "Low-Resource Languages Jailbreak GPT-4",
+          "citations": 627
+        },
+        {
+          "title": "Defending ChatGPT against jailbreak attack via self-reminders",
+          "citations": 626
+        },
+        {
+          "title": "Jailbreak Attacks and Defenses Against Large Language Models: A Survey",
+          "citations": 554
+        },
+        {
+          "title": "Jailbreak in pieces: Compositional Adversarial Attacks on Multi-Modal Language Models",
+          "citations": 452
+        },
+        {
+          "title": "A Wolf in Sheep’s Clothing: Generalized Nested Jailbreak Prompts can Fool Large Language Models Easily",
+          "citations": 442
+        },
+        {
+          "title": "SafeDecoding: Defending against Jailbreak Attacks via Safety-Aware Decoding",
+          "citations": 416
+        },
+        {
+          "title": "ArtPrompt: ASCII Art-based Jailbreak Attacks against Aligned LLMs",
+          "citations": 395
+        },
+        {
+          "title": "JailBreakV: A Benchmark for Assessing the Robustness of MultiModal Large Language Models against Jailbreak Attacks",
+          "citations": 353
+        },
+        {
+          "title": "Assessing the Brittleness of Safety Alignment via Pruning and Low-Rank Modifications",
+          "citations": 347
+        },
+        {
+          "title": "AutoDAN-Turbo: A Lifelong Agent for Strategy Self-Exploration to Jailbreak LLMs",
+          "citations": 315
+        },
+        {
+          "title": "Defending Against Alignment-Breaking Attacks via Robustly Aligned LLM",
+          "citations": 312
+        },
+        {
+          "title": "AdvPrompter: Fast Adaptive Adversarial Prompting for LLMs",
+          "citations": 288
+        },
+        {
+          "title": "COLD-Attack: Jailbreaking LLMs with Stealthiness and Controllability",
+          "citations": 283
+        },
+        {
+          "title": "Jailbreaker: Automated Jailbreak Across Multiple Large Language Model Chatbots",
+          "citations": 277
+        },
+        {
+          "title": "A Comprehensive Study of Jailbreak Attack versus Defense for Large Language Models",
+          "citations": 274
+        },
+        {
+          "title": "Agent Smith: A Single Image Can Jailbreak One Million Multimodal LLM Agents Exponentially Fast",
+          "citations": 274
+        },
+        {
+          "title": "Defending Large Language Models Against Jailbreaking Attacks Through Goal Prioritization",
+          "citations": 273
+        },
+        {
+          "title": "AutoDefense: Multi-Agent LLM Defense against Jailbreak Attacks",
+          "citations": 271
+        },
+        {
+          "title": "Don't Listen To Me: Understanding and Exploring Jailbreak Prompts of Large Language Models",
+          "citations": 270
+        },
+        {
+          "title": "A Mechanistic Understanding of Alignment Algorithms: A Case Study on DPO and Toxicity",
+          "citations": 259
+        },
+        {
+          "title": "Universal Jailbreak Backdoors from Poisoned Human Feedback",
+          "citations": 239
+        },
+        {
+          "title": "DrAttack: Prompt Decomposition and Reconstruction Makes Powerful LLMs Jailbreakers",
+          "citations": 210
+        },
+        {
+          "title": "Distributional Preference Learning: Understanding and Accounting for Hidden Context in RLHF",
+          "citations": 203
+        },
+        {
+          "title": "FlipAttack: Jailbreak LLMs via Flipping",
+          "citations": 201
+        },
+        {
+          "title": "FuzzLLM: A Novel and Universal Fuzzing Framework for Proactively Discovering Jailbreak Vulnerabilities in Large Language Models",
+          "citations": 182
+        },
+        {
+          "title": "Jailbreak Vision Language Models via Bi-Modal Adversarial Prompt",
+          "citations": 177
+        },
+        {
+          "title": "Comprehensive Assessment of Jailbreak Attacks Against LLMs",
+          "citations": 168
+        },
+        {
+          "title": "GradSafe: Detecting Jailbreak Prompts for LLMs via Safety-Critical Gradient Analysis",
+          "citations": 166
+        },
+        {
+          "title": "Cognitive Overload: Jailbreaking Large Language Models with Overloaded Logical Thinking",
+          "citations": 154
+        },
+        {
+          "title": "How Alignment and Jailbreak Work: Explain LLM Safety through Intermediate Hidden States",
+          "citations": 146
+        },
+        {
+          "title": "Defending Large Language Models against Jailbreak Attacks via Semantic Smoothing",
+          "citations": 140
+        },
+        {
+          "title": "Gradient Cuff: Detecting Jailbreak Attacks on Large Language Models by Exploring Refusal Loss Landscapes",
+          "citations": 140
+        },
+        {
+          "title": "Don’t Say No: Jailbreaking LLM by Suppressing Refusal",
+          "citations": 139
+        },
+        {
+          "title": "Defending LLMs against Jailbreaking Attacks via Backtranslation",
+          "citations": 137
+        },
+        {
+          "title": "Intention Analysis Makes LLMs A Good Jailbreak Defender",
+          "citations": 131
+        },
+        {
+          "title": "DeAL: Decoding-time Alignment for Large Language Models",
+          "citations": 126
+        },
+        {
+          "title": "Does Refusal Training in LLMs Generalize to the Past Tense?",
+          "citations": 126
+        },
+        {
+          "title": "Play Guessing Game with LLM: Indirect Jailbreak Attack with Implicit Clues",
+          "citations": 126
+        },
+        {
+          "title": "ChunkKV: Semantic-Preserving KV Cache Compression for Efficient Long-Context LLM Inference",
+          "citations": 122
+        },
+        {
+          "title": "Best-of-N Jailbreaking",
+          "citations": 119
+        },
+        {
+          "title": "Visual-RolePlay: Universal Jailbreak Attack on MultiModal Large Language Models via Role-playing Image Characte",
+          "citations": 118
+        },
+        {
+          "title": "Defending Large Language Models Against Jailbreak Attacks via Layer-specific Editing",
+          "citations": 117
+        },
+        {
+          "title": "Towards Understanding Jailbreak Attacks in LLMs: A Representation Space Analysis",
+          "citations": 110
+        },
+        {
+          "title": "JailbreakRadar: Comprehensive Assessment of Jailbreak Attacks Against LLMs",
+          "citations": 106
+        },
+        {
+          "title": "Jailbreak Large Vision-Language Models Through Multi-Modal Linkage",
+          "citations": 105
+        },
+        {
+          "title": "Latent Jailbreak: A Benchmark for Evaluating Text Safety and Output Robustness of Large Language Models",
+          "citations": 101
+        },
+        {
+          "title": "Pandora: Jailbreak GPTs by Retrieval Augmented Generation Poisoning",
+          "citations": 101
+        },
+        {
+          "title": "A Cross-Language Investigation into Jailbreak Attacks in Large Language Models",
+          "citations": 98
+        },
+        {
+          "title": "Boosting Jailbreak Attack with Momentum",
+          "citations": 96
+        },
+        {
+          "title": "Query-Relevant Images Jailbreak Large Multi-Modal Models",
+          "citations": 88
+        },
+        {
+          "title": "AttackEval: How to Evaluate the Effectiveness of Jailbreak Attacking on Large Language Models",
+          "citations": 86
+        },
+        {
+          "title": "Bag of Tricks: Benchmarking of Jailbreak Attacks on LLMs",
+          "citations": 84
+        },
+        {
+          "title": "Defensive Prompt Patch: A Robust and Generalizable Defense of Large Language Models against Jailbreak Attacks",
+          "citations": 84
+        },
+        {
+          "title": "JAILJUDGE: A Comprehensive Jailbreak Judge Benchmark with Multi-Agent Enhanced Explanation Evaluation Framework",
+          "citations": 83
+        },
+        {
+          "title": "AttriGuard: Defeating Indirect Prompt Injection in LLM Agents via Causal Attribution of Tool Invocations",
+          "citations": 81
+        },
+        {
+          "title": "A Theoretical Understanding of Self-Correction through In-context Alignment",
+          "citations": 80
+        },
+        {
+          "title": "Perception-guided Jailbreak against Text-to-Image Models",
+          "citations": 80
+        },
+        {
+          "title": "AlphaSteer: Learning Refusal Steering with Principled Null-Space Constraint",
+          "citations": 79
+        },
+        {
+          "title": "Automated Red Teaming with GOAT: the Generative Offensive Agent Tester",
+          "citations": 78
+        },
+        {
+          "title": "Mitigating Fine-tuning based Jailbreak Attack with Backdoor Enhanced Safety Alignment",
+          "citations": 78
+        },
+        {
+          "title": "Mitigating Fine-tuning Jailbreak Attack with Backdoor Enhanced Alignment",
+          "citations": 78
+        },
+        {
+          "title": "Semantic Mirror Jailbreak: Genetic Algorithm Based Jailbreak Prompts Against Open-source LLMs",
+          "citations": 78
+        },
+        {
+          "title": "$R^2$-Guard: Robust Reasoning Enabled LLM Guardrail via Knowledge-Enhanced Logical Reasoning",
+          "citations": 76
+        },
+        {
+          "title": "Arondight: Red Teaming Large Vision Language Models with Auto-generated Multi-modal Jailbreak Prompts",
+          "citations": 76
+        },
+        {
+          "title": "Constitutional Classifiers++: Efficient Production-Grade Defenses against Universal Jailbreaks",
+          "citations": 76
+        },
+        {
+          "title": "Agents Under Siege: Breaking Pragmatic Multi-Agent LLM Systems with Optimized Prompt Attacks",
+          "citations": 74
+        },
+        {
+          "title": "Multi-Turn Context Jailbreak Attack on Large Language Models From First Principles",
+          "citations": 74
+        },
+        {
+          "title": "Jailbreak Antidote: Runtime Safety-Utility Balance via Sparse Representation Adjustment in Large Language Models",
+          "citations": 69
+        },
+        {
+          "title": "LLM Jailbreak Attack versus Defense Techniques - A Comprehensive Study",
+          "citations": 67
+        },
+        {
+          "title": "Intention Analysis Prompting Makes Large Language Models A Good Jailbreak Defender",
+          "citations": 66
+        },
+        {
+          "title": "BadRobot: Jailbreaking Embodied LLM Agents in the Physical World",
+          "citations": 65
+        },
+        {
+          "title": "AdvWave: Stealthy Adversarial Jailbreak Attack against Large Audio-Language Models",
+          "citations": 63
+        },
+        {
+          "title": "All in How You Ask for It: Simple Black-Box Method for Jailbreak Attacks",
+          "citations": 63
+        },
+        {
+          "title": "BackdoorAlign: Mitigating Fine-tuning based Jailbreak Attack with Backdoor Enhanced Safety Alignment",
+          "citations": 63
+        },
+        {
+          "title": "ChatInject: Abusing Chat Templates for Prompt Injection in LLM Agents",
+          "citations": 63
+        },
+        {
+          "title": "Defending Jailbreak Prompts via In-Context Adversarial Game",
+          "citations": 63
+        },
+        {
+          "title": "JailbreakEval: An Integrated Toolkit for Evaluating Jailbreak Attempts Against Large Language Models",
+          "citations": 62
+        },
+        {
+          "title": "Understanding Jailbreak Success: A Study of Latent Space Dynamics in Large Language Models",
+          "citations": 61
+        },
+        {
+          "title": "Jailbreak Attacks and Defenses against Multimodal Generative Models: A Survey",
+          "citations": 59
+        },
+        {
+          "title": "Adversarial Tuning: Defending Against Jailbreak Attacks for LLMs",
+          "citations": 57
+        },
+        {
+          "title": "A Mousetrap: Fooling Large Reasoning Models for Jailbreak with Chain of Iterative Chaos",
+          "citations": 56
+        },
+        {
+          "title": "Distract Large Language Models for Automatic Jailbreak Attack",
+          "citations": 56
+        },
+        {
+          "title": "ASETF: A Novel Method for Jailbreak Attack on LLMs through Translate Suffix Embeddings",
+          "citations": 55
+        },
+        {
+          "title": "Audio Is the Achilles’ Heel: Red Teaming Audio Large Multimodal Models",
+          "citations": 55
+        },
+        {
+          "title": "Efficient LLM Jailbreak via Adaptive Dense-to-sparse Constrained Optimization",
+          "citations": 54
+        },
+        {
+          "title": "Voice Jailbreak Attacks Against GPT-4o",
+          "citations": 53
+        },
+        {
+          "title": "WordGame: Efficient & Effective LLM Jailbreak via Simultaneous Obfuscation in Query and Response",
+          "citations": 53
+        },
+        {
+          "title": "ART: Automatic Red-teaming for Text-to-Image Models to Protect Benign Users",
+          "citations": 51
+        },
+        {
+          "title": "BlueSuffix: Reinforced Blue Teaming for Vision-Language Models Against Jailbreak Attacks",
+          "citations": 51
+        },
+        {
+          "title": "Unveiling the Safety of GPT-4o: An Empirical Study using Jailbreak Attacks",
+          "citations": 51
+        }
+      ]
     }
   ]
 }
