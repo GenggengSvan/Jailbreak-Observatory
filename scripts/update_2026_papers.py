@@ -54,24 +54,35 @@ def eligible(paper: dict, overrides: dict[str, dict[str, str]]) -> dict | None:
 
 
 def parallel_map(function, values: list, workers: int = 8) -> list:
+    if not values:
+        return []
     results = []
+    failures = 0
+    last_error: Exception | None = None
     with ThreadPoolExecutor(max_workers=workers) as pool:
         futures = {pool.submit(function, value): value for value in values}
         for future in as_completed(futures):
             try:
                 value = future.result()
             except Exception as error:  # keep one transient page from aborting the full update
+                failures += 1
+                last_error = error
                 print(f"warning: {futures[future]}: {error}", file=sys.stderr)
                 continue
             if value:
                 results.append(value)
+    if failures == len(values):
+        raise RuntimeError(f"All {len(values)} detail requests failed: {last_error}")
     return results
 
 
 def collect_virtual(venue: str, index_url: str, overrides: dict) -> tuple[str, list[dict]]:
     soup = BeautifulSoup(fetch(index_url), "html.parser")
+    poster_links = soup.select(f'a[href*="/virtual/{YEAR}/poster/"]')
+    if not poster_links:
+        raise RuntimeError(f"No {venue} {YEAR} poster entries found at {index_url}")
     candidates: dict[str, str] = {}
-    for link in soup.select(f'a[href*="/virtual/{YEAR}/poster/"]'):
+    for link in poster_links:
         title = link.get_text(" ", strip=True)
         if title and CANDIDATE_RE.search(title):
             candidates[urllib.parse.urljoin(index_url, link.get("href"))] = title
@@ -116,12 +127,14 @@ def collect_acl(overrides: dict) -> tuple[str, list[dict]]:
     source_url = f"https://raw.githubusercontent.com/acl-org/acl-anthology/master/data/xml/{YEAR}.acl.xml"
     root = ET.fromstring(fetch(source_url))
     papers = []
+    paper_count = 0
     for volume in root.findall("volume"):
         volume_id = volume.get("id", "")
         if volume_id not in {"long", "short", "industry"}:
             continue
         track = f"ACL {YEAR} " + volume_id.title()
         for node in volume.findall("paper"):
+            paper_count += 1
             title_node = node.find("title")
             if title_node is None:
                 continue
@@ -148,6 +161,8 @@ def collect_acl(overrides: dict) -> tuple[str, list[dict]]:
             value = eligible(paper, overrides)
             if value:
                 papers.append(value)
+    if paper_count == 0:
+        raise RuntimeError(f"No ACL {YEAR} papers found at {source_url}")
     return source_url, sorted(papers, key=lambda p: p["title"].lower())
 
 
@@ -180,8 +195,11 @@ def crossref_items(container: str) -> list[dict]:
 
 
 def collect_crossref(venue: str, container: str, source_url: str, overrides: dict) -> tuple[str, list[dict]]:
+    items = crossref_items(container)
+    if not items:
+        raise RuntimeError(f"No Crossref proceedings entries found for {venue} {YEAR} ({container})")
     candidates = [
-        item for item in crossref_items(container)
+        item for item in items
         if CANDIDATE_RE.search(strip_tags((item.get("title") or [""])[0]))
     ]
 
@@ -208,8 +226,11 @@ def collect_ccs(overrides: dict) -> tuple[str, list[dict]]:
     """Parse CCS's official accepted-paper table before Crossref indexing."""
     source_url = f"https://www.sigsac.org/ccs/CCS{YEAR}/program/accepted-papers.html"
     soup = BeautifulSoup(fetch(source_url), "html.parser")
+    rows = soup.select("table.accepted-papers-table tr")
+    if not rows:
+        raise RuntimeError(f"No CCS {YEAR} accepted-paper rows found at {source_url}")
     papers = []
-    for row in soup.select("table.accepted-papers-table tr"):
+    for row in rows:
         cells = row.find_all("td", recursive=False)
         if len(cells) < 2:
             continue
@@ -254,8 +275,11 @@ def collect_kdd(overrides: dict) -> tuple[str, list[dict]]:
         "https://whova.com/xems/apis/event_webpage/agenda/public/get_agendas/"
         "?event_id=As22EvgjdjIC7XoLbAG4Y41bA2JQnxLAEK-iJyT4y1Y%3D"
     )
+    agenda_items = list(walk_named_records(json.loads(fetch(api_url))))
+    if not agenda_items:
+        raise RuntimeError(f"No KDD {YEAR} program entries found at {source_url}")
     records = {}
-    for item in walk_named_records(json.loads(fetch(api_url))):
+    for item in agenda_items:
         title = html.unescape(item["name"]).strip()
         doi_match = re.search(r"doi\.org/(10\.[^/\s<]+/[^\s<]+)", item.get("desc", ""), re.I)
         tracks = [track.get("name", "") for track in item.get("tracks", [])]
@@ -287,8 +311,11 @@ def collect_kdd(overrides: dict) -> tuple[str, list[dict]]:
 def collect_ijcai(overrides: dict) -> tuple[str, list[dict]]:
     source_url = f"https://{YEAR}.ijcai.org/accepted-papers/"
     soup = BeautifulSoup(fetch(source_url), "html.parser")
+    nodes = soup.select("li.ij-paper")
+    if not nodes:
+        raise RuntimeError(f"No IJCAI {YEAR} paper entries found at {source_url}")
     papers = []
-    for node in soup.select("li.ij-paper"):
+    for node in nodes:
         title_node = node.select_one(".ij-ptitle")
         if not title_node:
             continue
@@ -313,8 +340,11 @@ def collect_ijcai(overrides: dict) -> tuple[str, list[dict]]:
 def collect_usenix(overrides: dict) -> tuple[str, list[dict]]:
     source_url = f"https://www.usenix.org/conference/usenixsecurity{str(YEAR)[-2:]}/technical-sessions"
     soup = BeautifulSoup(fetch(source_url), "html.parser")
+    paper_links = soup.select("article.node-paper h2 a")
+    if not paper_links:
+        raise RuntimeError(f"No USENIX Security {YEAR} paper entries found at {source_url}")
     links = {}
-    for link in soup.select("article.node-paper h2 a"):
+    for link in paper_links:
         title = link.get_text(" ", strip=True)
         if CANDIDATE_RE.search(title):
             links[urllib.parse.urljoin(source_url, link.get("href"))] = title
@@ -342,9 +372,12 @@ def collect_usenix(overrides: dict) -> tuple[str, list[dict]]:
 def collect_ndss(overrides: dict) -> tuple[str, list[dict]]:
     source_url = f"https://www.ndss-symposium.org/ndss{YEAR}/accepted-papers/"
     soup = BeautifulSoup(fetch(source_url), "html.parser")
+    title_links = soup.select("h2.pt-cv-title a")
+    if not title_links:
+        raise RuntimeError(f"No NDSS {YEAR} paper entries found at {source_url}")
     links = {
         link.get("href"): link.get_text(" ", strip=True)
-        for link in soup.select("h2.pt-cv-title a")
+        for link in title_links
         if CANDIDATE_RE.search(link.get_text(" ", strip=True))
     }
 
