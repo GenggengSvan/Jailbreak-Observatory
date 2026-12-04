@@ -31,12 +31,12 @@ jobs:
         run: python3 scripts/build_site_data.py
       - name: Commit changes
         run: |
-          if git diff --quiet; then
+          if git diff --quiet && [ -z "$(git ls-files --others --exclude-standard Conference data/conference_*.json)" ]; then
             echo "No conference changes"
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add Conference data/conference_2026.json data/conference_update_history.json README.md docs/data.js
+          git add Conference data/conference_*.json data/conference_update_history.json README.md docs/data.js
           git commit -m "Refresh latest conference papers"
           git push
