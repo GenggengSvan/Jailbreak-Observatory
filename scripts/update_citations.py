@@ -331,7 +331,7 @@ def main() -> int:
     previous = {normalize_title(item["title"]): item.get("citations") for item in entries}
     known = [item for item in entries if item.get("citations") is not None]
     unknown = [item for item in entries if item.get("citations") is None]
-    known.sort(key=lambda item: item["title"].lower())
+    known.sort(key=lambda item: (item.get("lastChecked") is not None, item.get("lastChecked") or "", item["title"].lower()))
     unknown.sort(key=lambda item: (item.get("lastChecked") is not None, item.get("lastChecked") or "", item["title"].lower()))
     targets = (known + unknown)[: max(1, args.max_queries)]
     successes = failures = 0
@@ -348,6 +348,12 @@ def main() -> int:
             successes += 1
             print(f"[{index}/{len(entries)}] {count:>4}  {item['title']}")
         except Exception as exc:  # keep old value for one bad result
+            if isinstance(exc, RuntimeError) and str(exc).startswith((
+                "no confident match",
+                "matched result has no cited-by count",
+                "Google hasn't returned any results",
+            )):
+                item["lastChecked"] = today
             failures += 1
             print(f"[{index}/{len(entries)}] SKIP  {item['title']}: {exc}", file=sys.stderr)
         if index < len(targets):
