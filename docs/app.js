@@ -253,6 +253,7 @@
   function updateVisibility() {
     const selectedRelations = state.selected ? relationsById.get(state.selected) || [] : [];
     const relatedIds = new Set();
+    if (state.selected) relatedIds.add(state.selected);
     selectedRelations.forEach((relation) => {
       relatedIds.add(relation.source);
       relatedIds.add(relation.target);
