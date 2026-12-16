@@ -15,7 +15,9 @@ import json
 import re
 import sys
 import time
+import urllib.error
 import urllib.parse
+import urllib.request
 import xml.etree.ElementTree as ET
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from pathlib import Path
@@ -39,6 +41,8 @@ from update_conference_papers import (
 ROOT = Path(__file__).resolve().parents[1]
 YEAR = 2026
 METADATA_PATH = ROOT / "data" / f"conference_{YEAR}.json"
+IEEE_SEARCH_URL = "https://ieeexplore.ieee.org/rest/search"
+IEEE_DOCUMENT_URL = "https://ieeexplore.ieee.org/rest/document/{article}/abstract"
 
 
 def eligible(paper: dict, overrides: dict[str, dict[str, str]]) -> dict | None:
@@ -257,6 +261,150 @@ def collect_crossref(venue: str, container: str, source_url: str, overrides: dic
         return eligible(paper, overrides)
 
     return source_url, sorted(parallel_map(detail, candidates, workers=6), key=lambda p: p["title"].lower())
+
+
+def ieee_request(url: str, payload: dict | None = None, attempts: int = 3) -> dict:
+    """Query the public IEEE Xplore JSON endpoints used by the conference site."""
+    headers = {
+        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120 Safari/537.36",
+        "Accept": "application/json, text/plain, */*",
+    }
+    data = None
+    if payload is None:
+        headers["Referer"] = "https://ieeexplore.ieee.org/"
+    else:
+        data = json.dumps(payload).encode("utf-8")
+        headers.update({
+            "Content-Type": "application/json",
+            "Origin": "https://ieeexplore.ieee.org",
+            "Referer": "https://ieeexplore.ieee.org/search/searchresult.jsp",
+        })
+    request = urllib.request.Request(url, data=data, headers=headers, method="POST" if data else "GET")
+    last_error: Exception | None = None
+    for attempt in range(attempts):
+        try:
+            with urllib.request.urlopen(request, timeout=45) as response:
+                return json.loads(response.read().decode("utf-8", errors="replace"))
+        except (urllib.error.URLError, TimeoutError, json.JSONDecodeError) as error:
+            last_error = error
+            if attempt + 1 < attempts:
+                time.sleep(1.5 * (attempt + 1))
+    raise RuntimeError(f"Unable to query IEEE Xplore {url}: {last_error}")
+
+
+def title_key(value: str) -> str:
+    value = strip_tags(value).replace("²", "2").replace("³", "3").replace("¹", "1")
+    return re.sub(r"[^a-z0-9]+", "", value.lower())
+
+
+def ieee_query_variants(title: str) -> list[str]:
+    """Build search phrases for IEEE Xplore.
+
+    Xplore's search endpoint ranks short, distinctive phrases far more reliably
+    than the full title, so prefer a long-word window before the literal title.
+    """
+    words = re.sub(r"[^\w\s-]", " ", strip_tags(title)).split()
+    variants: list[str] = []
+    if len(words) >= 6:
+        windows = [" ".join(words[index:index + 6]) for index in range(len(words) - 5)]
+        variants.append(max(windows, key=lambda window: sum(len(word) for word in window.split())))
+    if len(words) >= 8:
+        variants.append(" ".join(words[:8]))
+    variants.append(" ".join(words))
+    variants.extend(" ".join(words[index:index + 5]) for index in range(min(len(words) - 4, 6)))
+    unique: list[str] = []
+    for variant in variants:
+        if variant and variant not in unique:
+            unique.append(variant)
+    return unique
+
+
+def ieee_icassp_article(title: str) -> str | None:
+    """Find the ICASSP Xplore record for an accepted-paper title."""
+    for query in ieee_query_variants(title):
+        try:
+            payload = ieee_request(IEEE_SEARCH_URL, {
+                "queryText": query, "highlight": True, "returnFacets": ["ALL"], "returnType": "SEARCH",
+                "matchPubs": True, "year": str(YEAR), "rowsPerPage": "100",
+            })
+        except RuntimeError:
+            continue
+        for record in payload.get("records") or []:
+            if (
+                title_key(record.get("articleTitle", "")) == title_key(title)
+                and f"ICASSP {YEAR}" in (record.get("publicationTitle") or "")
+                and str(record.get("publicationYear")) == str(YEAR)
+            ):
+                return record.get("articleNumber")
+        time.sleep(0.5)
+    return None
+
+
+def collect_icassp(overrides: dict) -> tuple[str, list[dict]]:
+    """Collect ICASSP papers from the official accepted list plus Xplore metadata."""
+    source_url = f"https://cmsworkshops.com/ICASSP{YEAR}/papers/accepted_papers.php"
+    soup = BeautifulSoup(fetch(source_url), "html.parser")
+    table = soup.find("table")
+    if table is None:
+        raise RuntimeError(f"No ICASSP {YEAR} accepted-paper table found at {source_url}")
+    candidates: dict[str, str] = {}
+    for row in table.find_all("tr")[1:]:
+        cells = [cell.get_text(" ", strip=True) for cell in row.find_all("td")]
+        if len(cells) >= 2:
+            title = html.unescape(cells[1]).strip()
+            if title and CANDIDATE_RE.search(title):
+                candidates.setdefault(title_key(title), title)
+    if not candidates:
+        raise RuntimeError(f"No ICASSP {YEAR} candidate papers found at {source_url}")
+
+    papers = []
+    for title in sorted(candidates.values(), key=str.lower):
+        article = ieee_icassp_article(title)
+        if article is None:
+            print(f"warning: no IEEE Xplore record found for ICASSP {YEAR}: {title}", file=sys.stderr)
+            continue
+        try:
+            detail = ieee_request(IEEE_DOCUMENT_URL.format(article=article))
+        except RuntimeError as error:
+            print(f"warning: {error} ({title})", file=sys.stderr)
+            continue
+        authors = []
+        first_affiliation = "N/A"
+        for position, author in enumerate(detail.get("authors") or []):
+            if not isinstance(author, dict):
+                continue
+            name = (author.get("name") or "").strip()
+            if name:
+                authors.append(name)
+            if position == 0:
+                affiliations = author.get("affiliation") or []
+                if affiliations:
+                    first_affiliation = affiliations[0]
+        doi = normalize_doi(detail.get("doi") or "")
+        raw_title = re.sub(r"</?su[pb]>", "", detail.get("title") or title, flags=re.I)
+        paper = {
+            "venue": "ICASSP", "year": YEAR,
+            "title": strip_tags(raw_title),
+            "authors": authors,
+            "firstAuthorAffiliation": first_affiliation,
+            "track": f"ICASSP {YEAR}", "status": "Published", "doi": doi,
+            "url": f"https://doi.org/{doi}" if doi else f"https://ieeexplore.ieee.org/document/{article}/",
+            "officialSource": source_url,
+            "abstractSource": f"https://ieeexplore.ieee.org/document/{article}/",
+            "abstract": strip_tags(detail.get("abstract") or ""),
+        }
+        value = eligible(paper, overrides)
+        if value:
+            papers.append(value)
+        time.sleep(0.5)
+
+    if not papers:
+        raise RuntimeError(f"No ICASSP {YEAR} papers could be resolved on IEEE Xplore")
+    if len(papers) < len(candidates) // 2:
+        raise RuntimeError(
+            f"Resolved only {len(papers)} of {len(candidates)} ICASSP {YEAR} candidates on IEEE Xplore"
+        )
+    return source_url, sorted(papers, key=lambda paper: paper["title"].lower())
 
 
 def collect_ccs(overrides: dict) -> tuple[str, list[dict]]:
@@ -492,6 +640,7 @@ def main() -> None:
         ("NAACL", lambda: collect_naacl(overrides)),
         ("WWW", lambda: collect_crossref("WWW", f"Proceedings of the ACM Web Conference {YEAR}", f"https://www{YEAR}.thewebconf.org/accepted/research-tracks.html", overrides)),
         ("SP", lambda: collect_crossref("SP", f"{YEAR} IEEE Symposium on Security and Privacy (SP)", f"https://sp{YEAR}.ieee-security.org/accepted-papers.html", overrides)),
+        ("ICASSP", lambda: collect_icassp(overrides)),
         ("CCS", lambda: collect_ccs(overrides)),
         ("NDSS", lambda: collect_ndss(overrides)),
         ("KDD", lambda: collect_kdd(overrides)),

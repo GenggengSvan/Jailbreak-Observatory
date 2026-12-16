@@ -82,6 +82,12 @@
       "year": 2026,
       "url": "https://raw.githubusercontent.com/acl-org/acl-anthology/master/data/xml/2026.emnlp.xml",
       "paperCount": 105
+    },
+    {
+      "venue": "ICASSP",
+      "year": 2026,
+      "url": "https://cmsworkshops.com/ICASSP2026/papers/accepted_papers.php",
+      "paperCount": 15
     }
   ],
   "papers": [
@@ -9366,7 +9372,416 @@
       ],
       "category": "Attack",
       "target": "Text"
+    },
+    {
+      "venue": "ICASSP",
+      "year": 2026,
+      "title": "ATTN-Defense: Attention-Guided Detection, Location and Removal for Indirect Prompt Injection",
+      "authors": [
+        "Ziyang Zhang",
+        "Yuechen Lin",
+        "Xuanxuan An",
+        "Mingyang Wan",
+        "Caigui Jiang",
+        "Ning Ding"
+      ],
+      "firstAuthorAffiliation": "State Key Laboratory of Human-Machine Hybrid Augmented Intelligence, Institute of Artificial Intelligence and Robotics, Xi’an Jiaotong University, Xi’an, China",
+      "track": "ICASSP 2026",
+      "status": "Published",
+      "doi": "10.1109/icassp55912.2026.11461745",
+      "url": "https://doi.org/10.1109/icassp55912.2026.11461745",
+      "officialSource": "https://cmsworkshops.com/ICASSP2026/papers/accepted_papers.php",
+      "abstractSource": "https://ieeexplore.ieee.org/document/11461745/",
+      "abstract": "Large language models (LLMs) have been severely affected by prompt injection attacks due to their strong instruction-following capabilities. Among these, indirect prompt injection (IPI) attacks pose broader security threats, as their injection occurs outside the model’s system boundary. Recent research efforts to defend against such attacks primarily focus on detection and prevention strategies. However, existing detection methods often degrade user experience by directly rejecting inputs after attack identification, while prevention approaches face inherent security and utility trade-off. To address this issue, this paper proposes Attn-Defense, an IPI removal method based on the LLM attention weight. Our approach extracts attention sequence features generated during input processing to achieve both detection and location of IPI attacks, followed by precise sentence-level removal operations. This enables accurate defense implementation without compromising the model’s ability to fulfill legitimate user instructions. Our method demonstrates consistent superiority across various models, jailbreak attacks, and datasets, achieving a 10.1% lower Attack Success Rate and 14.8% higher F1 Difference compared to existing approaches on two extended and augmented datasets. Furthermore, we validate the robustness of our framework and the effectiveness of its individual components through comprehensive experiments.",
+      "relevanceScore": 16,
+      "relevanceSignals": [
+        "jailbreak",
+        "prompt injection"
+      ],
+      "category": "Defense",
+      "target": "Text"
+    },
+    {
+      "venue": "ICASSP",
+      "year": 2026,
+      "title": "Audio-Text Jailbreak Attack on Large Audio-Language Models: Towards Generality and Stealthiness",
+      "authors": [
+        "Yuhong Li",
+        "Jiabao Zhang",
+        "Yan Chen",
+        "Zhihui Zhao",
+        "Jianhua Wang"
+      ],
+      "firstAuthorAffiliation": "Shanxi Key Laboratory of Industrial Internet Security, Taiyuan University of Technology, China",
+      "track": "ICASSP 2026",
+      "status": "Published",
+      "doi": "10.1109/icassp55912.2026.11464814",
+      "url": "https://doi.org/10.1109/icassp55912.2026.11464814",
+      "officialSource": "https://cmsworkshops.com/ICASSP2026/papers/accepted_papers.php",
+      "abstractSource": "https://ieeexplore.ieee.org/document/11464814/",
+      "abstract": "In recent years, research on jailbreak attacks targeting large audio-language models (LALMs) has gained increasing attention. However, existing studies have predominantly focused on single-modality attacks, with limited exploration of multimodal attack strategies. Moreover, current attack methods offer limited generalization and stealth capabilities for audio-based attacks. In this paper, to the best of our knowledge, we are the first to propose a multimodal Jailbreak, namely Audio-Text Jailbreak, against LALMs. The Audio-Text Jailbreak jointly optimize slightly adversarial audio perturbations and malicious text suffixes to induce highly harmful affirmative responses. Additionally, by designing attacks that enhance the stealth and generalization of the audio component, our method achieves a more powerful effect. Our Audio-Text Jailbreak achieves attack success rates of 91.00% on Qwen2-Audio and 92.73% on Qwen2.5-Omni, demonstrating the substantial security risk posed by cross-modal interactions. Code is available at https://github.com/SKLIISAIS/AudioTextJailbreak.",
+      "relevanceScore": 8,
+      "relevanceSignals": [
+        "jailbreak"
+      ],
+      "category": "Attack",
+      "target": "Hybrid"
+    },
+    {
+      "venue": "ICASSP",
+      "year": 2026,
+      "title": "CAS-J: Cross-Modal Attention Synergy for Jailbreaking Large Vision-Language Models",
+      "authors": [
+        "Xiaolong Li",
+        "Mingrui Lao",
+        "Chengsi Du",
+        "Liang Bai",
+        "Yanming Guo"
+      ],
+      "firstAuthorAffiliation": "Laboratory of Big Data and Decision, National University of Defense Technology, Changsha, China",
+      "track": "ICASSP 2026",
+      "status": "Published",
+      "doi": "10.1109/icassp55912.2026.11464668",
+      "url": "https://doi.org/10.1109/icassp55912.2026.11464668",
+      "officialSource": "https://cmsworkshops.com/ICASSP2026/papers/accepted_papers.php",
+      "abstractSource": "https://ieeexplore.ieee.org/document/11464668/",
+      "abstract": "Large Visual-Language Models (LVLMs) have demonstrated outstanding performance across various multimodal tasks, but their security remains vulnerable to jailbreak attacks. Most current adversarial attacks are restricted to unimodal perturbations, and although several recent methods attempt to integrate text and visual modalities to enhance attack effectiveness, they still rely on output layer signals, overlooking the critical role of internal attention interactions designed to circumvent security constraints. To address the aforementioned limitation, we propose the Cross-Modal Attention Synergy Jailbreaking (CAS-J) framework, which manipulates the attention scores of the target model to finely adjust the internal fusion of information across modalities, strengthening the focus on key adversarial elements for images and suffixes while suppressing the sensitivity of the target model to harmful inputs. Our experimental results demonstrate that CAS-J improves the attack success rate across multiple benchmarks and exhibits high interpretability.",
+      "relevanceScore": 8,
+      "relevanceSignals": [
+        "jailbreak"
+      ],
+      "category": "Attack",
+      "target": "Vision"
+    },
+    {
+      "venue": "ICASSP",
+      "year": 2026,
+      "title": "DarkCite: Unveiling Authority Bias as Implicit Rag Jailbreak Attacks",
+      "authors": [
+        "Xikang Yang",
+        "Xuehai Tang",
+        "Jizhong Han",
+        "Songlin Hu"
+      ],
+      "firstAuthorAffiliation": "Institute of Information Engineering, Chinese Academy of Sciences",
+      "track": "ICASSP 2026",
+      "status": "Published",
+      "doi": "10.1109/icassp55912.2026.11463457",
+      "url": "https://doi.org/10.1109/icassp55912.2026.11463457",
+      "officialSource": "https://cmsworkshops.com/ICASSP2026/papers/accepted_papers.php",
+      "abstractSource": "https://ieeexplore.ieee.org/document/11463457/",
+      "abstract": "This paper reveals a critical and underexplored vulnerability in the safety alignment of Large Language Models (LLMs): an inherent bias toward authoritative information. We demonstrate that this authority bias can be exploited to bypass safety filters, transforming a beneficial model feature into a significant flaw. We hypothesize and show that this attack vector functions as a form of Implicit Retrieval-Augmented Generation (RAG), where a fabricated citation prompts the model to internally retrieve and surface harmful knowledge, bypassing typical safeguards. To systematize this exploit, we introduce DarkCite, a black-box jailbreak framework that adaptively matches risk types with optimal citation styles to generate potent adversarial prompts. Our experiments show DarkCite achieves a state-of-the-art Attack Success Rate (ASR), reaching 63% on average and outperforming prior methods across a range of models. To address this, we propose a practical defense based on authenticity and harm verification, which elevates the average Defense Pass Rate (DPR) from a mere 11% to 74%. Our code is available at https://github.com/YancyKahn/DarkCite",
+      "relevanceScore": 15,
+      "relevanceSignals": [
+        "jailbreak",
+        "safety bypass",
+        "safety alignment"
+      ],
+      "category": "Mechanism",
+      "target": "Text"
+    },
+    {
+      "venue": "ICASSP",
+      "year": 2026,
+      "title": "HuntingLLM: Risk-Driven Automated Red Teaming with Adaptive Attack Agents",
+      "authors": [
+        "Qujing Feng",
+        "Hao Wang"
+      ],
+      "firstAuthorAffiliation": "Xidian University, Xi’an, China",
+      "track": "ICASSP 2026",
+      "status": "Published",
+      "doi": "10.1109/icassp55912.2026.11464223",
+      "url": "https://doi.org/10.1109/icassp55912.2026.11464223",
+      "officialSource": "https://cmsworkshops.com/ICASSP2026/papers/accepted_papers.php",
+      "abstractSource": "https://ieeexplore.ieee.org/document/11464223/",
+      "abstract": "We propose a risk-driven, end-to-end automated red-teaming framework for LLMs that unifies three components: a Risk Prototype Generator that compiles a dual-axis taxonomy (content/application risks) and system goals into goal-aligned prototypes; a feedback-adaptive attack engine that tunes strategy operators to improve success and efficiency under small query budgets; and a two-stage evaluation pipeline (rule priors + fine-tuned LLM judge) with a unified Red Team Evaluation Record (RTER). Across representative models and applications, the framework increases attack success/effectiveness, reduces attempts per success, and achieves adjudication reliability (κ>0.7, misclassification ≤ 8%). By standardizing decisions, severity scores, and evidence spans, RTER enables traceable, reproducible, and cross-model analysis, providing a practical substrate for high-coverage, efficient red teaming and a consistent basis for defense co-design.",
+      "relevanceScore": 6,
+      "relevanceSignals": [
+        "red teaming"
+      ],
+      "category": "Attack",
+      "target": "Agent"
+    },
+    {
+      "venue": "ICASSP",
+      "year": 2026,
+      "title": "IPI2: Mitigating Indirect Prompt Injections on Unmanned Aerial Vehicle Agents Using Physical Invariants",
+      "authors": [
+        "Qidi Zhong",
+        "Siyang Liu",
+        "Jiani Liu",
+        "Kaikai Pan",
+        "Yushi Cheng",
+        "Wenyuan Xu"
+      ],
+      "firstAuthorAffiliation": "College of Electrical Engineering, Zhejiang University",
+      "track": "ICASSP 2026",
+      "status": "Published",
+      "doi": "10.1109/icassp55912.2026.11463376",
+      "url": "https://doi.org/10.1109/icassp55912.2026.11463376",
+      "officialSource": "https://cmsworkshops.com/ICASSP2026/papers/accepted_papers.php",
+      "abstractSource": "https://ieeexplore.ieee.org/document/11463376/",
+      "abstract": "Large language model (LLM)-powered unmanned aerial vehicle (UAV) agents enable natural human–machine interaction, broadening UAV applications in complex scenarios. However, these agents are vulnerable to indirect prompt injection (IPI) attacks, where adversaries exploit untrusted external data sources (e.g., corrupted knowledge bases) to redirect LLMs from legitimate instructions toward malicious ones. Existing defenses either rely on keyword filters or auxiliary LLMs, which are often computationally costly and insufficiently robust. In this paper, we present IPI 2 , a defense framework that mitigates IPI attacks by leveraging UAVs’ physical invariant properties. Our key insight is that, despite the diversity of UAV tasks and attack strategies, benign UAV logs consistently exhibit stable invariant patterns. IPI 2 profiles these distributions from benign data and performs similarity analysis using Kullback–Leibler divergence to detect anomalies indicative of IPI corruption. Extensive experiments across 2 UAV agents, 3 tasks, 4 LLMs, and 5 attack types demonstrate that IPI 2 achieves a 68.3% reduction (92.0%→23.7%) in average attack success rate. We further show that IPI 2 remains robust against adaptive adversaries.",
+      "relevanceScore": 8,
+      "relevanceSignals": [
+        "prompt injection"
+      ],
+      "category": "Defense",
+      "target": "Agent"
+    },
+    {
+      "venue": "ICASSP",
+      "year": 2026,
+      "title": "LLMS Do Not Always Say No: A Parallel Multi-Agent Jailbreak Framework Via Probabilistic Vulnerability",
+      "authors": [
+        "Ruilin Zeng",
+        "Xiaoming Zhang",
+        "Dezhuang Miao",
+        "Yirui Qi"
+      ],
+      "firstAuthorAffiliation": "School of Cyber Science and Technology, Beihang University China, Beijing",
+      "track": "ICASSP 2026",
+      "status": "Published",
+      "doi": "10.1109/icassp55912.2026.11462454",
+      "url": "https://doi.org/10.1109/icassp55912.2026.11462454",
+      "officialSource": "https://cmsworkshops.com/ICASSP2026/papers/accepted_papers.php",
+      "abstractSource": "https://ieeexplore.ieee.org/document/11462454/",
+      "abstract": "Jailbreak attacks can bypass security mechanisms and trick large language models into generating insecure content, but the inherent randomness in LLM outputs limits scalability and reproducibility in existing methods. Empirical analysis shows that identical jailbreak prompts can produce inconsistent results, with some initially failed attacks achieving success through repetition. We formalize this phenomenon as probabilistic vulnerability, a potential security risk often overlooked in single-attempt attacks. To address this issue, we propose ParaMAIA, a parallel multi-agent iterative attack framework that systematically exploits the probabilistic vulnerability through coordinated external attack strategies. Orchestrated by a parallel attack controller, it amplifies the marginal probability advantage of successful jailbreaking into a high-confidence success rate. Experimental results demonstrate that ParaMAIA achieves efficient and stable attacks with strong cross-model transferability, validating the universality and practical value of probabilistic vulnerability.",
+      "relevanceScore": 8,
+      "relevanceSignals": [
+        "jailbreak"
+      ],
+      "category": "Attack",
+      "target": "Agent"
+    },
+    {
+      "venue": "ICASSP",
+      "year": 2026,
+      "title": "Mask-GCG: Are All Tokens in Adversarial Suffixes Necessary for Jailbreak Attacks?",
+      "authors": [
+        "Junjie Mu",
+        "Zonghao Ying",
+        "Zhekui Fan",
+        "Zonglei Jing",
+        "Yaoyuan Zhang",
+        "Zhengmin Yu",
+        "Wenxin Zhang",
+        "Quanchen Zou",
+        "Xiangzheng Zhang"
+      ],
+      "firstAuthorAffiliation": "Politecnico di Milano",
+      "track": "ICASSP 2026",
+      "status": "Published",
+      "doi": "10.1109/icassp55912.2026.11462363",
+      "url": "https://doi.org/10.1109/icassp55912.2026.11462363",
+      "officialSource": "https://cmsworkshops.com/ICASSP2026/papers/accepted_papers.php",
+      "abstractSource": "https://ieeexplore.ieee.org/document/11462363/",
+      "abstract": "Jailbreak attacks manipulate Large Language Models to generate harmful responses they are designed to avoid. Greedy Coordinate Gradient (GCG) has emerged as a general and effective approach that optimizes tokens in a suffix to generate jailbreakable prompts. However, GCG and its variants rely on fixed-length suffixes, and potential redundancy within these suffixes remains unexplored. We propose Mask-GCG, a plug-and-play method employing learnable token masking to identify impactful tokens within the suffix. Our approach increases update probability for high-impact tokens while pruning low-impact ones. This reduces redundancy, decreases gradient space size, and lowers computational overhead, shortening attack time. We evaluate Mask-GCG by applying it to the GCG and several improved variants. Experimental results show that most tokens in the suffix contribute significantly to attack success, and pruning a minority of low-impact tokens does not affect the loss values or compromise the attack success rate (ASR), thereby revealing token redundancy in LLM prompts. Our findings provide insights for developing efficient and interpretable LLMs from the perspective of jailbreak attacks.",
+      "relevanceScore": 8,
+      "relevanceSignals": [
+        "jailbreak"
+      ],
+      "category": "Attack",
+      "target": "Text"
+    },
+    {
+      "venue": "ICASSP",
+      "year": 2026,
+      "title": "Not Just Detection: Aligned-Driven Purification of Indirect Prompt Injection for Reliable Agent Interaction",
+      "authors": [
+        "Qingxin Xiao",
+        "Boyang Zhang",
+        "Ziqian Zeng",
+        "Zhengle Ding",
+        "Xin Cheng",
+        "Lingwei Dang",
+        "Jinhui Wu",
+        "Yangyang Zhao",
+        "Qingyao Wu"
+      ],
+      "firstAuthorAffiliation": "School of Software Engineering, South China University of Technology, China",
+      "track": "ICASSP 2026",
+      "status": "Published",
+      "doi": "10.1109/icassp55912.2026.11462113",
+      "url": "https://doi.org/10.1109/icassp55912.2026.11462113",
+      "officialSource": "https://cmsworkshops.com/ICASSP2026/papers/accepted_papers.php",
+      "abstractSource": "https://ieeexplore.ieee.org/document/11462113/",
+      "abstract": "This paper proposes an innovative defense framework against indirect prompt injection attacks in agent systems, integrating structure-aware attention-based detection with preference-aligned purification. Our method effectively identifies and removes malicious instructions embedded within structured interaction data, while preserving task utility and ensuring model security. Specifically, we design an end-to-end structured defense pipeline that combines supervised fine-tuning and reinforcement-based policy optimization to accurately filter adversarial content without compromising structural integrity. To support the training of the purification module, we construct the first adversarial dataset tailored to structured indirect injection scenarios. Furthermore, we introduce a novel attack variant that manipulates response data fields to simulate more deceptive and realistic threats targeting agent behavior. Experimental results on the AgentDojo benchmark demonstrate that, compared to existing detection-based defenses, our method not only significantly reduces attack success rates but also substantially improves the agent’s task completion performance in interactive settings. Project page: https://ilianzby.github.io/Agent-IPI-SID-Defense/.",
+      "relevanceScore": 8,
+      "relevanceSignals": [
+        "prompt injection"
+      ],
+      "category": "Defense",
+      "target": "Agent"
+    },
+    {
+      "venue": "ICASSP",
+      "year": 2026,
+      "title": "Optimizing Automated Jailbreak Attacks on Large Language Models via Experience Accumulation",
+      "authors": [
+        "Yuxin Zhou",
+        "Xiao Ding",
+        "Yijia Meng",
+        "Tianle Chang",
+        "Jinglong Gao",
+        "Zihan Zhang",
+        "Kai Xiong",
+        "Qi Shi"
+      ],
+      "firstAuthorAffiliation": "Research Center for Social Computing and Interactive Robotics, Harbin Institute of Technology, China",
+      "track": "ICASSP 2026",
+      "status": "Published",
+      "doi": "10.1109/icassp55912.2026.11460561",
+      "url": "https://doi.org/10.1109/icassp55912.2026.11460561",
+      "officialSource": "https://cmsworkshops.com/ICASSP2026/papers/accepted_papers.php",
+      "abstractSource": "https://ieeexplore.ieee.org/document/11460561/",
+      "abstract": "Ensuring the security of Large Language Models (LLMs) is a paramount concern, with red teaming emerging as a primary methodology for vulnerability assessment. A key focus of these efforts is jailbreak attacks, which exploit model weaknesses to bypass safety alignments. Prevailing methods, however, are often constrained to session-level optimizations, exhibiting limited capacity for experience transfer, incurring high query costs, and demanding specialized knowledge. In this paper, we propose a semantic-aware framework for meta-learning adversarial prompts. Our approach systematically aggregates and leverages experiential knowledge from past interactions to inform and refine attack strategies in subsequent attempts. This cumulative learning paradigm significantly improves the efficiency and efficacy of jailbreak attacks. Through extensive experiments on the AdvBench benchmark against a suite of nine open-source and closed-source LLMs, our method consistently demonstrates a superior attack success rate while substantially decreasing the requisite number of queries and execution time, thereby setting a new standard for efficient jailbreak attack methodologies.",
+      "relevanceScore": 19,
+      "relevanceSignals": [
+        "jailbreak",
+        "red teaming",
+        "safety bypass"
+      ],
+      "category": "Attack",
+      "target": "Text"
+    },
+    {
+      "venue": "ICASSP",
+      "year": 2026,
+      "title": "Paper Summary Attack: Jailbreaking LLMs Through LLM Safety Papers",
+      "authors": [
+        "Liang Lin",
+        "Songlin Hu",
+        "Xuehai Tang"
+      ],
+      "firstAuthorAffiliation": "Institute of Information Engineering, Chinese Academy of Sciences, Beijing, China",
+      "track": "ICASSP 2026",
+      "status": "Published",
+      "doi": "10.1109/icassp55912.2026.11465062",
+      "url": "https://doi.org/10.1109/icassp55912.2026.11465062",
+      "officialSource": "https://cmsworkshops.com/ICASSP2026/papers/accepted_papers.php",
+      "abstractSource": "https://ieeexplore.ieee.org/document/11465062/",
+      "abstract": "The safety of large language models (LLMs) has garnered significant research attention. In this paper, we argue that previous empirical studies demonstrate LLMs exhibit a propensity to trust information from authoritative sources, such as academic papers, implying new possible vulnerabilities. Based on this insight, a novel jailbreaking method, Paper Summary Attack (PSA), is proposed. It systematically synthesizes content from either attack-focused or defense-focused LLM safety papers to construct an adversarial prompt template, while strategically infilling harmful queries as adversarial payloads within predefined subsections. Extensive experiments show significant vulnerabilities not only in base LLMs, but also in state-of-the-art reasoning models like Deepseek-R1. Our findings highlight the urgent need to reassess LLMs’ trust mechanisms in processing authoritative sources.",
+      "relevanceScore": 11,
+      "relevanceSignals": [
+        "jailbreak",
+        "model safety"
+      ],
+      "category": "Attack",
+      "target": "Text"
+    },
+    {
+      "venue": "ICASSP",
+      "year": 2026,
+      "title": "PINA: Prompt Injection Attack Against Navigation Agents",
+      "authors": [
+        "Jiani Liu",
+        "Yixin He",
+        "Lanlan Fan",
+        "Qidi Zhong",
+        "Yushi Cheng",
+        "Meng Zhang",
+        "Yanjiao Chen",
+        "Wenyuan Xu"
+      ],
+      "firstAuthorAffiliation": "Zhejiang University",
+      "track": "ICASSP 2026",
+      "status": "Published",
+      "doi": "10.1109/icassp55912.2026.11462407",
+      "url": "https://doi.org/10.1109/icassp55912.2026.11462407",
+      "officialSource": "https://cmsworkshops.com/ICASSP2026/papers/accepted_papers.php",
+      "abstractSource": "https://ieeexplore.ieee.org/document/11462407/",
+      "abstract": "Navigation agents powered by large language models (LLMs) convert natural language instructions into executable plans and actions. Compared to text-based applications, their security is far more critical: a successful prompt injection attack does not just alter outputs but can directly misguide physical navigation, leading to unsafe routes, mission failure, or real-world harm. Despite this high-stakes setting, the vulnerability of navigation agents to prompt injection remains largely unexplored. In this paper, we propose PINA, an adaptive prompt optimization framework tailored to navigation agents under black-box, long-context, and action-executable constraints. Experiments on indoor and outdoor navigation agents show that PINA achieves high attack success rates with an average ASR of 87.5%, surpasses all baselines, and remains robust under ablation and adaptive-attack conditions. This work provides the first systematic investigation of prompt injection attacks in navigation and highlights their urgent security implications for embodied LLM agents.",
+      "relevanceScore": 8,
+      "relevanceSignals": [
+        "prompt injection"
+      ],
+      "category": "Attack",
+      "target": "Agent"
+    },
+    {
+      "venue": "ICASSP",
+      "year": 2026,
+      "title": "Robust In-context Defenses Against Jailbreaking of LLMs via Role Specification",
+      "authors": [
+        "Yuki Wakai",
+        "Kunihiro Ito",
+        "Hisashi Kashima"
+      ],
+      "firstAuthorAffiliation": "Kyoto University",
+      "track": "ICASSP 2026",
+      "status": "Published",
+      "doi": "10.1109/icassp55912.2026.11464275",
+      "url": "https://doi.org/10.1109/icassp55912.2026.11464275",
+      "officialSource": "https://cmsworkshops.com/ICASSP2026/papers/accepted_papers.php",
+      "abstractSource": "https://ieeexplore.ieee.org/document/11464275/",
+      "abstract": "Although large language models (LLMs) are widely deployed in society, \"jailbreaks\" have raised serious security concerns. They use prompts to circumvent the safety alignment of LLMs and induce inappropriate outputs. As jailbreak strategies are rapidly evolving, it is difficult to cover them through additional training. In-context defenses aim to prevent jailbreak by adding texts describing expected behavior to prompts, but such texts can degrade responses to benign inputs (e.g., excessive refusals). We propose \"Role Specification,\" an in-context defense that clarifies prompt structure and prioritizes objectives. The experiment showed that our method improves defense by 1.4×–5× and response quality by 1.1×–1.4×. Furthermore, when applied in combination with existing approaches, it yields up to 6.6× gains in defense and 1.6× in quality.",
+      "relevanceScore": 15,
+      "relevanceSignals": [
+        "jailbreak",
+        "refusal behavior",
+        "safety alignment"
+      ],
+      "category": "Defense",
+      "target": "Text"
+    },
+    {
+      "venue": "ICASSP",
+      "year": 2026,
+      "title": "Safety Alignment Should be Made More than just A Few Attention Heads",
+      "authors": [
+        "Chao Huang",
+        "Zefeng Zhang",
+        "Juwei Yue",
+        "Jiawei Sheng",
+        "Quangang Li",
+        "Chuang Zhang",
+        "Tingwen Liu"
+      ],
+      "firstAuthorAffiliation": "Institute of Information Engineering, Chinese Academy of Sciences, Beijing, China",
+      "track": "ICASSP 2026",
+      "status": "Published",
+      "doi": "10.1109/icassp55912.2026.11465040",
+      "url": "https://doi.org/10.1109/icassp55912.2026.11465040",
+      "officialSource": "https://cmsworkshops.com/ICASSP2026/papers/accepted_papers.php",
+      "abstractSource": "https://ieeexplore.ieee.org/document/11465040/",
+      "abstract": "Safety alignment in large language models (LLMs) remains vulnerable, as adversarial prompts can bypass their safety measures. We find that safety mechanisms are concentrated in a small subset of attention heads, and ablating these heads severely compromises model safety. To identify these critical components, we introduce RDSHA, a targeted ablation method that leverages the model’s refusal direction. Our analysis reveals that existing jailbreak attacks exploit this concentration by manipulating these specific heads. To mitigate this, we propose AHD, a training strategy to distribute safety behaviors across numerous attention heads. Experiments show that models trained with AHD achieve significantly stronger robustness against mainstream jailbreak attacks, successfully distributing safety capabilities across attention heads, while maintaining overall model utility.",
+      "relevanceScore": 18,
+      "relevanceSignals": [
+        "jailbreak",
+        "refusal behavior",
+        "safety alignment",
+        "model safety"
+      ],
+      "category": "Defense",
+      "target": "Text"
+    },
+    {
+      "venue": "ICASSP",
+      "year": 2026,
+      "title": "Safety Anchor-Guided Adaptive Bias Decay for Jailbreak Defense",
+      "authors": [
+        "Zikai Wang",
+        "Xinghao Yang",
+        "Bingfeng Zhang",
+        "Weifeng Liu"
+      ],
+      "firstAuthorAffiliation": "China University of Petroleum (East China), Qingdao, China",
+      "track": "ICASSP 2026",
+      "status": "Published",
+      "doi": "10.1109/icassp55912.2026.11463266",
+      "url": "https://doi.org/10.1109/icassp55912.2026.11463266",
+      "officialSource": "https://cmsworkshops.com/ICASSP2026/papers/accepted_papers.php",
+      "abstractSource": "https://ieeexplore.ieee.org/document/11463266/",
+      "abstract": "Jailbreak defense is a crucial strategy to protect Large Language Models (LLMs) from being attacked and improve their security. However, a key limitation of existing defenses is their poor generalization ability - most methods are designed depending on specific attackers and fail to defend unseen ones. To address this problem, we attribute the success of most jailbreak attacks to the bias of the model’s rewards, and propose Safety Anchor-Guided Adaptive Bias Decay (SAG-ABD) to reduce the bias. Particularly, SAG-ABD first constructs safety anchors via LoRA fine-tuning on safety-aligned data, which does not rely on any attackers, to improve the defense generalization ability. During inference, we calculate the bias between the model output and the safety anchor to adaptively identify sensitive tokens and decay their effect so that the LLMs can refuse to answer harmful questions. Our experiments on Vicuna and LLaMA-2 demonstrate that SAG-ABD significantly improves the generalization capability of jailbreak defense, reducing the average Attack Success Rate (ASR) of six mainstream jailbreak methods by 41.3%.",
+      "relevanceScore": 8,
+      "relevanceSignals": [
+        "jailbreak"
+      ],
+      "category": "Defense",
+      "target": "Text"
     }
   ],
-  "generatedAt": "2026-12-16T07:27:39+00:00"
+  "generatedAt": "2026-12-16T08:15:57+00:00"
 }
