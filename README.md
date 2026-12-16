@@ -28,7 +28,8 @@ KDD and IJCAI historical records are collected by `scripts/update_conference_pap
 
 <table>
 <tr><th style='text-align:center'>Conference</th><th style='text-align:center'>Year</th><th style='text-align:center'>Document</th><th style='text-align:center'>Papers Count</th></tr>
-<tr><td style='text-align:center;vertical-align:middle' rowspan='3'><strong>NIPS</strong></td><td style='text-align:center'>2025</td><td><a href='Conference/NIPS/nips2025.md'>NIPS2025</a></td><td style='text-align:center'>37</td></tr>
+<tr><td style='text-align:center;vertical-align:middle' rowspan='4'><strong>NIPS</strong></td><td style='text-align:center'>2026</td><td><a href='Conference/NIPS/nips2026.md'>NIPS2026</a></td><td style='text-align:center'>37</td></tr>
+<tr><td style='text-align:center'>2025</td><td><a href='Conference/NIPS/nips2025.md'>NIPS2025</a></td><td style='text-align:center'>37</td></tr>
 <tr><td style='text-align:center'>2024</td><td><a href='Conference/NIPS/nips2024.md'>NIPS2024</a></td><td style='text-align:center'>33</td></tr>
 <tr><td style='text-align:center'>2023</td><td><a href='Conference/NIPS/nips2023.md'>NIPS2023</a></td><td style='text-align:center'>2</td></tr>
 <tr><td style='text-align:center;vertical-align:middle' rowspan='3'><strong>ICLR</strong></td><td style='text-align:center'>2026</td><td><a href='Conference/ICLR/iclr2026.md'>ICLR2026</a></td><td style='text-align:center'>46</td></tr>

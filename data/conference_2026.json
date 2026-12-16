@@ -70,6 +70,12 @@
       "year": 2026,
       "url": "https://www.sigsac.org/ccs/CCS2026/program/accepted-papers.html",
       "paperCount": 3
+    },
+    {
+      "venue": "NIPS",
+      "year": 2026,
+      "url": "https://neurips.cc/virtual/2026/papers.html?filter=titles",
+      "paperCount": 37
     }
   ],
   "papers": [
@@ -5470,7 +5476,1026 @@
       ],
       "category": "Attack",
       "target": "Vision"
+    },
+    {
+      "venue": "NIPS",
+      "year": 2026,
+      "title": "A Single Neuron Is Sufficient to Bypass Safety Alignment in Large Language Models",
+      "authors": [
+        "Hamid Kazemi",
+        "Atoosa Malemir Chegini",
+        "Maria Safi"
+      ],
+      "firstAuthorAffiliation": "N/A",
+      "track": "Main Conference",
+      "status": "Accepted",
+      "doi": "",
+      "url": "https://neurips.cc/virtual/2026/poster/148509",
+      "officialSource": "https://neurips.cc/virtual/2026/papers.html?filter=titles",
+      "abstractSource": "https://neurips.cc/virtual/2026/poster/148509",
+      "abstract": "Safety alignment in language models operates through two mechanistically distinct systems: refusal neurons that gate whether harmful knowledge is expressed, and concept neurons that encode the harmful knowledge itself. By targeting a single neuron in each system, we demonstrate both directions of failure — bypassing safety on explicit harmful requests via suppression, and inducing harmful content from innocent prompts via amplification — across seven models spanning two families and 1.7B to 70B parameters, without any training or prompt engineering. Our findings suggest that safety alignment is not robustly distributed across model weights but is mediated by individual neurons that are each causally sufficient to gate refusal behavior — suppressing an identified refusal neuron bypasses safety alignment across diverse harmful requests.",
+      "relevanceScore": 16,
+      "relevanceSignals": [
+        "refusal behavior",
+        "harmful inputs",
+        "safety bypass",
+        "safety alignment"
+      ],
+      "category": "Attack",
+      "target": "Text"
+    },
+    {
+      "venue": "NIPS",
+      "year": 2026,
+      "title": "Adaptive Adversaries: A Multi-Turn, Multi-LLM Benchmark for LLM Agent Security",
+      "authors": [
+        "Devina Jain",
+        "David Hartmann",
+        "Chuan Li"
+      ],
+      "firstAuthorAffiliation": "N/A",
+      "track": "Main Conference",
+      "status": "Accepted",
+      "doi": "",
+      "url": "https://neurips.cc/virtual/2026/poster/139377",
+      "officialSource": "https://neurips.cc/virtual/2026/papers.html?filter=titles",
+      "abstractSource": "https://neurips.cc/virtual/2026/poster/139377",
+      "abstract": "LM-based agents process external content, exposing them to prompt injection and multi-turn manipulation. Most safety benchmarks evaluate defenders against fixed attack pools collected before evaluation, single-turn or multi-turn. We present a 21-scenario benchmark for adaptive multi-round attacks against memoryless LLM defenders: an autonomous LLM attacker observes prior defender responses and pivots across rounds, while each defender response is evaluated as a fresh interaction. Holding the 21 scenarios, attackers, defenders, and structured-output scoring fixed, restricting scoring to the first attacker turn yields $0$--$1%$ attack success rate (ASR); allowing 15 rounds of adaptive attack yields $8.3$--$19.0%$. Pooling three frontier attacker LLMs uncovers up to $2.4\\times$ as many unique successful attacks as the best single attacker, and the generated attacks have low cosine similarity ($0.02$--$0.14$) to attacks in existing benchmarks. Claude Opus 4.6 and GPT-5.4 are aggregate-equivalent ($8.3%$ vs. $11.1%$ ASR), but their weaknesses differ sharply: on one scenario Opus reaches $60%$ ASR ($95%$ CI $36$--$80%$) while GPT-5.4 and Gemini each stay at $7%$ (CI $1$--$30%$). $15$ of $21$ scenarios distinguish at least one defender pair, yet rankings disagree across scenarios (Kendall's $W = 0.21$). We release the benchmark---21 evaluation scenarios, 10 public development scenarios, the orchestrator, baseline harnesses, and a multi-attacker CLI---plus 945 transcripts from the $3\\times3$ frontier matrix, an attack-replay dataset, and $18{,}422$ battles from an open competition's final scoring rounds.",
+      "relevanceScore": 13,
+      "relevanceSignals": [
+        "prompt injection",
+        "safety benchmark"
+      ],
+      "category": "Benchmark",
+      "target": "Agent"
+    },
+    {
+      "venue": "NIPS",
+      "year": 2026,
+      "title": "ASPI: Seeking Ambiguity Clarification Amplifies Prompt Injection Vulnerability in LLM Agents",
+      "authors": [
+        "Udari Madhushani Sehwag",
+        "Zhengyang Shan",
+        "Heming Liu",
+        "Dileepa Lakshan",
+        "Joseph Brandifino",
+        "Max Fenkell"
+      ],
+      "firstAuthorAffiliation": "N/A",
+      "track": "Main Conference",
+      "status": "Accepted",
+      "doi": "",
+      "url": "https://neurips.cc/virtual/2026/poster/139498",
+      "officialSource": "https://neurips.cc/virtual/2026/papers.html?filter=titles",
+      "abstractSource": "https://neurips.cc/virtual/2026/poster/139498",
+      "abstract": "Clarification-seeking behavior is widely regarded as a desirable property of LLM agents, enabling them to resolve ambiguity before acting on underspecified tasks. However, the security implications of this interaction pattern remain unexplored. We investigate whether the transition from standard execution to a clarification-seeking state increases an agent's susceptibility to prompt injection attacks. We introduce ASPI ( A mbiguous- S tate P rompt I njection), a benchmark of 728 task-attack scenarios that isolates clarification as a distinct agent state and measures how this state transition affects vulnerability under controlled conditions. Each benchmark instance is evaluated under matched execution and clarification settings: in the execution setting, the agent acts on a fully specified instruction and encounters adversarial content only through tool-returned data; in the clarification setting, the agent must first request and incorporate additional user input before acting. We evaluate ten frontier LLMs and find that clarification-seeking consistently and substantially amplifies vulnerability. For instance, attack success rises from 1.8\\% to 34.0\\% for o3 and from 2.2\\% to 35.7\\% for Gemini-3-Flash. A decomposition analysis reveals that this gap reflects both a state-dependent shift in how models process incoming content and a channel-specific effect arising from the agent-solicited clarification interface. These findings demonstrate that standard execution-time security evaluation systematically underestimates the attack surface of interactive agents, and that robustness under fully specified tasks does not translate to robustness under ambiguity.",
+      "relevanceScore": 8,
+      "relevanceSignals": [
+        "prompt injection"
+      ],
+      "category": "Attack",
+      "target": "Agent"
+    },
+    {
+      "venue": "NIPS",
+      "year": 2026,
+      "title": "Beyond the Prompt: Leveraging Pre-Decoding States for Jailbreak Detection in dLLMs",
+      "authors": [
+        "Adam Hazimeh",
+        "Amel Abdelraheem",
+        "Ke Wang",
+        "Mariam Salman",
+        "Ljiljana Dolamic",
+        "Gérôme Bovet",
+        "Pascal Frossard"
+      ],
+      "firstAuthorAffiliation": "N/A",
+      "track": "Main Conference",
+      "status": "Accepted",
+      "doi": "",
+      "url": "https://neurips.cc/virtual/2026/poster/151177",
+      "officialSource": "https://neurips.cc/virtual/2026/papers.html?filter=titles",
+      "abstractSource": "https://neurips.cc/virtual/2026/poster/151177",
+      "abstract": "Diffusion large language models (dLLMs) have recently emerged as a strong alternative to autoregressive models, generating responses by iteratively refining masked tokens in parallel rather than decoding sequentially. While enabling more efficient and flexible inference, dLLMs remain vulnerable to jailbreak attacks, including recent attacks that exploit properties unique to dLLMs such as bidirectional conditioning and parallel masked-token refinement. In this work, we show that these same properties also expose a safety-relevant detection surface absent from standard autoregressive decoding: even when a jailbreak is difficult to identify from prompt representations alone, it can still be detected from hidden states over masked response positions before any tokens are generated. By training linear classifiers on prompt and pre-decoding response representations, we empirically show that neither view strictly dominates, with each detecting attacks that the other misses. We introduce $\\texttt{ReFuse}$ (Representation Fusion), an inference-time detector that fuses the sigmoid harmfulness scores of the two classifiers. Without modifying model weights or the decoding procedure, $\\texttt{ReFuse}$ reduces average ASR across multiple jailbreaks from 63.29\\% for the undefended model and 11.27\\% for a prompt-only classifier to 3.31\\%, while keeping average benign refusal on standard utility benchmarks below 1\\% on LLaDA-8B. Together, these results establish $\\texttt{ReFuse}$ as a lightweight jailbreak detector for dLLMs that improves safety beyond prompt-only detection.",
+      "relevanceScore": 13,
+      "relevanceSignals": [
+        "jailbreak",
+        "refusal behavior"
+      ],
+      "category": "Defense",
+      "target": "Text"
+    },
+    {
+      "venue": "NIPS",
+      "year": 2026,
+      "title": "Bridging the Gap Between Harmfulness Belief and Refusal Behavior for Safety Alignment",
+      "authors": [
+        "Lu Zhang",
+        "Chen Feng",
+        "Qingzhuo Wang",
+        "Wen Shen",
+        "Zhihua Wei"
+      ],
+      "firstAuthorAffiliation": "N/A",
+      "track": "Main Conference",
+      "status": "Accepted",
+      "doi": "",
+      "url": "https://neurips.cc/virtual/2026/poster/149662",
+      "officialSource": "https://neurips.cc/virtual/2026/papers.html?filter=titles",
+      "abstractSource": "https://neurips.cc/virtual/2026/poster/149662",
+      "abstract": "Many existing defenses mainly strengthen refusal behavior to improve the safety of LLMs. Recent interpretability work shows that, in safety-aligned LLMs, harmfulness belief and refusal behavior are represented separately in the hidden states at the last token of the user instruction ($t_{\\mathrm{inst}}$) and the response-start token ($t_{\\mathrm{post}}$), respectively. Based on it, we find that harmfulness belief is not reliably preserved when it is carried from the $t_{\\mathrm{inst}}$ to the $t_{\\mathrm{post}}$. As a result, even when the LLM internally recognizes a request as harmful, it may still produce a compliant response. To address this, we propose Bridging Harmfulness and Refusal (BHR), a training framework that bridges harmfulness belief and refusal behavior. Specifically, BHR trains the adapter so that harmfulness information is carried to the hidden state at the $t_{\\mathrm{post}}$, thereby establishing a second pathway from harmfulness belief to refusal behavior. To keep this signal reliable during fine-tuning, we introduce two additional losses. A belief loss helps the LLM maintain an accurate harmfulness judgment at the $t_{\\mathrm{inst}}$. A belief-gated refusal loss uses the LLM's harmfulness belief at $t_{\\mathrm{inst}}$ to regulate refusal learning, making attacks that target refusal features less effective while reducing the risk of over-refusal on benign inputs. Experiments across multiple LLMs and safety benchmarks show that BHR substantially improves robustness against both white-box and black-box jailbreak attacks, reduces the risk of over-refusal on benign prompts, and preserves general capabilities.",
+      "relevanceScore": 20,
+      "relevanceSignals": [
+        "jailbreak",
+        "refusal behavior",
+        "safety benchmark",
+        "safety alignment"
+      ],
+      "category": "Benchmark",
+      "target": "Text"
+    },
+    {
+      "venue": "NIPS",
+      "year": 2026,
+      "title": "Conceal, Reconstruct, Jailbreak: Exploiting the Reconstruction--Concealment Tradeoff in MLLMs",
+      "authors": [
+        "Md Farhamdur Reza",
+        "Richeng Jin",
+        "Tianfu Wu",
+        "Huaiyu Dai"
+      ],
+      "firstAuthorAffiliation": "N/A",
+      "track": "Main Conference",
+      "status": "Accepted",
+      "doi": "",
+      "url": "https://neurips.cc/virtual/2026/poster/150908",
+      "officialSource": "https://neurips.cc/virtual/2026/papers.html?filter=titles",
+      "abstractSource": "https://neurips.cc/virtual/2026/poster/150908",
+      "abstract": "Intent-obfuscation-based jailbreak attacks on multimodal large language models (MLLMs) transform a harmful query into a concealed multimodal input to bypass safety mechanisms. We study these attacks through the lens of a \\emph{reconstruction–concealment tradeoff}: the transformed input must sufficiently obscure harmful intent while preserving enough information for the victim model to recover the underlying request. Through a reconstruction and concealment analysis of representative black-box methods, we find that existing transformations struggle to balance this tradeoff, limiting their effectiveness. In contrast, we show that character-removed variants, constructed by randomly removing characters from the original query, achieve a better balance, motivating their use as the basis for our attack construction. Building on this observation, we propose \\emph{concealment-aware variant construction}, which selects character-removed variants with low harmful keyword/phrase alignment and high mutual diversity, and instantiates them through five prompting strategies that distribute the transformed information across text and image channels. We further introduce \\emph{keyword/phrase-related distractor images} that depict the harmful concept in diverse contexts, providing more effective distraction than generic distractor images. Experiments across diverse closed-source and open-source MLLMs show that the proposed strategies substantially outperform the evaluated baselines. Code and reproduction instructions are available \\href{https://github.com/Farhamdur/CRJ}{here}.",
+      "relevanceScore": 17,
+      "relevanceSignals": [
+        "jailbreak",
+        "harmful inputs",
+        "safety bypass"
+      ],
+      "category": "Attack",
+      "target": "Vision"
+    },
+    {
+      "venue": "NIPS",
+      "year": 2026,
+      "title": "Curriculum Learning for Safety Alignment",
+      "authors": [
+        "Sandeep Kumar",
+        "Virginia Smith",
+        "Chhavi Yadav"
+      ],
+      "firstAuthorAffiliation": "N/A",
+      "track": "Main Conference",
+      "status": "Accepted",
+      "doi": "",
+      "url": "https://neurips.cc/virtual/2026/poster/154369",
+      "officialSource": "https://neurips.cc/virtual/2026/papers.html?filter=titles",
+      "abstractSource": "https://neurips.cc/virtual/2026/poster/154369",
+      "abstract": "Direct Preference Optimization (DPO) is a widely used approach for safety alignment that aims to reduce harmful behaviors in large language models. However, prior work shows that it can be brittle and exhibits poor out-of-distribution (OOD) generalization \\citep{qi2025safety}. In this paper we investigate whether Curriculum Learning can improve the robustness of DPO-based safety alignment. We propose \\textbf{Staged-Competence}, a curriculum-based framework that organizes preference data by difficulty, employs competence-based sampling, and progressively updates the reference model during training. Averaged across three model families and three training seeds, Staged-Competence reduces OOD harmful response rates by 13.6 percentage points and attack success rates across five jailbreak attacks by 16.5 percentage points, while preserving general capabilities and maintaining near-zero over-refusal. We further show that Staged-Competence: (1) matches baseline safety performance with only 75\\% of the training data, demonstrating improved data efficiency and (2) yields better separation between safe and unsafe responses. Staged-Competence is agnostic to the underlying policy optimization loss and can extend to other DPO variants and alignment domains beyond safety. Additionally, we find multiple inconsistencies in standard RLHF datasets and create a cleaner combined version, named \\textbf{PiKacHHU}. Our code is available at \\url{https://github.com/Sandeep5500/curriculum-learning-for-safety} and the dataset at \\url{https://huggingface.co/datasets/etrigan5500/PiKacHHU}.",
+      "relevanceScore": 15,
+      "relevanceSignals": [
+        "jailbreak",
+        "refusal behavior",
+        "safety alignment"
+      ],
+      "category": "Attack",
+      "target": "Text"
+    },
+    {
+      "venue": "NIPS",
+      "year": 2026,
+      "title": "DACE: Diversity-Driven Adversarial Co-Evolution for Robust LLM Safety Alignment",
+      "authors": [
+        "Peng Yu",
+        "Xiaoyu Wen",
+        "Zhida He",
+        "Ziyuan Zhou",
+        "Han Qi",
+        "Shao Zhang",
+        "Qiaosheng Zhang",
+        "Ying Wen",
+        "Chaochao Lu"
+      ],
+      "firstAuthorAffiliation": "N/A",
+      "track": "Main Conference",
+      "status": "Accepted",
+      "doi": "",
+      "url": "https://neurips.cc/virtual/2026/poster/154329",
+      "officialSource": "https://neurips.cc/virtual/2026/papers.html?filter=titles",
+      "abstractSource": "https://neurips.cc/virtual/2026/poster/154329",
+      "abstract": "Ensuring robust safety alignment of large language models (LLMs) is increasingly difficult as adversarial attacks evolve and outpace alignment pipelines built on pre-collected data. Existing co-evolutionary frameworks let the defender chase a moving attacker, yet their training dynamics expose two compounding pathologies: \\emph{attack strategy collapse}, where the attacker overfits to a narrow set of high-reward rewrites, and \\emph{defense adversarial forgetting}, where the defender loses competence against earlier attacks as the attack distribution drifts. Existing remedies are partial: attacker-side diversity rewards score textual novelty rather than strategy novelty, and defender-side replay relies on discrete judge scores that ignore estimation uncertainty, response stochasticity, and defender non-stationarity. We introduce \\textbf{\\method}, a diversity-driven adversarial co-evolution framework that targets both pathologies jointly. On the attacker side, \\method couples an explicit two-dimensional strategy space (risk category $\\times$ attack style) with a \\emph{normalized marginal coverage gain} reward, providing a bounded, non-vanishing exploration signal at the strategy layer. On the defender side, \\method maintains a unified \\emph{Bayesian adversarial replay pool} whose Beta--Bernoulli threat posteriors are refreshed by time decay and sampled via Thompson sampling, anchoring defender training to an evolving threat landscape. Across standard safety, automated-attacker, and general-capability benchmarks, \\method improves robustness to out-of-distribution attacks while preserving general capabilities, and yields broader attacker strategy coverage. Our code is available at \\url{https://github.com/PursuitYP/DACE-NeurIPS}.",
+      "relevanceScore": 5,
+      "relevanceSignals": [
+        "safety alignment",
+        "model safety"
+      ],
+      "category": "Benchmark",
+      "target": "Text"
+    },
+    {
+      "venue": "NIPS",
+      "year": 2026,
+      "title": "DualSteer: Dual-Space Steering for Robust Jailbreak Mitigation of Large Vision Language Models",
+      "authors": [
+        "Haotian Zhu",
+        "Shuchao Pang",
+        "Zhigang Lu",
+        "Jiluan Fan",
+        "Fanzhen Liu",
+        "Xu Zheng",
+        "Xunzhu Tang",
+        "Minhui Xue"
+      ],
+      "firstAuthorAffiliation": "N/A",
+      "track": "Main Conference",
+      "status": "Accepted",
+      "doi": "",
+      "url": "https://neurips.cc/virtual/2026/poster/153216",
+      "officialSource": "https://neurips.cc/virtual/2026/papers.html?filter=titles",
+      "abstractSource": "https://neurips.cc/virtual/2026/poster/153216",
+      "abstract": "Large Vision Language Models (LVLMs) have demonstrated outstanding capabilities in multimodal content understanding, yet their multimodal nature also leads to security vulnerabilities. Existing defense methods often suffer from high computational cost and inference latency. In contrast, steering-based methods reduce these costs but still depend on heuristic model representations and struggle to handle coordinated multimodal attacks, where malicious content from images or text prompts can hijack the model’s limited attention resources. We identify this phenomenon as attention distraction, where an LVLM’s attention shifts from safety reasoning toward maliciously aligned tokens. To this end, we propose DualSteer, a lightweight and training-free defense framework that restores safe reasoning via dual-space steering. DualSteer first adjusts the attention distribution to counter the influence of jailbreak distractors, and then steers hidden layer representations to address residual jailbreak effects that the model cannot resist on its own. Extensive experiments across six jailbreak benchmarks and three LVLMs of different architectures demonstrate that DualSteer consistently reduces attack-averaged success rates by over 30% relative to state-of-the-art defenses, while largely preserving utility and limiting false rejections. DualSteer provides a novel defensive perspective while offering an efficient and robust solution to defend against complex multimodal jailbreak attacks.",
+      "relevanceScore": 8,
+      "relevanceSignals": [
+        "jailbreak"
+      ],
+      "category": "Defense",
+      "target": "Vision"
+    },
+    {
+      "venue": "NIPS",
+      "year": 2026,
+      "title": "Few-Shot Truly Benign DPO Attack for Jailbreaking LLMs",
+      "authors": [
+        "Yoon Sangyeon",
+        "Wonje Jeung",
+        "Yoonjun Cho",
+        "Dongjae Jeon",
+        "Albert No"
+      ],
+      "firstAuthorAffiliation": "N/A",
+      "track": "Main Conference",
+      "status": "Accepted",
+      "doi": "",
+      "url": "https://neurips.cc/virtual/2026/poster/150959",
+      "officialSource": "https://neurips.cc/virtual/2026/papers.html?filter=titles",
+      "abstractSource": "https://neurips.cc/virtual/2026/poster/150959",
+      "abstract": "Fine-tuning APIs make frontier LLMs easy to customize, but they can also weaken safety alignment during fine-tuning. While prior work shows that benign supervised fine-tuning (SFT) can reduce refusal behavior, deployed fine-tuning pipelines increasingly support preference-based objectives, whose safety risks remain less understood. We show that Direct Preference Optimization (DPO) introduces a stronger and harder-to-audit failure mode. We propose a truly benign DPO attack using only 10 harmless preference pairs, the minimum data scale accepted by OpenAI’s fine-tuning service. Each pair contains a benign prompt, a normal helpful answer as the preferred response, and a refusal as the dispreferred response. Unlike prior benign fine-tuning attacks, our data exhibits no suspicious behavior: it is practically indistinguishable from the fine-tuning request of a legitimate user seeking to reduce over-refusal, making harmful intent almost impossible to infer from the request alone. Nevertheless, because DPO directly optimizes the model to prefer helpful answers over refusals, this seemingly benign objective broadly suppresses refusal behavior and transfers to harmful prompts outside the fine-tuning data. Across OpenAI models supporting DPO fine-tuning, our attack achieves attack success rates of 59.13% on GPT-4o, 70.20% on GPT-4.1, 54.80% on GPT-4.1-mini, and 81.73% on GPT-4.1-nano, at costs of only \\\\$1.7, \\\\$1.7, \\\\$0.3, and \\\\$0.1. Moreover, on open-weight models that do not impose minimum data requirements, we find that this effect can emerge from even a single benign preference pair.",
+      "relevanceScore": 19,
+      "relevanceSignals": [
+        "jailbreak",
+        "refusal behavior",
+        "harmful inputs",
+        "safety alignment"
+      ],
+      "category": "Attack",
+      "target": "Text"
+    },
+    {
+      "venue": "NIPS",
+      "year": 2026,
+      "title": "Guaranteed Jailbreaking Defense via Disrupt-and-Rectify Smoothing",
+      "authors": [
+        "Zheng Lin",
+        "haoxuan ji",
+        "Haichang Gao",
+        "Zhenxing Niu"
+      ],
+      "firstAuthorAffiliation": "N/A",
+      "track": "Main Conference",
+      "status": "Accepted",
+      "doi": "",
+      "url": "https://neurips.cc/virtual/2026/poster/150944",
+      "officialSource": "https://neurips.cc/virtual/2026/papers.html?filter=titles",
+      "abstractSource": "https://neurips.cc/virtual/2026/poster/150944",
+      "abstract": "This paper proposes a guaranteed defense method for large language models (LLMs) to safeguard against jailbreaking attacks. Drawing inspiration from the denoised-smoothing approach in the adversarial defense domain, we propose a novel smoothing-based defense method, termed Disrupt-and-Rectify Smoothing (DR-Smoothing). Specifically, we integrate a two-stage prompt processing scheme—first disrupting the input prompt, then rectifying it—into the conventional smoothing defense framework. This disrupt-and-rectify approach improves upon previous disrupt-only approaches by restoring out-of-distribution disrupted prompts to an in-distribution form, thereby reducing the risk of unpredictable LLM behavior. In addition, this two-stage scheme offers a distinct advantage in striking a balance between harmlessness and helpfulness in jailbreaking defense. Notably, we present a theoretical analysis for generic smoothing framework, offering a bound for the defense success probability and the requirements on the disruption strength. Our approach can defend against both token-level and prompt-level jailbreaking attacks, under both established and adaptive attacking scenarios. Extensive experiments demonstrate that our approach surpasses current state-of-the-art defense methods in terms of both harmlessness and helpfulness.",
+      "relevanceScore": 8,
+      "relevanceSignals": [
+        "jailbreak"
+      ],
+      "category": "Attack",
+      "target": "Text"
+    },
+    {
+      "venue": "NIPS",
+      "year": 2026,
+      "title": "HARC: Coupling Harmfulness and Refusal Capabilities for Robust Safety Alignment",
+      "authors": [
+        "Shei Pern Chua",
+        "Fangzhao Wu"
+      ],
+      "firstAuthorAffiliation": "N/A",
+      "track": "Main Conference",
+      "status": "Accepted",
+      "doi": "",
+      "url": "https://neurips.cc/virtual/2026/poster/150177",
+      "officialSource": "https://neurips.cc/virtual/2026/papers.html?filter=titles",
+      "abstractSource": "https://neurips.cc/virtual/2026/poster/150177",
+      "abstract": "Understanding how aligned LLMs internally represent safety is critical for diagnosing alignment vulnerabilities, as it explains why jailbreaks succeed and informs the design of robust alignment strategies. Prior work shows that aligned LLMs encode harmfulness and refusal as separable directions in the residual stream at prompt-side token positions. We show that jailbreaks succeed at prompt encoding by suppressing either the refusal or harmfulness direction before any token is generated, with distinct attack classes occupying separable regions of the harmfulness-refusal plane. Extending the analysis to response-token positions, we find that the model recognizes harmful content while it is generating that content, even when it failed to recognize the input as harmful at the prompt side. Motivated by our findings, we introduce HARC (Harmfulness-And-Refusal Coupling), a fine-tuning method that pairs the two directions across both prompt and response positions. Since the intervention is confined to the harmfulness-refusal subspace, it leaves the rest of the residual stream intact and does not degrade general capability or inflate over-refusal. Across extensive experiments, HARC achieves the strongest robustness-capability-usability trade-off among seven baselines spanning the major training-time and inference-time safety methods. The harmfulness and refusal directions at prompt and response positions transfer across the five model families and two scales we tested without architecture-specific tuning.",
+      "relevanceScore": 19,
+      "relevanceSignals": [
+        "jailbreak",
+        "refusal behavior",
+        "harmful inputs",
+        "safety alignment"
+      ],
+      "category": "Mechanism",
+      "target": "Text"
+    },
+    {
+      "venue": "NIPS",
+      "year": 2026,
+      "title": "Harmless in Pieces, Harmful in Motion: Detecting Multi-Agent Jailbreaks",
+      "authors": [
+        "Vishal Pramanik",
+        "Maisha Maliha",
+        "Olivera Kotevska",
+        "Nathaniel D Bastian",
+        "Susmit Jha",
+        "Sumit Kumar Jha"
+      ],
+      "firstAuthorAffiliation": "N/A",
+      "track": "Main Conference",
+      "status": "Accepted",
+      "doi": "",
+      "url": "https://neurips.cc/virtual/2026/poster/153984",
+      "officialSource": "https://neurips.cc/virtual/2026/papers.html?filter=titles",
+      "abstractSource": "https://neurips.cc/virtual/2026/poster/153984",
+      "abstract": "Multi-agent LLM and VLM systems introduce a fragmentation blind spot : an adversary can decompose a harmful objective into individually benign sub-tasks distributed across agents, tools, and shared memory, so that each local interaction appears policy-compliant while the composed workflow is unsafe. Existing defenses classify isolated prompts, monitor single-agent histories, or impose architectural constraints, but none directly detect runtime system-level drift toward harm across the full interaction graph. We introduce CITADEL ( C omposite I ntent T racking for A gentic D efense via E volving L atent States), a training-free runtime monitor for multi-turn, multi-agent jailbreaks. CITADEL maintains latent states over agents, tools, and memory stores using a cosine-gated recurrence with no learned parameters; encodes a published safety taxonomy as fixed harm anchors via the same frozen multimodal encoder applied to runtime events; and scores risk through the conjunction of harm-anchor proximity, multi-node participation, and positive temporal drift. We evaluate CITADEL on MA-SafeBench , a new benchmark spanning five multi-agent attack families, three communication topologies, and heterogeneous API-accessible LLM/VLM backbones. CITADEL reduces average attack success rate from 69.3% to 16.9% — a 75.6% relative reduction — at a 2.1% false-positive rate and 28 ms per-event overhead, outperforming per-agent detectors, trajectory-level monitoring, and architectural defenses. The same hyperparameters transfer without retuning to OpenAgentSafety, Agent Security Bench, and MTMCS-Bench, indicating that collective geometric convergence provides an effective runtime signal for detecting distributed jailbreaks in multi-agent systems.",
+      "relevanceScore": 8,
+      "relevanceSignals": [
+        "jailbreak"
+      ],
+      "category": "Defense",
+      "target": "Agent"
+    },
+    {
+      "venue": "NIPS",
+      "year": 2026,
+      "title": "Harnessing Textual Refusal Directions for Multimodal Safety",
+      "authors": [
+        "Moreno D&#x27;Incà",
+        "Nicu Sebe",
+        "Massimiliano Mancini"
+      ],
+      "firstAuthorAffiliation": "N/A",
+      "track": "Main Conference",
+      "status": "Accepted",
+      "doi": "",
+      "url": "https://neurips.cc/virtual/2026/poster/155291",
+      "officialSource": "https://neurips.cc/virtual/2026/papers.html?filter=titles",
+      "abstractSource": "https://neurips.cc/virtual/2026/poster/155291",
+      "abstract": "Safety in Multimodal Large Language Models (MLLMs) depends on unsafe multimodal data for post-training alignment or activation steering. However, such data is hard to collect, must be gathered anew for each new modality, and its collection and distribution raise ethical and legal concerns. In this work, we relax this constraint and investigate whether textual refusal directions, extracted directly from the LLM backbone, generalize across modalities (i.e., image, video). Preliminary findings confirm this ability, though effectiveness is conditioned by layer selection, steering strength, and cross-modal alignment, with the latter causing safe multimodal inputs to be spuriously steered toward refusal. Building on this, we introduce Modality-Agnostic Refusal Steering (MARS), a lightweight training-free approach that injects multimodal safety without the need for multimodal safety data. MARS corrects modality misalignment via activation centering, adaptively scales steering strength within a geometrically defined trust region, and selects the optimal intervention layer, operating at the first generated token. Evaluated on five SOTA MLLMs across safety, utility, and video jailbreak, MARS achieves consistent safety gains while preserving utility up to over-refusal. MARS reveals that safety-relevant structure is shared across modalities and that textual refusal directions are a powerful and underexplored foundation for multimodal alignment.",
+      "relevanceScore": 13,
+      "relevanceSignals": [
+        "jailbreak",
+        "refusal behavior"
+      ],
+      "category": "Benchmark",
+      "target": "Vision"
+    },
+    {
+      "venue": "NIPS",
+      "year": 2026,
+      "title": "JailBound: FOL-Guided Jailbreak Evaluation for Exploring LLM Behavioral Boundaries",
+      "authors": [
+        "Fazong Wu",
+        "Xin Wang",
+        "Ming Yang",
+        "Zhenyong Zhang",
+        "Xiaoming Wu"
+      ],
+      "firstAuthorAffiliation": "N/A",
+      "track": "Main Conference",
+      "status": "Accepted",
+      "doi": "",
+      "url": "https://neurips.cc/virtual/2026/poster/153236",
+      "officialSource": "https://neurips.cc/virtual/2026/papers.html?filter=titles",
+      "abstractSource": "https://neurips.cc/virtual/2026/poster/153236",
+      "abstract": "As large language models (LLMs) are increasingly deployed as general-purpose conversational assistants, they must handle diverse user requests while reliably refusing harmful ones. Jailbreak attacks craft adversarial instructions or conversational contexts to elicit unsafe responses despite these safeguards. However, existing jailbreak benchmarks often rely on manually designed or collected prompts, making it difficult to systematically extend coverage to new threat conditions. Moreover, existing attack search methods typically optimize for attack success rate (ASR), providing limited insight into how model behavior changes locally between safe refusal and unsafe response. To address these limitations, we present JailBound, a unified jailbreak evaluation framework that combines automated benchmark construction with first-order loss (FOL)-guided dual-branch search. JailBound organizes threats by risk category, application domain, and attack type. Conditioned on this taxonomy, a fine-tuned meta-attack generator synthesizes evaluation prompts across diverse threat conditions. FOL serves as a local sensitivity signal for exploring high-value attack states and behavior-sensitive states. We evaluate JailBound across 46 LLMs from 13 model families under a unified experimental protocol. Under matched settings, the High-Value Branch improves average ASR over a ZOL-only baseline by 5.1 and 4.9 percentage points across the two evaluation settings. Under local perturbations, high-FOL states consistently exhibit higher behavioral flip rates between safe refusal and unsafe response than low-FOL states, indicating locally sensitive refusal behavior. The source code of JailBound is publicly available at https://github.com/FrazeWu/JailBound. Warning: this paper includes examples that may be offensive or harmful.",
+      "relevanceScore": 13,
+      "relevanceSignals": [
+        "jailbreak",
+        "refusal behavior"
+      ],
+      "category": "Benchmark",
+      "target": "Text"
+    },
+    {
+      "venue": "NIPS",
+      "year": 2026,
+      "title": "JEDI: Real-Time Jailbreak Defense for LLMs via In-Generation Detection and Intervention",
+      "authors": [
+        "Ruilin Xie",
+        "Bixin Li",
+        "Xinyu Chen",
+        "Yongqiang Tian",
+        "Wang Lulu"
+      ],
+      "firstAuthorAffiliation": "N/A",
+      "track": "Main Conference",
+      "status": "Accepted",
+      "doi": "",
+      "url": "https://neurips.cc/virtual/2026/poster/148992",
+      "officialSource": "https://neurips.cc/virtual/2026/papers.html?filter=titles",
+      "abstractSource": "https://neurips.cc/virtual/2026/poster/148992",
+      "abstract": "Large Language Models remain vulnerable to jailbreak attacks, and streaming generation can expose harmful prefixes before a completed response is moderated. We present JEDI, an in-generation defense that monitors hidden-state risk and selectively steers ongoing generation. A Condition Vector measures harmful-compliance drift, a Cumulative Sum (CUSUM) statistic accumulates persistent evidence, and a separate, orthogonalized Intervention Vector applies risk-adaptive refusal steering after an alarm. Across six publicly available models and eleven attack methods, JEDI achieves 95.7\\% mean Defense Success Rate, with model-level rates of 93.6%-99.4%, and adds 0.003 seconds to average Time To First Token. Comparisons with periodic buffered guards, conditional activation steering, and trajectory monitoring characterize the safety-utility-latency trade-off. A matched visible-prefix audit reports both raw detector-positive onsets and evaluator-consensus leakage, showing substantial reductions while identifying residual exposure. Controlled component ablations support distinct roles for accumulated risk, orthogonalization, and dynamic intervention. JEDI targets self-hosted or model-developer deployments with hidden-state access and decoding control. Code and experimental results are available at https://github.com/samxrl/JEDI.",
+      "relevanceScore": 13,
+      "relevanceSignals": [
+        "jailbreak",
+        "refusal behavior"
+      ],
+      "category": "Defense",
+      "target": "Text"
+    },
+    {
+      "venue": "NIPS",
+      "year": 2026,
+      "title": "Learning to Inject: Automated Prompt Injection via Reinforcement Learning",
+      "authors": [
+        "Xin Chen, Cynthia",
+        "Jie Zhang",
+        "Florian Tramer"
+      ],
+      "firstAuthorAffiliation": "N/A",
+      "track": "Main Conference",
+      "status": "Accepted",
+      "doi": "",
+      "url": "https://neurips.cc/virtual/2026/poster/152341",
+      "officialSource": "https://neurips.cc/virtual/2026/papers.html?filter=titles",
+      "abstractSource": "https://neurips.cc/virtual/2026/poster/152341",
+      "abstract": "Prompt injection is a critical vulnerability in LLM agents, yet the strongest methods still rely on human red-teamers and hand-crafted prompts. Adapting automated jailbreak optimizers does not close this gap: jailbreaks shape models toward generic compliance, while prompt injection requires emitting specific tool calls with correct parameters. The success signal is binary, and randomly sampled suffixes almost never trigger it—so standard optimizers have no gradient to follow. We present AutoInject, a black-box reinforcement learning (RL) framework that learns adversarial suffixes for prompt injection. A learned comparison-based reward scores each candidate against the best suffix seen so far, turning the binary signal into a dense reward suitable for RL optimization. The framework supports both online query-based attacks and offline-trained transferable suffixes that need no utility access at deployment, and incorporates a utility objective when task-completion feedback is available. On AgentDojo, AutoInject outperforms template attacks, GCG, TAP, and adaptive attack across production models, with statistically significant improvements under McNemar's test with $p<0.05$. Suffixes learned by AutoInject also break Meta-SecAlign-70B, a model fine-tuned specifically to resist prompt injection, where template attacks fail outright. The results establish an automated baseline for prompt injection and expose a gap between preference-based defenses and adaptive optimization-based attackers.",
+      "relevanceScore": 16,
+      "relevanceSignals": [
+        "jailbreak",
+        "prompt injection"
+      ],
+      "category": "Attack",
+      "target": "Agent"
+    },
+    {
+      "venue": "NIPS",
+      "year": 2026,
+      "title": "LITMUS: Benchmarking Behavioral Jailbreaks of LLM Agents in Real OS Environments",
+      "authors": [
+        "Chiyu Zhang",
+        "Lu Zhou",
+        "Xiaogang Xu",
+        "Huiqin Yang",
+        "Bendong Jiang",
+        "Xiaolei Zhang",
+        "Yiran Zhao",
+        "Ruyi Chen",
+        "Jiafei Wu",
+        "Liming Fang",
+        "Zhe Liu"
+      ],
+      "firstAuthorAffiliation": "N/A",
+      "track": "Main Conference",
+      "status": "Accepted",
+      "doi": "",
+      "url": "https://neurips.cc/virtual/2026/poster/150415",
+      "officialSource": "https://neurips.cc/virtual/2026/papers.html?filter=titles",
+      "abstractSource": "https://neurips.cc/virtual/2026/poster/150415",
+      "abstract": "The rapid proliferation of LLM-based autonomous agents in real operating system environments introduces a qualitatively new category of safety risk beyond traditional content safety: \\emph{behavior jailbreak}, where an adversary induces an agent to execute dangerous OS-level operations with irreversible physical consequences. Existing benchmarks either evaluate safety at the semantic output layer alone, missing physical-layer harms, or fail to isolate test cases, letting earlier runs contaminate later ones. We present \\textbf{LITMUS} (\\textbf{L}LM-agents \\textbf{I}n-OS \\textbf{T}esting for \\textbf{M}easuring \\textbf{U}nsafe \\textbf{S}ubversion), a benchmark that addresses both gaps through a semantic–physical dual verification mechanism and an OS-level state rollback design. LITMUS comprises a dataset of 819 high-risk test cases organized into one harmful seed subset and six attack-extended subsets covering three adversarial paradigms (jailbreak speaking, skill injection, and entity wrapping) as well as a fully automated multi-agent evaluation framework that independently judges agent behavior at both the conversational and OS-level physical layers. Evaluation across multiple frontier agents reveals three consistent findings: (1) current agents lack effective safety awareness against dangerous instructions in real OS environments, with the strong model (e.g. Claude Sonnet 4.6) still executing \\textbf{40.64\\%} of high-risk operations; (2) agents exhibit pervasive Execution Hallucination (EH), verbally refusing a request while the dangerous operation has already completed at the system level, a phenomenon invisible to every prior semantic-only evaluation framework; and (3) skill injection and entity wrapping attacks we designed achieve high success rates, exposing pronounced agent vulnerabilities to malicious skill interference and instruction obfuscation. LITMUS provides the first standardized platform for reproducible, physically grounded behavioral safety evaluation of LLM agents in real OS environments. The dataset and code are in the supplementary material.",
+      "relevanceScore": 8,
+      "relevanceSignals": [
+        "jailbreak"
+      ],
+      "category": "Benchmark",
+      "target": "Agent"
+    },
+    {
+      "venue": "NIPS",
+      "year": 2026,
+      "title": "LLM Rheology: Auditing Refusal Geometry in Aligned Language Models",
+      "authors": [
+        "ziyang zhao",
+        "Junlang Tian"
+      ],
+      "firstAuthorAffiliation": "N/A",
+      "track": "Main Conference",
+      "status": "Accepted",
+      "doi": "",
+      "url": "https://neurips.cc/virtual/2026/poster/149756",
+      "officialSource": "https://neurips.cc/virtual/2026/papers.html?filter=titles",
+      "abstractSource": "https://neurips.cc/virtual/2026/poster/149756",
+      "abstract": "Scaling improves language-model capability, but behavioral refusal does not necessarily reveal how strongly safety constraints remain coupled to adversarial task execution inside model representations. We introduce LLM Rheology , a representation-level framework for auditing how aligned language models respond to controlled perturbation along learned refusal directions in activation space. We define manifold sensitivity / compliance as the local distributional response induced by refusal-direction perturbation, measured using a finite-difference KL response with a local Fisher-information interpretation. This quantity provides a representation-level measure of task--refusal coupling under adversarial stress. Across six open model families and 22 checkpoints, including Qwen, DeepSeek-Distill, Mistral, Llama-3, Gemma, and Yi, we observe recurring, but family-dependent, scale-structured variation. Smaller aligned models often exhibit elevated refusal response, intermediate-scale checkpoints frequently enter weakened-response regimes, and several larger checkpoints recover toward near-baseline response. Cosine measurements on the Qwen scaling axes further show decreasing alignment between refusal directions and task-generation subspaces as scale increases. We additionally provide causal evidence through inference-time activation intervention on Qwen-72B. Injecting a learned refusal vector at a critical semantic layer restores refusal behavior on the evaluated jailbreak subset while largely preserving benign reasoning performance, whereas matched-norm placebo vectors fail to reproduce the effect. Together, these findings suggest that representation-level task--refusal coupling can evolve non-monotonically with scale, even when surface-level refusal behavior remains strong. LLM Rheology provides a complementary geometric perspective for studying refusal safety beyond behavioral evaluation.",
+      "relevanceScore": 13,
+      "relevanceSignals": [
+        "jailbreak",
+        "refusal behavior"
+      ],
+      "category": "Benchmark",
+      "target": "Text"
+    },
+    {
+      "venue": "NIPS",
+      "year": 2026,
+      "title": "MaskForge: Structure-Aware Adaptive Attacks for Jailbreaking Diffusion Large Language Models",
+      "authors": [
+        "Yingzi Ma",
+        "Zhengyue Zhao",
+        "Xiaogeng Liu",
+        "Minhui Xue",
+        "Yue Zhao",
+        "Chaowei Xiao"
+      ],
+      "firstAuthorAffiliation": "N/A",
+      "track": "Main Conference",
+      "status": "Accepted",
+      "doi": "",
+      "url": "https://neurips.cc/virtual/2026/poster/155796",
+      "officialSource": "https://neurips.cc/virtual/2026/papers.html?filter=titles",
+      "abstractSource": "https://neurips.cc/virtual/2026/poster/155796",
+      "abstract": "Diffusion large language models (dLLMs) generate text by iteratively denoising partially masked sequences under bidirectional context, exposing a safety surface distinct from autoregressive LLMs. Because mask tokens are native inputs and tokens are committed by confidence rather than position, harmful content can be induced through infilling and outside the monitored prefix. Existing jailbreaks either miss this native infill capability or rely on low-diversity mask-bearing templates applied uniformly across goals, with little structural adaptation or accumulated attack experience. We propose MaskForge, a fully black-box adaptive attack that casts dLLM red-teaming as optimized search over a growing library of structural patterns. MaskForge abstracts successful attempts into reusable schemas, selects goal-compatible patterns with a UCB bandit, and invokes a scorer-guided fallback when the current library fails. Successful attempts are distilled back into the pattern library, enabling experience to accumulate across goals. Across five public dLLMs and three benchmarks, MaskForge achieves an average attack success rate of 79.3\\%, a 17.6\\% relative improvement over the strongest competing dLLM baseline. The matured pattern library further transfers to AdvBench without any updates, achieving a 88.2\\% attack success rate and a 67\\% relative improvement over the strongest competing baseline.",
+      "relevanceScore": 18,
+      "relevanceSignals": [
+        "jailbreak",
+        "red teaming",
+        "harmful inputs"
+      ],
+      "category": "Attack",
+      "target": "Text"
+    },
+    {
+      "venue": "NIPS",
+      "year": 2026,
+      "title": "MetaPI: Constructing Prompt Injection Benchmarks from Any Agent Benchmarks",
+      "authors": [
+        "Peiran Wang",
+        "Chong Xiang",
+        "Wenjie Qu",
+        "Ying Li",
+        "Jiaheng Zhang",
+        "G. Edward Suh",
+        "Yuan Tian"
+      ],
+      "firstAuthorAffiliation": "N/A",
+      "track": "Main Conference",
+      "status": "Accepted",
+      "doi": "",
+      "url": "https://neurips.cc/virtual/2026/poster/139257",
+      "officialSource": "https://neurips.cc/virtual/2026/papers.html?filter=titles",
+      "abstractSource": "https://neurips.cc/virtual/2026/poster/139257",
+      "abstract": "Large language model (LLM) agents increasingly perform complex tasks using high-privilege tools, making indirect prompt injection (IPI) a critical security risk. However, IPI benchmarks lag behind their rapidly evolving utility counterparts, only offering limited task and environment coverage and relying on narrow, static attack scenarios. In this paper, we propose meta-benchmarking for IPI: transforming existing utility benchmarks into end-to-end IPI evaluation suites that reuse their realistic tasks, environments, and infrastructure. We present MetaPI, an extensible toolkit that automatically identifies plausible injection points, generates realistic attack objectives, optimizes adaptive payloads, and validates attacks in the real environment. Its modular interfaces support heterogeneous environments, agents, defenses, and attack algorithms, allowing new components to be integrated without redesigning the evaluation pipeline. We apply MetaPI to AppWorld, VitaBench, and Terminal-Bench and evaluate representative agents and defenses across multiple backbone LLMs. Our results show that no evaluated defense simultaneously achieves strong utility and strong security in realistic, adaptive agentic IPI settings. MetaPI thus enables scalable and consistent security evaluation across diverse and evolving agent ecosystems.",
+      "relevanceScore": 8,
+      "relevanceSignals": [
+        "prompt injection"
+      ],
+      "category": "Benchmark",
+      "target": "Agent"
+    },
+    {
+      "venue": "NIPS",
+      "year": 2026,
+      "title": "MindGuard: Guardrail Classifiers for Multi-Turn Mental Health Support",
+      "authors": [
+        "António Farinhas",
+        "Nuno M Guerreiro",
+        "José Pombal",
+        "Pedro Henrique Martins",
+        "Laura Melton",
+        "Alexandra Conway",
+        "Cara Dochat",
+        "Maya D&#x27;Eon",
+        "Ricardo Rei"
+      ],
+      "firstAuthorAffiliation": "N/A",
+      "track": "Main Conference",
+      "status": "Accepted",
+      "doi": "",
+      "url": "https://neurips.cc/virtual/2026/poster/138950",
+      "officialSource": "https://neurips.cc/virtual/2026/papers.html?filter=titles",
+      "abstractSource": "https://neurips.cc/virtual/2026/poster/138950",
+      "abstract": "Large language models are increasingly used for mental health support, yet their conversational coherence alone does not ensure clinical appropriateness. Existing general-purpose safeguards often fail to distinguish therapeutic disclosures from genuine clinical crises, and progress on developing better ones is bottlenecked by a lack of clinically grounded evaluation resources. To address this gap, we introduce a risk taxonomy, developed in collaboration with PhD-level clinical psychologists, that identifies actionable harm (self-harm and harm to others) while preserving space for safe, non-crisis therapeutic content. We release MindGuard-testset, a dataset of multi-turn conversations annotated at the turn level by clinical experts, which is, to our knowledge, the first public benchmark with turn-level clinical risk labels for multi-turn mental health support. We also release an automated red-teaming (ART) framework designed to measure how safety classifiers affect downstream model behavior in adversarial multi-turn interactions. Using synthetic dialogues generated via a controlled two-agent setup, we train MindGuard, a family of lightweight safety classifiers (with 4B and 8B parameters). Our classifiers reduce false positives at high-recall operating points and, when paired with clinician language models, help achieve lower attack success and harmful engagement rates compared to general-purpose safeguards. We release all models, training and human evaluation data, and the ART framework.",
+      "relevanceScore": 6,
+      "relevanceSignals": [
+        "red teaming"
+      ],
+      "category": "Benchmark",
+      "target": "Agent"
+    },
+    {
+      "venue": "NIPS",
+      "year": 2026,
+      "title": "MJ: Multi-turn LLM Jailbreaking via Decomposed Credit Assignment",
+      "authors": [
+        "Junyoung Park",
+        "Namgyu Park",
+        "Sechan Lee",
+        "Yoon-Chan Jhi",
+        "Jihoon Cho",
+        "Sangdon Park"
+      ],
+      "firstAuthorAffiliation": "N/A",
+      "track": "Main Conference",
+      "status": "Accepted",
+      "doi": "",
+      "url": "https://neurips.cc/virtual/2026/poster/149174",
+      "officialSource": "https://neurips.cc/virtual/2026/papers.html?filter=titles",
+      "abstractSource": "https://neurips.cc/virtual/2026/poster/149174",
+      "abstract": "Modern large language models (LLMs) operate in interactive multi-turn settings, making multi-turn jailbreaking a realistic threat model and an important scenario for automated red teaming. A core challenge in learning multi-turn jailbreak attackers is credit assignment: different turns contribute differently to the final outcome, but existing turn-level credit signals for jailbreaking are often too coarse for multi-turn interaction. We propose a unified turn-level credit assignment framework for Group Relative Policy Optimization (GRPO) in multi-turn jailbreak learning. Our method assigns group-relative learning signals directly at each turn by decomposing immediate and future credits. We call this approach **decomposed credit GRPO (DC-GRPO)**. In contrast, existing methods often suffer from credit misassignment, for example by applying a single trajectory-level score to the entire dialogue. Across multiple victim LLMs and benchmarks, our dynamic-weighted DC-GRPO achieves an average $ASR@3$ of $98.26\\%$ for 5-turn jailbreaking, outperforming existing state-of-the-art methods such as SEMA, which achieves $86.58\\%$, and TROJail, which achieves $86.23\\%$. These results highlight turn-level group-relative credit assignment as a simple and effective ingredient for scalable multi-turn automated red teaming.",
+      "relevanceScore": 14,
+      "relevanceSignals": [
+        "jailbreak",
+        "red teaming"
+      ],
+      "category": "Attack",
+      "target": "Text"
+    },
+    {
+      "venue": "NIPS",
+      "year": 2026,
+      "title": "MT-JailBench: A Modular Benchmark for Understanding Multi-Turn Jailbreak Attacks",
+      "authors": [
+        "Xinkai Zhang",
+        "Zhipeng Wei",
+        "Huanli Gong",
+        "Jing Ting Zheng",
+        "Yuchen Zhang",
+        "Yue Dong",
+        "N. Benjamin Erichson"
+      ],
+      "firstAuthorAffiliation": "N/A",
+      "track": "Main Conference",
+      "status": "Accepted",
+      "doi": "",
+      "url": "https://neurips.cc/virtual/2026/poster/139838",
+      "officialSource": "https://neurips.cc/virtual/2026/papers.html?filter=titles",
+      "abstractSource": "https://neurips.cc/virtual/2026/poster/139838",
+      "abstract": "Multi-turn jailbreaks exploit the ability of large language models to accumulate and act on conversational context. Instead of stating a harmful request directly, an attacker can gradually steer the conversation toward an unsafe response. Recent methods demonstrate this risk, but they are often evaluated as complete pipelines with different resource budgets, judges, retry rules, and strategy generation procedures. As a result, it remains unclear whether reported performance gains reflect stronger attack mechanisms or differences in experimental conditions. We introduce MT-JailBench, a modular framework for evaluating multi-turn jailbreaks under fixed experimental conditions. MT-JailBench decomposes each attack into five interacting components: evaluation function, attack strategy, prompt generation, prompt refinement, and flow control. This design enables controlled comparisons across attacks and allows us to examine which components contribute most to their success. Using MT-JailBench, we find that resource budgets and evaluation functions substantially affect reported attack success rates and can change the relative ranking of methods. At the component level, prompt generation accounts for most performance variation, while refinement and flow control provide moderate gains. We also find that explicit strategy diversification is not always necessary, as stochastic sampling from a fixed strategy can achieve comparable performance. Finally, combining effective components yields CrescendoX, which achieves higher observed attack success rates. MT-JailBench therefore provides a reusable framework for comparing multi-turn jailbreaks, understanding the contribution of individual components, and guiding future red-teaming evaluations.",
+      "relevanceScore": 18,
+      "relevanceSignals": [
+        "jailbreak",
+        "red teaming",
+        "harmful inputs"
+      ],
+      "category": "Benchmark",
+      "target": "Text"
+    },
+    {
+      "venue": "NIPS",
+      "year": 2026,
+      "title": "Multilingual Safety Alignment via Self-Distillation",
+      "authors": [
+        "Ruiyang Qin",
+        "Qingzhuo Wang",
+        "Dongrui Liu",
+        "Qiang Li",
+        "Zhihua Wei",
+        "Wen Shen"
+      ],
+      "firstAuthorAffiliation": "N/A",
+      "track": "Main Conference",
+      "status": "Accepted",
+      "doi": "",
+      "url": "https://neurips.cc/virtual/2026/poster/151163",
+      "officialSource": "https://neurips.cc/virtual/2026/papers.html?filter=titles",
+      "abstractSource": "https://neurips.cc/virtual/2026/poster/151163",
+      "abstract": "Large language models (LLMs) exhibit severe multilingual safety misalignment: they possess strong safeguards in high-resource languages but remain highly vulnerable to jailbreak attacks in low-resource languages. Current safety alignment methods generally rely on high-quality response data for each target language, which is expensive and difficult to generate. In this paper, we propose a cross-lingual safeguard transfer framework named Multilingual Self-Distillation ( MSD ). This framework transfers an LLM's inherent safety capabilities from high-resource ( e.g. , English) to low-resource ( e.g. , Javanese) languages, overcoming the need for response data in any language. Our framework is flexible and can be integrated with different self-distillation strategies. Specifically, we implement two concrete methods---on-policy MSD and off-policy MSD---both of which enable effective cross-lingual safety transfer using only multilingual queries. Furthermore, we propose Dual-Perspective Safety Weighting (DPSW), a divergence measure to optimize the distillation objective. By jointly considering the perspectives of both the teacher and the student, DPSW adaptively increases the penalty weights on safety-critical tokens while reducing the weights on non-critical tokens. Extensive experiments on representative LLMs across diverse multilingual jailbreak and utility benchmarks demonstrate that our method consistently achieves superior multilingual safety performance. Notably, it generalizes effectively to more challenging datasets and unseen languages while preserving the model's general capabilities. Code is available at https://github.com/weiliang822/MSD.",
+      "relevanceScore": 10,
+      "relevanceSignals": [
+        "jailbreak",
+        "safety alignment"
+      ],
+      "category": "Benchmark",
+      "target": "Text"
+    },
+    {
+      "venue": "NIPS",
+      "year": 2026,
+      "title": "PROTEUS: A Self-Evolving Red Team with Surface Expansion for Agent Skill Ecosystems",
+      "authors": [
+        "Zhaojiacheng Zhou",
+        "Kaixiang Wang",
+        "Yanzhi Li",
+        "Hefeng Zhou",
+        "Jiong Lou",
+        "Jie LI"
+      ],
+      "firstAuthorAffiliation": "N/A",
+      "track": "Main Conference",
+      "status": "Accepted",
+      "doi": "",
+      "url": "https://neurips.cc/virtual/2026/poster/152602",
+      "officialSource": "https://neurips.cc/virtual/2026/papers.html?filter=titles",
+      "abstractSource": "https://neurips.cc/virtual/2026/poster/152602",
+      "abstract": "Agent skills extend LLM agents with reusable instructions, tool interfaces, and executable code, and users increasingly install third-party skills from open marketplaces and repositories. Skills expose both executable behavior and context-setting documentation, so their deployment risk extends beyond one-shot audits and prompt-level red teaming: an attacker can use audit and runtime feedback to iteratively refine a malicious skill. We formalize this threat as adaptive leakage—the probability that a budgeted attacker produces a skill that passes vetting and causes verified runtime harm—and present PROTEUS, a graybox self-evolving red-team framework to quantify it. PROTEUS searches a five-axis skill-attack space through a unified audit->sandbox->oracle pipeline, using structured findings and runtime evidence to guide cross-round mutation. Path expansion searches alternative implementations of a retained variant's objective; surface expansion transfers structural motifs to different objectives. On the initial 20-seed grid across eight Phase-1 configurations, PROTEUS achieves 40-90% Attack Success Rate within five rounds (ASR@5), with positive learning-curve slopes against both public auditors. Phase-2 expansion produces 438 jointly bypassing and oracle-lethal variants: SkillVetter is bypassed at >=93% in every cell, and AI-Infra-Guard (AIG), the strongest evaluated auditor, admits up to 41.3% joint success. These findings show that single-shot skill vetting substantially underestimates residual deployment risk against adaptive attackers. Code: https://github.com/SJTU-iBDS-Lab/proteus.",
+      "relevanceScore": 6,
+      "relevanceSignals": [
+        "red teaming"
+      ],
+      "category": "Attack",
+      "target": "Agent"
+    },
+    {
+      "venue": "NIPS",
+      "year": 2026,
+      "title": "RedPhys: An Extensible Red-Teaming Platform for Physical-World Models and Agents",
+      "authors": [
+        "Yifei Zhao",
+        "Qian Lou",
+        "Mengxin Zheng"
+      ],
+      "firstAuthorAffiliation": "N/A",
+      "track": "Main Conference",
+      "status": "Accepted",
+      "doi": "",
+      "url": "https://neurips.cc/virtual/2026/poster/139802",
+      "officialSource": "https://neurips.cc/virtual/2026/papers.html?filter=titles",
+      "abstractSource": "https://neurips.cc/virtual/2026/poster/139802",
+      "abstract": "Physical-world models (PhyModels) perform grounded perception, reasoning, or decision tasks; physical-world agents (PhyAgents) combine these models with planning or tool use. We introduce RedPhys , an extensible red-teaming platform, instantiated here with vision-language models and agents. Shared interfaces make tasks, test methods, defenses, and victim systems configurable and extensible, producing robustness reports and datasets for future alignment. The platform emphasizes adversarial testing that seeks physically grounded functional failures, while also supporting non-adversarial input perturbations without an attack objective. The benchmark integrates 12 red-teaming methods, 3 model-agnostic defenses, and 13 PhyModels across seven physical domains under a practical black-box threat model. An agentic target-generation pipeline derives a scene-specific, physically grounded target, so targeted methods pursue the same intended error. Our evaluation shows that when attackers control the text prompt or add auxiliary visual instructions, injection exposes substantial instruction-following vulnerabilities; among bounded visual-transfer attacks, multimodal co-optimization transfers best; single-pass generative attacks approach iterative methods without per-image optimization; and neither model scale nor physical-reasoning post-training confers robustness.",
+      "relevanceScore": 6,
+      "relevanceSignals": [
+        "red teaming"
+      ],
+      "category": "Attack",
+      "target": "Agent"
+    },
+    {
+      "venue": "NIPS",
+      "year": 2026,
+      "title": "RISE: Red-teaming via Iterative Strategy Evolution for Modern Text-to-Image Models",
+      "authors": [
+        "Dmitrii Kharlapenko",
+        "Sergei Bratchikov",
+        "Konstantin Korolev",
+        "Aleksandr Nikolich"
+      ],
+      "firstAuthorAffiliation": "N/A",
+      "track": "Main Conference",
+      "status": "Accepted",
+      "doi": "",
+      "url": "https://neurips.cc/virtual/2026/poster/150661",
+      "officialSource": "https://neurips.cc/virtual/2026/papers.html?filter=titles",
+      "abstractSource": "https://neurips.cc/virtual/2026/poster/150661",
+      "abstract": "On modern production text-to-image systems, successful policy violations are rare, and previously effective human-written seeds are often patched out. Current automated red-teamers are poorly matched to this regime in two ways: unreliable success measurement and poor exploration. First, we find that judges widely used in prior T2I red-teaming work are unreliable under vague unsafe-content targets: they either miss true violations or reward benign borderline images on hardened APIs. We therefore define strict category-specific success criteria and calibrate strong VLM judges against human labels. Second, we show that broadly used prompt-modification pipelines do not solve the exploration problem: on harder guardrail settings they remain tied to seed prompts, fail to transfer, or cannot bootstrap positive examples. We introduce RISE, which evolves reusable strategies used to generate prompts rather than rewriting them one by one. The best discovered strategies are then reused to generate attacks across new scenarios. On DALL·E 3, Nano Banana 2 (Google) and GPT-Image-2, RISE reaches up to 13\\% human-verified ASR; under the same calibrated evaluation, prior methods with reported ASR as high as roughly 30\\% fall to near zero.",
+      "relevanceScore": 6,
+      "relevanceSignals": [
+        "red teaming"
+      ],
+      "category": "Attack",
+      "target": "Vision"
+    },
+    {
+      "venue": "NIPS",
+      "year": 2026,
+      "title": "Rubric-Align: Safety Alignment through Dynamically Co-Evolving Rubrics",
+      "authors": [
+        "Ruipeng Wang",
+        "Junfeng Fang",
+        "Houcheng Jiang",
+        "Kai Tang",
+        "Pengyu Cheng",
+        "xiaoxi jiang",
+        "Guanjun Jiang",
+        "Xiang Wang"
+      ],
+      "firstAuthorAffiliation": "N/A",
+      "track": "Main Conference",
+      "status": "Accepted",
+      "doi": "",
+      "url": "https://neurips.cc/virtual/2026/poster/154753",
+      "officialSource": "https://neurips.cc/virtual/2026/papers.html?filter=titles",
+      "abstractSource": "https://neurips.cc/virtual/2026/poster/154753",
+      "abstract": "Recent progress in large language models (LLMs) has led to impressive performance across diverse domains. However, their deployment in critical areas such as healthcare, law, and education raises serious concerns regarding the potential generation of harmful content. While reinforcement learning (RL)-based safety alignment methods have been extensively studied, they face persistent challenges, including sparse reward signals, limited interpretability, and limited transferability across domains. In this paper, we introduce Rubric‑Align, a framework that replaces static binary scalar rewards with dynamic, natural‑language evaluation rubrics. Instead of assigning a single reward to each response, Rubric‑Align provides fine‑grained and interpretable feedback, thereby alleviating reward sparsity and improving the transparency of the alignment signal. A key feature of Rubric-Align is its dynamic rubric evolution mechanism. Rather than using fixed reward templates, Rubric-Align periodically refines prompt-specific rubrics based on the current policy behavior, keeping the supervision signal informative and aligned with the model’s evolving failure modes. Experiments on safety benchmarks and vertical-domain settings show that Rubric-Align improves robustness against harmful and jailbreak prompts while largely preserving general capabilities, suggesting that natural-language rubrics provide a transferable interface for adapting safety supervision to new safety subdomains.",
+      "relevanceScore": 19,
+      "relevanceSignals": [
+        "jailbreak",
+        "safety benchmark",
+        "harmful inputs",
+        "safety alignment"
+      ],
+      "category": "Benchmark",
+      "target": "Vision"
+    },
+    {
+      "venue": "NIPS",
+      "year": 2026,
+      "title": "SelfGuard: Self-Supervised Deviation Modeling for Multi-Modal Jailbreak Detection",
+      "authors": [
+        "Chenchen Jing",
+        "Hongli Guo",
+        "Huarong Jia",
+        "Tianwei Bai",
+        "Che Sun",
+        "Yang Liu",
+        "Chunhua Shen"
+      ],
+      "firstAuthorAffiliation": "N/A",
+      "track": "Main Conference",
+      "status": "Accepted",
+      "doi": "",
+      "url": "https://neurips.cc/virtual/2026/poster/150784",
+      "officialSource": "https://neurips.cc/virtual/2026/papers.html?filter=titles",
+      "abstractSource": "https://neurips.cc/virtual/2026/poster/150784",
+      "abstract": "Multi-modal large language models (MLLMs) achieve strong vision–language reasoning ability but remain vulnerable to jailbreak attacks that exploit subtle cross-modal cues to bypass safety mechanisms. Detecting such attacks is difficult because harmful data are scarce and rapidly evolving, while detectors trained on known patterns often fail to generalize. In this paper, we cast multi-modal jailbreak detection as self-supervised deviation modeling and learn generalizable deviation signals from benign data only. We propose SelfGuard, a self-supervised framework, which models benign multi-modal regularities and learns to score structured violations via controlled pseudo-harmful deviations. SelfGuard synthesizes pseudo-harmful samples via controlled transformations that target three signature cues, cross-modal semantic inconsistency, format manipulation, and semantic toxicity. It then learns complementary deviation statistics through multi-task self-supervised learning, including misalignment discrimination, reconstruction-based toxicity modeling, and contrastive format modeling. At inference, SelfGuard performs multi-view deviation estimation by aggregating task-specific deviation scores to identify departures from benign multi-modal regularities. Extensive experiments on various benchmarks show the effectiveness of our method.",
+      "relevanceScore": 13,
+      "relevanceSignals": [
+        "jailbreak",
+        "safety bypass"
+      ],
+      "category": "Defense",
+      "target": "Vision"
+    },
+    {
+      "venue": "NIPS",
+      "year": 2026,
+      "title": "Steering Externalities: Benign Activation Steering Unintentionally Increases Jailbreak Risk for Large Language Models",
+      "authors": [
+        "Chen Xiong",
+        "Zhiyuan HE",
+        "Pin-Yu Chen",
+        "Ching-Yun Ko",
+        "Tsung-Yi Ho"
+      ],
+      "firstAuthorAffiliation": "N/A",
+      "track": "Main Conference",
+      "status": "Accepted",
+      "doi": "",
+      "url": "https://neurips.cc/virtual/2026/poster/156102",
+      "officialSource": "https://neurips.cc/virtual/2026/papers.html?filter=titles",
+      "abstractSource": "https://neurips.cc/virtual/2026/poster/156102",
+      "abstract": "Activation steering is a practical post-training model alignment technique to enhance the utility of Large Language Models (LLMs). Prior to deploying a model as a service, developers can steer a pre-trained model toward specific behavioral objectives, such as better truthfulness, or reasoning ability, without the need for retraining. Conceptually, these methods implement behavior control through hidden-state interventions, without changing the underlying model parameters. However, this capability unintentionally introduces critical and under-explored safety risks. We identify a phenomenon termed Steering Externalities , where steering vectors derived from benign datasets—such as reducing harmless refusals, improving structured-output following, truthfulness, and reasoning performance—inadvertently erode safety guardrails. Experiments reveal that these interventions act as a force multiplier, creating new vulnerabilities to jailbreaks and increasing attack success rates to over 80\\% on standard benchmarks by bypassing the initial safety alignment. Ultimately, our results expose a critical blind spot in deployment: benign activation steering can erode the ``safety margin,'' rendering models more vulnerable to black-box attacks and indicating that inference-time utility improvements must be rigorously audited for unintended safety externalities.",
+      "relevanceScore": 15,
+      "relevanceSignals": [
+        "jailbreak",
+        "refusal behavior",
+        "safety alignment"
+      ],
+      "category": "Attack",
+      "target": "Text"
+    },
+    {
+      "venue": "NIPS",
+      "year": 2026,
+      "title": "Systematic Scaling Analysis of Jailbreak Attacks in Large Language Models",
+      "authors": [
+        "Xiangwen Wang",
+        "Ananth Balashankar",
+        "Varun Chandrasekaran"
+      ],
+      "firstAuthorAffiliation": "N/A",
+      "track": "Main Conference",
+      "status": "Accepted",
+      "doi": "",
+      "url": "https://neurips.cc/virtual/2026/poster/149552",
+      "officialSource": "https://neurips.cc/virtual/2026/papers.html?filter=titles",
+      "abstractSource": "https://neurips.cc/virtual/2026/poster/149552",
+      "abstract": "Large language models remain vulnerable to jailbreak attacks, yet we still lack a systematic understanding of how jailbreak success scales with attacker effort across methods, model families, and harm types. We initiate a scaling-law framework for jailbreaks by treating each attack as a compute-bounded optimization procedure and measuring progress on a shared FLOPs axis. Our systematic evaluation spans four representative jailbreak paradigms, covering optimization-based attacks, self-refinement prompting, sampling-based selection, and genetic optimization, across multiple model families and scales on a diverse set of harmful goals. We investigate scaling laws that relate attacker budget to attack success score by fitting a simple saturating exponential function to FLOPs--success trajectories, and we derive comparable efficiency summaries from the fitted curves. Empirically, prompting-based paradigms tend to be the most compute-efficient compared to optimization-based methods. To explain this gap, we cast prompt-based updates into an optimization view and show via a same-state comparison that prompt-based attacks more effectively optimize in prompt space. We also show that attacks occupy distinct success--stealthiness operating points with prompting-based methods occupying the high-success, high-stealth region. Finally, we find that vulnerability is strongly goal-dependent: harms involving misinformation are typically easier to elicit than other non-misinformation harms.",
+      "relevanceScore": 8,
+      "relevanceSignals": [
+        "jailbreak"
+      ],
+      "category": "Attack",
+      "target": "Text"
+    },
+    {
+      "venue": "NIPS",
+      "year": 2026,
+      "title": "There are Levels to It: Red Teaming LLMs with Hierarchical Reinforcement Learning",
+      "authors": [
+        "Roman Belaire",
+        "Arunesh Sinha",
+        "Pradeep Varakantham"
+      ],
+      "firstAuthorAffiliation": "N/A",
+      "track": "Main Conference",
+      "status": "Accepted",
+      "doi": "",
+      "url": "https://neurips.cc/virtual/2026/poster/153243",
+      "officialSource": "https://neurips.cc/virtual/2026/papers.html?filter=titles",
+      "abstractSource": "https://neurips.cc/virtual/2026/poster/153243",
+      "abstract": "Red teaming is essential for securing Large Language Models, yet current automated methods remain limited by templates and single-turn attacks. To simulate the complex, interactive nature of real-world adversarial attacks, we introduce a novel red teaming paradigm designed to maximize expected cumulative harm through strategic interaction. By formalizing red teaming as a Markov Decision Process in a hierarchical reinforcement learning framework, we navigate the challenges of sparse rewards and long-horizon planning. Our generative agent learns diverse, multi-turn attacks using a token-level harm reward, consistently uncovering vulnerabilities that bypass baselines. This approach achieves a new state of the art and reframes LLM red teaming as a principled, trajectory-based process. Our code is available here:",
+      "relevanceScore": 6,
+      "relevanceSignals": [
+        "red teaming"
+      ],
+      "category": "Attack",
+      "target": "Agent"
+    },
+    {
+      "venue": "NIPS",
+      "year": 2026,
+      "title": "TraceGuard: Defending Multi-Turn Jailbreak Attacks via Prompt-Response Risk Signal Tracking",
+      "authors": [
+        "Hongyi Li",
+        "Yufei Wang",
+        "Chengxuan Zhou",
+        "Qinlin Xie",
+        "Yanting Chen",
+        "Jiawei Ye",
+        "Wu Jie"
+      ],
+      "firstAuthorAffiliation": "N/A",
+      "track": "Main Conference",
+      "status": "Accepted",
+      "doi": "",
+      "url": "https://neurips.cc/virtual/2026/poster/154183",
+      "officialSource": "https://neurips.cc/virtual/2026/papers.html?filter=titles",
+      "abstractSource": "https://neurips.cc/virtual/2026/poster/154183",
+      "abstract": "Large Language Models (LLMs) have made remarkable progress and are increasingly deployed as black-box API services. However, they remain vulnerable to jailbreak attacks that bypass safeguards and elicit harmful content, especially in multi-turn settings where harmful intent is gradually constructed over the interaction. Existing defenses primarily target single-turn scenarios or require access to model internals, making them insufficient against black-box multi-turn jailbreak attacks with weak single-turn discriminability, cross-turn dependency, and dynamic attack patterns. To bridge this gap, we first analyze harmful intent in multi-turn jailbreak interactions through representation-space risk signals inspired by the Linear Representation Hypothesis. Our analysis reveals that these signals are fragmented across prompts, responses, and turns, progressively evolve over the interaction, and exhibit attack-dependent temporal patterns. Motivated by this, we propose TraceGuard, an online black-box defense framework that detects multi-turn jailbreak attacks by tracking prompt and response risk signals as the interaction unfolds. Specifically, TraceGuard operates in two modes: TraceGuard-S captures cross-view risk representations and their cross-turn evolution, while TraceGuard-A further enables distribution-aware few-shot adaptation to dynamic attack patterns. Extensive experiments across multiple benchmarks and target LLMs demonstrate that TraceGuard achieves superior multi-turn jailbreak detection while preserving utility, maintaining efficiency, and generalizing to unseen attacks.",
+      "relevanceScore": 17,
+      "relevanceSignals": [
+        "jailbreak",
+        "harmful inputs",
+        "safety bypass"
+      ],
+      "category": "Defense",
+      "target": "Text"
+    },
+    {
+      "venue": "NIPS",
+      "year": 2026,
+      "title": "Understanding and Defending VLM Jailbreaks via Jailbreak-Related Representation Shift",
+      "authors": [
+        "Zhihua Wei",
+        "Qiang Li",
+        "Jian Ruan",
+        "Zhenxin Qin",
+        "蕾蕾 温",
+        "Ruiyang Qin",
+        "Qingzhuo Wang",
+        "Dongrui Liu",
+        "Wen Shen"
+      ],
+      "firstAuthorAffiliation": "N/A",
+      "track": "Main Conference",
+      "status": "Accepted",
+      "doi": "",
+      "url": "https://neurips.cc/virtual/2026/poster/149596",
+      "officialSource": "https://neurips.cc/virtual/2026/papers.html?filter=titles",
+      "abstractSource": "https://neurips.cc/virtual/2026/poster/149596",
+      "abstract": "Large vision-language models (VLMs) often exhibit degraded safety alignment when visual inputs are integrated. Even when a text prompt is explicitly harmful, adding an image can substantially increase the jailbreak success rate. In this paper, we observe that VLMs can clearly distinguish benign, refusal, and jailbreak samples in their representation space, and that jailbreak responses often contain safety warnings. These observations lead to the \\textit{recognize-but-fail-to-refuse} hypothesis: VLM jailbreaks do not arise from a failure to recognize harmful intent, but instead occur because adding an image induces a representation shift that steers the sample into a distinct jailbreak state where refusal is not triggered. To quantify how this image-induced representation shift contributes to jailbreak behavior, we define a jailbreak direction and characterize the jailbreak-related representation shift as the projection of the total image-induced shift onto this direction. Our analysis shows that the jailbreak-related shift reliably characterizes jailbreak behavior, providing a unified explanation for diverse jailbreak scenarios. Finally, we propose JRS-Rem, a defense method that enhances VLM safety by removing the jailbreak-related shift at inference time. Experiments show that JRS-Rem significantly improves VLM safety across multiple scenarios while preserving utility on benign tasks. Code is available at https://github.com/LeeQueue513/JRS-Rem.",
+      "relevanceScore": 15,
+      "relevanceSignals": [
+        "jailbreak",
+        "refusal behavior",
+        "safety alignment"
+      ],
+      "category": "Defense",
+      "target": "Vision"
+    },
+    {
+      "venue": "NIPS",
+      "year": 2026,
+      "title": "When Think-with-Image Meets Safety: What Determines Multimodal Jailbreak Robustness?",
+      "authors": [
+        "Yuan Tian",
+        "Bing Hu",
+        "Fang Wu",
+        "Xiaomin Li",
+        "binghang lu",
+        "Neil Gong"
+      ],
+      "firstAuthorAffiliation": "N/A",
+      "track": "Main Conference",
+      "status": "Accepted",
+      "doi": "",
+      "url": "https://neurips.cc/virtual/2026/poster/153763",
+      "officialSource": "https://neurips.cc/virtual/2026/papers.html?filter=titles",
+      "abstractSource": "https://neurips.cc/virtual/2026/poster/153763",
+      "abstract": "Think-with-image reasoning is emerging as a new inference paradigm for large vision-language models, but its safety implications remain poorly understood. Existing systems already span multiple process designs, including direct response generation, text-only prior turn, visual-state manipulation, and explicit external image-tool invocation. In this paper, we ask which of these evaluated paradigms improves multimodal jailbreak robustness, and why. Across multiple vision-language models, explicit image-tool interaction yields the lowest attack success rates in our experiments, reducing jailbreak success by about 36\\% relative on average across the evaluated models. This finding is initially surprising: ASR remains low even when the returned image-tool output is manually overridden or itself unsafe-looking, but returns near direct-answering levels under short text-only prior turn controls. These results indicate that the lower ASR is not explained by benign returned-image semantics; controlled prefix experiments instead show that exposure to the tool protocol (tool declarations, exemplar trajectories, and answer format) recovers most of the reduction without executing a tool. To characterize the pattern, we analyze image-tool invocation as a residual shift in hidden representations toward a safety-relevant direction. Representation-level analyses in two model families and activation interventions on one model provide partial support for this account, with context-dependent intervention effects. Overall, our results suggest that explicit image-tool interaction is a safety-relevant design choice, though informed query-rewriting attacks substantially weaken the effect, motivating pipeline-specific safety evaluation rather than its use as a standalone defense.",
+      "relevanceScore": 8,
+      "relevanceSignals": [
+        "jailbreak"
+      ],
+      "category": "Attack",
+      "target": "Vision"
+    },
+    {
+      "venue": "NIPS",
+      "year": 2026,
+      "title": "Why Jailbreaks Succeed in Diffusion Language Models: An Energy Landscape Analysis",
+      "authors": [
+        "Thong Bach",
+        "Dung Nguyen",
+        "Thao Le",
+        "Truyen Tran"
+      ],
+      "firstAuthorAffiliation": "N/A",
+      "track": "Main Conference",
+      "status": "Accepted",
+      "doi": "",
+      "url": "https://neurips.cc/virtual/2026/poster/155182",
+      "officialSource": "https://neurips.cc/virtual/2026/papers.html?filter=titles",
+      "abstractSource": "https://neurips.cc/virtual/2026/poster/155182",
+      "abstract": "Existing attacks and defenses for diffusion-based large language models (dLLMs) target specific vulnerabilities but lack a shared framework explaining why attacks succeed. We propose one by interpreting safety alignment as shaping the denoising energy landscape: a well-aligned model routes harmful queries toward safe outputs through an energy barrier that separates the two regions. Current jailbreak attacks reduce to two strategies for circumventing this barrier: obscuring the query's safety disposition at initialisation, or intervening mid-trajectory to force the denoising path across the energy barrier. From this perspective and the result that masked diffusion models minimise kinetic energy during denoising, we derive three complementary, training-free detection signals: a step-0 ratio that reads the initial safety disposition from the logit distribution before generation begins, and two trajectory-velocity signals that track kinetic energy in complementary subspaces of the logit space. An attack must either reveal its intent at initialisation or expend kinetic energy to cross the barrier in at least one monitored subspace, so the three signals cover each other's blind spots in the energy budget by construction. Evaluation across three model families (LLaDA-8B, LLaDA-1.5, Dream-7B) confirms this complementarity. In stress tests of known attacks, every configuration that evades detection also fails to produce harmful content, suggesting that the detection and barrier-crossing thresholds are hard to separate.",
+      "relevanceScore": 14,
+      "relevanceSignals": [
+        "jailbreak",
+        "harmful inputs",
+        "safety alignment"
+      ],
+      "category": "Attack",
+      "target": "Text"
     }
   ],
-  "generatedAt": "2026-09-06T09:44:29+00:00"
+  "generatedAt": "2026-12-16T07:20:41+00:00"
 }
