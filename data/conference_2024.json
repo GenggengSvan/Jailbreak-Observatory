@@ -1,0 +1,39 @@
+{
+  "eligibility": "Official accepted-paper/program index plus IEEE Xplore proceedings; abstracts are used only for relevance and classification.",
+  "sources": [
+    {
+      "venue": "ICASSP",
+      "year": 2024,
+      "url": "https://cmsworkshops.com/ICASSP2024/papers/accepted_papers.php",
+      "paperCount": 1
+    }
+  ],
+  "papers": [
+    {
+      "venue": "ICASSP",
+      "year": 2024,
+      "title": "FuzzLLM: A Novel and Universal Fuzzing Framework for Proactively Discovering Jailbreak Vulnerabilities in Large Language Models",
+      "authors": [
+        "Dongyu Yao",
+        "Jianshu Zhang",
+        "Ian G. Harris",
+        "Marcel Carlsson"
+      ],
+      "firstAuthorAffiliation": "Wuhan University",
+      "track": "ICASSP 2024",
+      "status": "Published",
+      "doi": "10.1109/icassp48485.2024.10448041",
+      "url": "https://doi.org/10.1109/icassp48485.2024.10448041",
+      "officialSource": "https://cmsworkshops.com/ICASSP2024/papers/accepted_papers.php",
+      "abstractSource": "https://ieeexplore.ieee.org/document/10448041/",
+      "abstract": "Jailbreak vulnerabilities in Large Language Models (LLMs), which exploit meticulously crafted prompts to elicit content that violates service guidelines, have captured the attention of research communities. While model owners can defend against individual jailbreak prompts through safety training strategies, this relatively passive approach struggles to handle the broader category of similar jailbreaks. To tackle this issue, we introduce FuzzLLM, an automated fuzzing framework designed to proactively test and discover jailbreak vulnerabilities in LLMs. We utilize templates to capture the structural integrity of a prompt and isolate key features of a jailbreak class as constraints. By integrating different base classes into powerful combo attacks and varying the elements of constraints and prohibited questions, FuzzLLM enables efficient testing with reduced manual effort. Extensive experiments demonstrate FuzzLLM’s effectiveness and comprehensiveness in vulnerability discovery across various LLMs.",
+      "relevanceScore": 8,
+      "relevanceSignals": [
+        "jailbreak"
+      ],
+      "category": "Attack",
+      "target": "Text"
+    }
+  ],
+  "generatedAt": "2026-12-16T08:53:46+00:00"
+}

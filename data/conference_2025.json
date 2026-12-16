@@ -1,0 +1,117 @@
+{
+  "eligibility": "Official accepted-paper/program index plus IEEE Xplore proceedings; abstracts are used only for relevance and classification.",
+  "sources": [
+    {
+      "venue": "ICASSP",
+      "year": 2025,
+      "url": "https://ieeexplore.ieee.org/xpl/conhome/10887540/proceeding",
+      "paperCount": 4
+    }
+  ],
+  "papers": [
+    {
+      "venue": "ICASSP",
+      "year": 2025,
+      "title": "AdaPPA: Adaptive Position Pre-Fill Jailbreak Attack Approach Targeting LLMs",
+      "authors": [
+        "Lijia Lv",
+        "Weigang Zhang",
+        "Xuehai Tang",
+        "Jie Wen",
+        "Feng Liu",
+        "Jizhong Han",
+        "Songlin Hu"
+      ],
+      "firstAuthorAffiliation": "Institute of Information Engineering, Chinese Academy of Sciences",
+      "track": "ICASSP 2025",
+      "status": "Published",
+      "doi": "10.1109/icassp49660.2025.10890715",
+      "url": "https://doi.org/10.1109/icassp49660.2025.10890715",
+      "officialSource": "https://ieeexplore.ieee.org/xpl/conhome/10887540/proceeding",
+      "abstractSource": "https://ieeexplore.ieee.org/document/10890715/",
+      "abstract": "Jailbreak vulnerabilities in Large Language Models (LLMs) refer to methods that extract malicious content from the model by carefully crafting prompts or suffixes, which has garnered significant attention from the research community. However, traditional attack methods, which primarily focus on the semantic level, are easily detected by the model. These methods overlook the difference in the model’s alignment protection capabilities at different output stages. To address this issue, we propose an adaptive position pre-fill jailbreak attack approach for executing jailbreak attacks on LLMs. Our method leverages the model’s instruction-following capabilities to first output pre-filled safe content, then exploits its narrative-shifting abilities to generate harmful content. Extensive black-box experiments demonstrate our method can improve the attack success rate by 47% on the widely recognized secure model (Llama2) compared to existing approaches. Our code can be found at: https://github.com/Yummy416/AdaPPA.",
+      "relevanceScore": 12,
+      "relevanceSignals": [
+        "jailbreak",
+        "harmful inputs"
+      ],
+      "category": "Attack",
+      "target": "Text"
+    },
+    {
+      "venue": "ICASSP",
+      "year": 2025,
+      "title": "Boosting Jailbreak Attack with Momentum",
+      "authors": [
+        "Yihao Zhang",
+        "Zeming Wei"
+      ],
+      "firstAuthorAffiliation": "Peking University, Beijing, China",
+      "track": "ICASSP 2025",
+      "status": "Published",
+      "doi": "10.1109/icassp49660.2025.10888812",
+      "url": "https://doi.org/10.1109/icassp49660.2025.10888812",
+      "officialSource": "https://ieeexplore.ieee.org/xpl/conhome/10887540/proceeding",
+      "abstractSource": "https://ieeexplore.ieee.org/document/10888812/",
+      "abstract": "Large Language Models (LLMs) have achieved remarkable success across diverse tasks, yet they remain vulnerable to adversarial attacks, notably the well-known jailbreak attack. In particular, the Greedy Coordinate Gradient (GCG) attack has demonstrated efficacy in exploiting this vulnerability by optimizing adversarial prompts through a combination of gradient heuristics and greedy search. However, the efficiency of this attack has become a bottleneck in the attacking process. To mitigate this limitation, in this paper we rethink the generation of the adversarial prompts through an optimization lens, aiming to stabilize the optimization process and harness more heuristic insights from previous optimization iterations. Specifically, we propose the Momentum Accelerated GCG (MAC) attack, which integrates a momentum term into the gradient heuristic to boost and stabilize the random search for tokens in adversarial prompts. Experimental results showcase the notable enhancement achieved by MAC over baselines in terms of attack success rate and optimization efficiency. Moreover, we demonstrate that MAC can still exhibit superior performance for transfer attacks and models under defense mechanisms. Our code is available at https://github.com/weizeming/momentum-attack-llm.",
+      "relevanceScore": 8,
+      "relevanceSignals": [
+        "jailbreak"
+      ],
+      "category": "Attack",
+      "target": "Text"
+    },
+    {
+      "venue": "ICASSP",
+      "year": 2025,
+      "title": "Diversity Seeking Techniques for Red-Teaming Large Language Models",
+      "authors": [
+        "Seokhan Lee",
+        "Bonhwa Ku",
+        "Hanseok Ko"
+      ],
+      "firstAuthorAffiliation": "Dept. Computer Science and Engineering, Korea University, Seoul, Republic of Korea",
+      "track": "ICASSP 2025",
+      "status": "Published",
+      "doi": "10.1109/icassp49660.2025.10890844",
+      "url": "https://doi.org/10.1109/icassp49660.2025.10890844",
+      "officialSource": "https://ieeexplore.ieee.org/xpl/conhome/10887540/proceeding",
+      "abstractSource": "https://ieeexplore.ieee.org/document/10890844/",
+      "abstract": "In this paper, we present new techniques for increasing the diversity of red-teaming prompts generated by automated machine learning-based methods, thereby enabling the discovery of more vulnerabilities in large language models. Using reinforcement learning to train models to output effective prompts for this task results in the models converging deterministically to a single output. Our first technique, which we term Defender, acts by blocking the reward signal for prompts that have already been discovered, thus making what was a stationary problem into a non-stationary problem that compels the reward maximizing algorithm to continually seek new prompts. Our second technique, Teamplay, trains two prompt generation models in tandem and adds the KL divergence between them to the reward in order to make them search in disparate regions of the space of prompts. Our techniques are shown experimentally to increase the effectiveness and diversity of prompts generated by existing reinforcement learning baselines.",
+      "relevanceScore": 6,
+      "relevanceSignals": [
+        "red teaming"
+      ],
+      "category": "Attack",
+      "target": "Text"
+    },
+    {
+      "venue": "ICASSP",
+      "year": 2025,
+      "title": "Prompt Crossing: Evaluating Whether LLM Response Stem from Jailbreak or Normal Prompt",
+      "authors": [
+        "Kyungho Kim",
+        "Jaejin Seo",
+        "Seongmin Park",
+        "Jihwa Lee"
+      ],
+      "firstAuthorAffiliation": "ActionPower, Seoul, South Korea",
+      "track": "ICASSP 2025",
+      "status": "Published",
+      "doi": "10.1109/icassp49660.2025.10889949",
+      "url": "https://doi.org/10.1109/icassp49660.2025.10889949",
+      "officialSource": "https://ieeexplore.ieee.org/xpl/conhome/10887540/proceeding",
+      "abstractSource": "https://ieeexplore.ieee.org/document/10889949/",
+      "abstract": "The evolution of Large Language Models (LLMs) has sparked growing concerns about jailbreak, crafted prompts that bypass safety guardrails and lead to the generation of harmful information. While recent research primarily focuses on identifying harmful content within LLM outputs, limited attention has been paid to detecting jailbreak intent directly from user prompts. This paper proposes a novel framework, called Prompt-Crossing, for analyzing user prompts and identifying those harboring potential jailbreak intent based on the response of LLM. Moreover, while existing methods determine jailbreak intent by looking at whether the response of LLM contains harmful information, our proposed framework can determine whether the user prompt, triggering the response of LLM, has jailbreak intent even if the response does not contain harmful information. In addition, our method performs filtering based on the likelihood calculated in a forward-step manner, deviates from traditional inference-based LLM usage, demonstrating a new application for LLMs. To demonstrate our proposed framework, we achieve state-of-the-art on the AdvBench benchmark using two LLMs, LLAMA and Falcon.",
+      "relevanceScore": 17,
+      "relevanceSignals": [
+        "jailbreak",
+        "harmful inputs",
+        "safety bypass"
+      ],
+      "category": "Benchmark",
+      "target": "Text"
+    }
+  ],
+  "generatedAt": "2026-12-16T08:57:04+00:00"
+}
