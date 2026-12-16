@@ -139,9 +139,10 @@ def request_json(url: str) -> dict:
 
 
 def scholar_via_serpapi(title: str, api_key: str) -> tuple[int, str]:
+    query_title = re.sub(r"\s+", " ", title.replace('"', "")).strip()
     query = urllib.parse.urlencode({
         "engine": "google_scholar",
-        "q": f'"{title}"',
+        "q": f'"{query_title}"',
         "hl": "en",
         "num": "10",
         "api_key": api_key,
@@ -149,23 +150,28 @@ def scholar_via_serpapi(title: str, api_key: str) -> tuple[int, str]:
     payload = request_json("https://serpapi.com/search.json?" + query)
     if payload.get("error"):
         raise RuntimeError(payload["error"])
-    best = None
     best_score = 0.0
-    for result in payload.get("organic_results", []):
+    matches: list[tuple[float, int, str]] = []
+    for result in payload.get("organic_results") or []:
         result_title = result.get("title", "")
         score = title_similarity(title, result_title)
-        if score > best_score:
-            best, best_score = result, score
-    if not best or best_score < 0.88:
+        best_score = max(best_score, score)
+        if score < 0.88:
+            continue
+        cited = ((result.get("inline_links") or {}).get("cited_by") or {}).get("total")
+        if cited is not None:
+            matches.append((score, int(cited), result.get("result_id") or ""))
+    if not matches:
+        if best_score >= 0.88:
+            raise RuntimeError("matched result has no cited-by count")
         raise RuntimeError(f"no confident match (best title similarity {best_score:.2f})")
-    cited = best.get("inline_links", {}).get("cited_by", {}).get("total")
-    if cited is None:
-        raise RuntimeError("matched result has no cited-by count")
-    return int(cited), best.get("result_id", "")
+    _, cited_count, source_id = max(matches, key=lambda item: (round(item[0], 4), item[1]))
+    return cited_count, source_id
 
 
 def scholar_via_html(title: str) -> tuple[int, str]:
-    query = urllib.parse.urlencode({"hl": "en", "q": f'"{title}"'})
+    query_title = re.sub(r"\s+", " ", title.replace('"', "")).strip()
+    query = urllib.parse.urlencode({"hl": "en", "q": f'"{query_title}"'})
     request = urllib.request.Request(
         "https://scholar.google.com/scholar?" + query,
         headers={"User-Agent": "Mozilla/5.0 (compatible; JailbreakObservatory/1.0)"},
@@ -175,21 +181,26 @@ def scholar_via_html(title: str) -> tuple[int, str]:
     if any(marker in page.lower() for marker in ("/sorry/", "captcha", "unusual traffic")):
         raise RuntimeError("Google Scholar returned a CAPTCHA/rate-limit page")
     blocks = re.findall(r'<div class="gs_ri".*?</div>\s*</div>', page, flags=re.S)
-    best, best_score = None, 0.0
+    best_score = 0.0
+    matches: list[tuple[float, int]] = []
     for block in blocks:
         match = re.search(r'<h3 class="gs_rt".*?>(.*?)</h3>', block, re.S)
         if not match:
             continue
         result_title = clean_html(match.group(1))
         score = title_similarity(title, result_title)
-        if score > best_score:
-            best, best_score = block, score
-    if not best or best_score < 0.88:
+        best_score = max(best_score, score)
+        if score < 0.88:
+            continue
+        cited = re.search(r"Cited by\s+(\d+)", clean_html(block), re.I)
+        if cited:
+            matches.append((score, int(cited.group(1))))
+    if not matches:
+        if best_score >= 0.88:
+            raise RuntimeError("matched result has no cited-by count")
         raise RuntimeError(f"no confident match (best title similarity {best_score:.2f})")
-    cited = re.search(r"Cited by\s+(\d+)", clean_html(best), re.I)
-    if not cited:
-        raise RuntimeError("matched result has no cited-by count")
-    return int(cited.group(1)), ""
+    _, cited_count = max(matches, key=lambda item: (round(item[0], 4), item[1]))
+    return cited_count, ""
 
 
 def render_markdown(entries: list[dict], checked: str | None) -> str:
@@ -320,7 +331,7 @@ def main() -> int:
     previous = {normalize_title(item["title"]): item.get("citations") for item in entries}
     known = [item for item in entries if item.get("citations") is not None]
     unknown = [item for item in entries if item.get("citations") is None]
-    known.sort(key=lambda item: item["title"].lower())
+    known.sort(key=lambda item: (item.get("lastChecked") is not None, item.get("lastChecked") or "", item["title"].lower()))
     unknown.sort(key=lambda item: (item.get("lastChecked") is not None, item.get("lastChecked") or "", item["title"].lower()))
     targets = (known + unknown)[: max(1, args.max_queries)]
     successes = failures = 0
@@ -337,6 +348,12 @@ def main() -> int:
             successes += 1
             print(f"[{index}/{len(entries)}] {count:>4}  {item['title']}")
         except Exception as exc:  # keep old value for one bad result
+            if isinstance(exc, RuntimeError) and str(exc).startswith((
+                "no confident match",
+                "matched result has no cited-by count",
+                "Google hasn't returned any results",
+            )):
+                item["lastChecked"] = today
             failures += 1
             print(f"[{index}/{len(entries)}] SKIP  {item['title']}: {exc}", file=sys.stderr)
         if index < len(targets):

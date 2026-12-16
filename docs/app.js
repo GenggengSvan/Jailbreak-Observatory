@@ -93,7 +93,9 @@
   const shortenVenue = (venue) => VENUE_ALIASES[venue] || venue;
 
   const wrapTitle = (title, limit = 30, lines = 3) => {
-    const words = title.split(/\s+/);
+    const normalized = title.trim().replace(/\s+/g, " ");
+    if (!normalized) return [];
+    const words = normalized.split(" ");
     const output = [];
     let current = "";
     for (const word of words) {
@@ -101,14 +103,16 @@
       if (candidate.length > limit && current) {
         output.push(current);
         current = word;
-        if (output.length === lines - 1) break;
+        if (output.length === lines) break;
       } else {
         current = candidate;
       }
     }
     if (output.length < lines && current) output.push(current);
     const consumed = output.join(" ").length;
-    if (consumed < title.length - 1) output[output.length - 1] = output[output.length - 1].replace(/[.,:;]?$/, "…");
+    if (output.length && consumed < normalized.length) {
+      output[output.length - 1] = output[output.length - 1].replace(/[.,:;]?$/, "…");
+    }
     return output.slice(0, lines);
   };
 
@@ -253,6 +257,7 @@
   function updateVisibility() {
     const selectedRelations = state.selected ? relationsById.get(state.selected) || [] : [];
     const relatedIds = new Set();
+    if (state.selected) relatedIds.add(state.selected);
     selectedRelations.forEach((relation) => {
       relatedIds.add(relation.source);
       relatedIds.add(relation.target);
