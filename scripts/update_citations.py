@@ -203,6 +203,19 @@ def scholar_via_html(title: str) -> tuple[int, str]:
     return cited_count, ""
 
 
+def select_targets(known: list[dict], unknown: list[dict], budget: int) -> list[dict]:
+    """Pick this run's query targets, reserving part of the budget for unknown papers.
+
+    ``known`` papers normally outnumber the monthly quota, so without a reserve
+    the ``unknown`` tail (candidates that never produced a count) is never
+    queried. Keeping ~20% for them lets them rotate through over a few months.
+    """
+    budget = max(1, budget)
+    reserve = min(len(unknown), budget // 5)
+    chosen_known = known[: budget - reserve]
+    return chosen_known + unknown[: budget - len(chosen_known)]
+
+
 def render_markdown(entries: list[dict], checked: str | None) -> str:
     selected = sorted(
         (item for item in entries if item.get("citations") is not None and item["citations"] > THRESHOLD),
@@ -333,7 +346,11 @@ def main() -> int:
     unknown = [item for item in entries if item.get("citations") is None]
     known.sort(key=lambda item: (item.get("lastChecked") is not None, item.get("lastChecked") or "", item["title"].lower()))
     unknown.sort(key=lambda item: (item.get("lastChecked") is not None, item.get("lastChecked") or "", item["title"].lower()))
-    targets = (known + unknown)[: max(1, args.max_queries)]
+    budget = max(1, args.max_queries)
+    # `known` alone can fill the whole monthly quota, which would leave the
+    # `unknown` tail (papers that never produced a count) unqueried forever.
+    # Reserve a slice of every run for them so they rotate through over time.
+    targets = select_targets(known, unknown, budget)
     successes = failures = 0
     for index, item in enumerate(targets, 1):
         try:
