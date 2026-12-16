@@ -123,16 +123,22 @@ def collect_virtual(venue: str, index_url: str, overrides: dict) -> tuple[str, l
     return index_url, sorted(parallel_map(detail, list(candidates.items())), key=lambda p: p["title"].lower())
 
 
-def collect_acl(overrides: dict) -> tuple[str, list[dict]]:
-    source_url = f"https://raw.githubusercontent.com/acl-org/acl-anthology/master/data/xml/{YEAR}.acl.xml"
+def collect_anthology(venue: str, slug: str, volume_ids: set[str], findings_volume: str | None, overrides: dict) -> tuple[str, list[dict]]:
+    """Collect an ACL-family venue from the ACL Anthology XML files.
+
+    ``volume_ids`` selects the main proceedings volumes; ``findings_volume``
+    pulls the matching Finding volume from the shared ``<year>.findings.xml``
+    file, which is keyed by conference (e.g. ``emnlp``, ``naacl``) rather than
+    stored next to the main proceedings file.
+    """
+    base = "https://raw.githubusercontent.com/acl-org/acl-anthology/master/data/xml"
+    source_url = f"{base}/{YEAR}.{slug}.xml"
     root = ET.fromstring(fetch(source_url))
-    papers = []
+    papers: list[dict] = []
     paper_count = 0
-    for volume in root.findall("volume"):
-        volume_id = volume.get("id", "")
-        if volume_id not in {"long", "short", "industry"}:
-            continue
-        track = f"ACL {YEAR} " + volume_id.title()
+
+    def add_papers(volume, track: str, origin: str, anthology_prefix: str) -> None:
+        nonlocal paper_count
         for node in volume.findall("paper"):
             paper_count += 1
             title_node = node.find("title")
@@ -141,7 +147,8 @@ def collect_acl(overrides: dict) -> tuple[str, list[dict]]:
             title = "".join(title_node.itertext())
             if not CANDIDATE_RE.search(title):
                 continue
-            anthology_id = (node.findtext("url") or f"{YEAR}.acl-{volume_id}.{node.get('id')}").strip()
+            raw_url = (node.findtext("url") or "").strip()
+            anthology_id = raw_url if raw_url and "://" not in raw_url else f"{anthology_prefix}.{node.get('id')}"
             authors = []
             first_affiliation = "N/A"
             for author in node.findall("author"):
@@ -152,18 +159,48 @@ def collect_acl(overrides: dict) -> tuple[str, list[dict]]:
                     first_affiliation = author.findtext("affiliation").strip()
             doi = normalize_doi(node.findtext("doi") or "")
             paper = {
-                "venue": "ACL", "year": YEAR, "title": title, "authors": authors,
+                "venue": venue, "year": YEAR, "title": title, "authors": authors,
                 "firstAuthorAffiliation": first_affiliation, "track": track, "status": "Published",
                 "doi": doi, "url": f"https://aclanthology.org/{anthology_id}/",
-                "officialSource": source_url, "abstractSource": source_url,
+                "officialSource": origin, "abstractSource": origin,
                 "abstract": node.findtext("abstract") or "",
             }
             value = eligible(paper, overrides)
             if value:
                 papers.append(value)
+
+    for volume in root.findall("volume"):
+        volume_id = volume.get("id", "")
+        if volume_id in volume_ids:
+            add_papers(volume, f"{venue} {YEAR} {volume_id.title()}", source_url, f"{YEAR}.{slug}-{volume_id}")
+
+    if findings_volume:
+        findings_url = f"{base}/{YEAR}.findings.xml"
+        try:
+            findings_root = ET.fromstring(fetch(findings_url))
+        except RuntimeError as error:
+            if "HTTP 404" not in str(error):
+                raise
+        else:
+            for volume in findings_root.findall("volume"):
+                if volume.get("id", "") == findings_volume:
+                    add_papers(volume, f"{venue} {YEAR} Findings", findings_url, f"{YEAR}.findings-{findings_volume}")
+
     if paper_count == 0:
-        raise RuntimeError(f"No ACL {YEAR} papers found at {source_url}")
+        raise RuntimeError(f"No {venue} {YEAR} papers found at {source_url}")
     return source_url, sorted(papers, key=lambda p: p["title"].lower())
+
+
+def collect_acl(overrides: dict) -> tuple[str, list[dict]]:
+    return collect_anthology("ACL", "acl", {"long", "short", "industry"}, None, overrides)
+
+
+def collect_emnlp(overrides: dict) -> tuple[str, list[dict]]:
+    return collect_anthology("EMNLP", "emnlp", {"main", "industry"}, "emnlp", overrides)
+
+
+def collect_naacl(overrides: dict) -> tuple[str, list[dict]]:
+    return collect_anthology("NAACL", "naacl", {"long", "short", "industry"}, "naacl", overrides)
 
 
 def crossref_items(container: str) -> list[dict]:
@@ -451,6 +488,8 @@ def main() -> None:
         ("NIPS", lambda: collect_virtual("NIPS", f"https://neurips.cc/virtual/{YEAR}/papers.html?filter=titles", overrides)),
         ("AAAI", lambda: collect_crossref("AAAI", "Proceedings of the AAAI Conference on Artificial Intelligence", "https://ojs.aaai.org/index.php/AAAI/", overrides)),
         ("ACL", lambda: collect_acl(overrides)),
+        ("EMNLP", lambda: collect_emnlp(overrides)),
+        ("NAACL", lambda: collect_naacl(overrides)),
         ("WWW", lambda: collect_crossref("WWW", f"Proceedings of the ACM Web Conference {YEAR}", f"https://www{YEAR}.thewebconf.org/accepted/research-tracks.html", overrides)),
         ("SP", lambda: collect_crossref("SP", f"{YEAR} IEEE Symposium on Security and Privacy (SP)", f"https://sp{YEAR}.ieee-security.org/accepted-papers.html", overrides)),
         ("CCS", lambda: collect_ccs(overrides)),
