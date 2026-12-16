@@ -448,6 +448,7 @@ def main() -> None:
     collectors = [
         ("ICLR", lambda: collect_virtual("ICLR", f"https://iclr.cc/virtual/{YEAR}/papers.html?filter=titles", overrides)),
         ("ICML", lambda: collect_virtual("ICML", f"https://icml.cc/virtual/{YEAR}/papers.html?filter=titles", overrides)),
+        ("NIPS", lambda: collect_virtual("NIPS", f"https://neurips.cc/virtual/{YEAR}/papers.html?filter=titles", overrides)),
         ("AAAI", lambda: collect_crossref("AAAI", "Proceedings of the AAAI Conference on Artificial Intelligence", "https://ojs.aaai.org/index.php/AAAI/", overrides)),
         ("ACL", lambda: collect_acl(overrides)),
         ("WWW", lambda: collect_crossref("WWW", f"Proceedings of the ACM Web Conference {YEAR}", f"https://www{YEAR}.thewebconf.org/accepted/research-tracks.html", overrides)),
