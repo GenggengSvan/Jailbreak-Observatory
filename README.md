@@ -14,7 +14,7 @@ Explore the collection as a visual timeline of attacks, defenses, benchmarks, an
 
 Select a paper to reveal metadata-derived research neighbors and attack–defense counterpoints. The original Markdown collection remains the source of truth; the visualization dataset is rebuilt automatically for GitHub Pages.
 
-KDD and IJCAI historical records are collected by `scripts/update_conference_papers.py`; 2026 records are collected across official proceedings, accepted-paper indexes, and conference programs by `scripts/update_2026_papers.py`. `Published` means a formal proceedings/DOI record exists, while `Accepted` means the title is verifiable on an official acceptance or program page. Preprints alone are not eligible. Title candidates are filtered and classified with title + abstract signals.
+KDD and IJCAI historical records are collected by `scripts/update_conference_papers.py`; ICASSP 2024–2025 are backfilled from the official accepted list/program plus IEEE Xplore by `scripts/update_icassp_history.py`; 2026 records are collected across official proceedings, accepted-paper indexes, and conference programs by `scripts/update_2026_papers.py`. `Published` means a formal proceedings/DOI record exists, while `Accepted` means the title is verifiable on an official acceptance or program page. Preprints alone are not eligible. Title candidates are filtered and classified with title + abstract signals.
 
 > [!Important]
 >
@@ -67,7 +67,9 @@ KDD and IJCAI historical records are collected by `scripts/update_conference_pap
 <tr><td style='text-align:center'>2024</td><td><a href='Conference/IJCAI/ijcai2024.md'>IJCAI2024</a></td><td style='text-align:center'>1</td></tr>
 <tr><td style='text-align:center'>2023</td><td><a href='Conference/IJCAI/ijcai2023.md'>IJCAI2023</a></td><td style='text-align:center'>0</td></tr>
 <tr><td style='text-align:center;vertical-align:middle' rowspan='1'><strong>USENIX Security</strong></td><td style='text-align:center'>2026</td><td><a href='Conference/USENIX Security/usenixsecurity2026.md'>USENIX Security2026</a></td><td style='text-align:center'>10</td></tr>
-<tr><td style='text-align:center;vertical-align:middle' rowspan='1'><strong>ICASSP</strong></td><td style='text-align:center'>2026</td><td><a href='Conference/ICASSP/icassp2026.md'>ICASSP2026</a></td><td style='text-align:center'>15</td></tr>
+<tr><td style='text-align:center;vertical-align:middle' rowspan='3'><strong>ICASSP</strong></td><td style='text-align:center'>2026</td><td><a href='Conference/ICASSP/icassp2026.md'>ICASSP2026</a></td><td style='text-align:center'>15</td></tr>
+<tr><td style='text-align:center'>2025</td><td><a href='Conference/ICASSP/icassp2025.md'>ICASSP2025</a></td><td style='text-align:center'>4</td></tr>
+<tr><td style='text-align:center'>2024</td><td><a href='Conference/ICASSP/icassp2024.md'>ICASSP2024</a></td><td style='text-align:center'>1</td></tr>
 </table>
 
 
