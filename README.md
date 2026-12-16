@@ -67,6 +67,7 @@ KDD and IJCAI historical records are collected by `scripts/update_conference_pap
 <tr><td style='text-align:center'>2024</td><td><a href='Conference/IJCAI/ijcai2024.md'>IJCAI2024</a></td><td style='text-align:center'>1</td></tr>
 <tr><td style='text-align:center'>2023</td><td><a href='Conference/IJCAI/ijcai2023.md'>IJCAI2023</a></td><td style='text-align:center'>0</td></tr>
 <tr><td style='text-align:center;vertical-align:middle' rowspan='1'><strong>USENIX Security</strong></td><td style='text-align:center'>2026</td><td><a href='Conference/USENIX Security/usenixsecurity2026.md'>USENIX Security2026</a></td><td style='text-align:center'>10</td></tr>
+<tr><td style='text-align:center;vertical-align:middle' rowspan='1'><strong>ICASSP</strong></td><td style='text-align:center'>2026</td><td><a href='Conference/ICASSP/icassp2026.md'>ICASSP2026</a></td><td style='text-align:center'>15</td></tr>
 </table>
 
 

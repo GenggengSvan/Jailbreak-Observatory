@@ -62,7 +62,7 @@ MODEL_SCOPE_RE = re.compile(
     r"\b(?:(?:large|small) language models?|llms?|vision[- ]language models?|vllms?|multimodal llms?|"
     r"multimodal large language models?|mllms?|large audio[- ]language models?|"
     r"speech[- ]driven llms?|text-to-image (?:generation )?(?:systems?|models?)|"
-    r"multimodal guardrails?|web agents?|embodied agents?|language-model agents?|llm[- ]based agents?)\b",
+    r"multimodal guardrails?|agent systems?|web agents?|embodied agents?|language-model agents?|llm[- ]based agents?)\b",
     re.I,
 )
 
@@ -195,7 +195,7 @@ def classify(title: str, abstract: str) -> tuple[str, str]:
     if re.search(r"benchmark|evaluation|evaluating|assessment|audit|measurement|taxonomy|profiling", title_text):
         category = "Benchmark"
     elif re.search(
-        r"\bdefending\b|\bdefense against\b|\bdefence against\b|mitigat|detect|moderation|"
+        r"\bdefending\b|\bdefen[cs]es? against\b|\b(?:jailbreak|attack|adversarial) defen[cs]e\b|mitigat|detect|moderation|"
         r"prevention|protect|\bguard(?:rail)? for\b|\bguard to\b|filter|shield|immun",
         title_text,
     ):
@@ -217,6 +217,8 @@ def classify(title: str, abstract: str) -> tuple[str, str]:
 
     if re.search(r"embodied|\bagents?\b|tool[- ]use|external content|copilot", text):
         target = "Agent"
+    elif re.search(r"\b(?:audio|speech|voice|acoustic)\b", title_text):
+        target = "Hybrid"
     elif re.search(r"vision|visual|image|vlm|multimodal", text):
         target = "Vision"
     elif re.search(r"audio|speech|voice|cross-modal", text):

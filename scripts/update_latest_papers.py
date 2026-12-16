@@ -20,7 +20,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 HISTORY = ROOT / "data" / "conference_update_history.json"
-VENUES = ("ICLR", "ICML", "NIPS", "AAAI", "ACL", "EMNLP", "NAACL", "WWW", "SP", "CCS", "NDSS", "KDD", "IJCAI", "USENIX Security")
+VENUES = ("ICLR", "ICML", "NIPS", "AAAI", "ACL", "EMNLP", "NAACL", "WWW", "SP", "ICASSP", "CCS", "NDSS", "KDD", "IJCAI", "USENIX Security")
 TOTAL_PAPERS_RE = re.compile(r"\*\*Total Papers:\*\*\s*(\d+)")
 
 
