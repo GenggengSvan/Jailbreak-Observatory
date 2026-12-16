@@ -31,6 +31,7 @@ jobs:
         run: python3 scripts/build_site_data.py
       - name: Commit changes
         run: |
+          shopt -s nullglob
           if git diff --quiet && [ -z "$(git ls-files --others --exclude-standard Conference data/conference_*.json)" ]; then
             echo "No conference changes"
             exit 0

@@ -113,7 +113,7 @@
     if (output.length && consumed < normalized.length) {
       output[output.length - 1] = output[output.length - 1].replace(/[.,:;]?$/, "…");
     }
-    return output.slice(0, lines);
+    return output;
   };
 
   const isPaperVisible = (paper) => {

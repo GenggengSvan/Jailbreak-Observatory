@@ -12,6 +12,7 @@ from __future__ import annotations
 import datetime as dt
 import hashlib
 import json
+import re
 import subprocess
 import sys
 from pathlib import Path
@@ -20,12 +21,26 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 HISTORY = ROOT / "data" / "conference_update_history.json"
 VENUES = ("ICLR", "ICML", "AAAI", "ACL", "WWW", "SP", "CCS", "NDSS", "KDD", "IJCAI", "USENIX Security")
+TOTAL_PAPERS_RE = re.compile(r"\*\*Total Papers:\*\*\s*(\d+)")
 
 
 def files_for(venue: str, year: int) -> list[Path]:
     paths = [ROOT / "README.md", ROOT / "data" / f"conference_{year}.json"]
     paths.append(ROOT / "Conference" / venue / f"{venue.lower().replace(' ', '')}{year}.md")
     return paths
+
+
+def has_papers(path: Path) -> bool:
+    """True only when the venue file exists and actually lists papers.
+
+    A populated index that happens to yield zero relevant papers still writes a
+    ``**Total Papers:** 0`` file, so ``exists()`` alone would permanently mark
+    the venue as ``skipped_existing`` and hide papers added later.
+    """
+    if not path.exists():
+        return False
+    match = TOTAL_PAPERS_RE.search(path.read_text(encoding="utf-8"))
+    return bool(match and int(match.group(1)) > 0)
 
 
 def digest(paths: list[Path]) -> dict[str, str]:
@@ -45,7 +60,7 @@ def main() -> int:
         paths = files_for(venue, target_year)
         before = digest(paths)
         expected_output = ROOT / "Conference" / venue / f"{venue.lower().replace(' ', '')}{target_year}.md"
-        if expected_output.exists():
+        if has_papers(expected_output):
             any_success = True
             print(f"{venue}: skipped_existing ({target_year})")
             records.append({"venue": venue, "status": "skipped_existing", "changedFiles": []})
