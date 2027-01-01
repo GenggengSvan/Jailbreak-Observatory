@@ -6,9 +6,9 @@
     "target": "Text",
     "category": "Attack",
     "abstract": "The aligned Large Language Models (LLMs) are powerful language understanding and decision-making tools that are created through extensive alignment with human feedback. However, these large models remain susceptible to jailbreak attacks, where adversaries manipulate prompts to elicit malicious outputs that should not be given by aligned LLMs. Investigating jailbreak prompts can lead us to delve into the limitations of LLMs and further guide us to secure them. Unfortunately, existing jailbreak techniques suffer from either (1) scalability issues, where attacks heavily rely on manual crafting of prompts, or (2) stealthiness problems, as attacks depend on token-based algorithms to generate prompts that are often semantically meaningless, making them susceptible to detection through basic perplexity testing. In light of these challenges, we intend to answer this question: Can we develop an approach that can automatically generate stealthy jailbreak prompts? In this paper, we introduce AutoDAN, a novel jailbreak attack against aligned LLMs. AutoDAN can automatically generate stealthy jailbreak prompts by the carefully designed hierarchical genetic algorithm. Extensive evaluations demonstrate that AutoDAN not only automates the process while preserving semantic meaningfulness, but also demonstrates superior attack strength in cross-model transferability, and cross-sample universality compared with the baseline. Moreover, we also compare AutoDAN with perplexity-based defense methods and show that AutoDAN can bypass them effectively.",
-    "citations": 1847,
+    "citations": 1911,
     "url": "https://iclr.cc/virtual/2024/poster/19366",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "hAIRjbzkIfYJ"
   },
   {
@@ -18,9 +18,9 @@
     "target": "Text",
     "category": "Attack",
     "abstract": "Large language models (LLMs) have recently experienced tremendous popularity and are widely used from casual conversations to AI-driven programming. However, despite their considerable success, LLMs are not entirely reliable and can give detailed guidance on how to conduct harmful or illegal activities. While safety measures can reduce the risk of such outputs, adversarial jailbreak attacks can still exploit LLMs to produce harmful content. These jailbreak templates are typically manually crafted, making large-scale testing challenging. In this paper, we introduce GPTFuzz, a novel black-box jailbreak fuzzing framework inspired by the AFL fuzzing framework. Instead of manual engineering, GPTFuzz automates the generation of jailbreak templates for red-teaming LLMs. At its core, GPTFuzz starts with human-written templates as initial seeds, then mutates them to produce new templates. We detail three key components of GPTFuzz: a seed selection strategy for balancing efficiency and variability, mutate operators for creating semantically equivalent or similar sentences, and a judgment model to assess the success of a jailbreak attack. We evaluate GPTFuzz against various commercial and open-source LLMs, including ChatGPT, LLaMa-2, and Vicuna, under diverse attack scenarios. Our results indicate that GPTFuzz consistently produces jailbreak templates with a high success rate, surpassing human-crafted templates. Remarkably, GPTFuzz achieves over 90% attack success rates against ChatGPT and Llama-2 models, even with suboptimal initial seed templates. We anticipate that GPTFuzz will be instrumental for researchers and practitioners in examining LLM robustness and will encourage further exploration into enhancing LLM safety.",
-    "citations": 813,
+    "citations": 833,
     "url": "",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "WvemVOs3MgoJ"
   },
   {
@@ -30,9 +30,9 @@
     "target": "Text",
     "category": "Attack",
     "abstract": "Most traditional AI safety research has approached AI models as machines and centered on algorithm-focused attacks developed by security experts. As large language models (LLMs) become increasingly common and competent, non-expert users can also impose risks during daily interactions. This paper introduces a new perspective to jailbreak LLMs as human-like communicators, to explore this overlooked intersection between everyday language interaction and AI safety. Specifically, we study how to persuade LLMs to jailbreak them. First, we propose a persuasion taxonomy derived from decades of social science research. Then, we apply the taxonomy to automatically generate interpretable persuasive adversarial prompts (PAP) to jailbreak LLMs. Results show that persuasion significantly increases the jailbreak performance across all risk categories: PAP consistently achieves an attack success rate of over $92\\%$ on Llama 2-7b Chat, GPT-3.5, and GPT-4 in $10$ trials, surpassing recent algorithm-focused attacks. On the defense side, we explore various mechanisms against PAP and, found a significant gap in existing defenses, and advocate for more fundamental mitigation for highly interactive LLMs",
-    "citations": 970,
+    "citations": 1021,
     "url": "https://aclanthology.org/2024.acl-long.773/",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "UenNqAn95lEJ"
   },
   {
@@ -42,9 +42,9 @@
     "target": "Text",
     "category": "Benchmark",
     "abstract": "The misuse of large language models (LLMs) has drawn significant attention from the general public and LLM vendors. One particular type of adversarial prompt, known as jailbreak prompt, has emerged as the main attack vector to bypass the safeguards and elicit harmful content from LLMs. In this paper, employing our new framework JailbreakHub, we conduct a comprehensive analysis of 1,405 jailbreak prompts spanning from December 2022 to December 2023. We identify 131 jailbreak communities and discover unique characteristics of jailbreak prompts and their major attack strategies, such as prompt injection and privilege escalation. We also observe that jailbreak prompts increasingly shift from online Web communities to prompt-aggregation websites and 28 user accounts have consistently optimized jailbreak prompts over 100 days. To assess the potential harm caused by jailbreak prompts, we create a question set comprising 107,250 samples across 13 forbidden scenarios. Leveraging this dataset, our experiments on six popular LLMs show that their safeguards cannot adequately defend jailbreak prompts in all scenarios. Particularly, we identify five highly effective jailbreak prompts that achieve 0.95 attack success rates on ChatGPT (GPT-3.5) and GPT-4, and the earliest one has persisted online for over 240 days. We hope that our study can facilitate the research community and LLM vendors in promoting safer and regulated LLMs.",
-    "citations": 1798,
+    "citations": 1877,
     "url": "https://www.sigsac.org/ccs/CCS2024/program/accepted-papers.html",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "86uGtLIZHxUJ"
   },
   {
@@ -54,9 +54,9 @@
     "target": "Text",
     "category": "Attack",
     "abstract": "The rapid progress in open-source large language models (LLMs) is significantly advancing AI development. Extensive efforts have been made before model release to align their behavior with human values, with the primary goal of ensuring their helpfulness and harmlessness. However, even carefully aligned models can be manipulated maliciously, leading to unintended behaviors, known as\"jailbreaks\". These jailbreaks are typically triggered by specific text inputs, often referred to as adversarial prompts. In this work, we propose the generation exploitation attack, an extremely simple approach that disrupts model alignment by only manipulating variations of decoding methods. By exploiting different generation strategies, including varying decoding hyper-parameters and sampling methods, we increase the misalignment rate from 0% to more than 95% across 11 language models including LLaMA2, Vicuna, Falcon, and MPT families, outperforming state-of-the-art attacks with $30\\times$ lower computational cost. Finally, we propose an effective alignment method that explores diverse generation strategies, which can reasonably reduce the misalignment rate under our attack. Altogether, our study underscores a major failure in current safety evaluation and alignment procedures for open-source LLMs, strongly advocating for more comprehensive red teaming and better alignment before releasing such models. Our code is available at https://github.com/Princeton-SysML/Jailbreak_LLM.",
-    "citations": 682,
+    "citations": 709,
     "url": "https://iclr.cc/virtual/2024/poster/17706",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "N1AUbDJ32ysJ"
   },
   {
@@ -78,9 +78,9 @@
     "target": "Text",
     "category": "Defense",
     "abstract": "No abstract provided.",
-    "citations": 626,
+    "citations": 644,
     "url": "",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "tHVAu2G53yIJ"
   },
   {
@@ -126,9 +126,9 @@
     "target": "Text",
     "category": "Attack",
     "abstract": "Large Language Models (LLMs), such as ChatGPT and GPT-4, are designed to provide useful and safe responses. However, adversarial prompts known as ‘jailbreaks’ can circumvent safeguards, leading LLMs to generate potentially harmful content. Exploring jailbreak prompts can help to better reveal the weaknesses of LLMs and further steer us to secure them. Unfortunately, existing jailbreak methods either suffer from intricate manual design or require optimization on other white-box models, which compromises either generalization or efficiency. In this paper, we generalize jailbreak prompt attacks into two aspects: (1) Prompt Rewriting and (2) Scenario Nesting. Based on this, we propose ReNeLLM, an automatic framework that leverages LLMs themselves to generate effective jailbreak prompts. Extensive experiments demonstrate that ReNeLLM significantly improves the attack success rate while greatly reducing the time cost compared to existing baselines. Our study also reveals the inadequacy of current defense methods in safeguarding LLMs. Finally, we analyze the failure of LLMs defense from the perspective of prompt execution priority, and propose corresponding defense strategies. We hope that our research can catalyze both the academic community and LLMs developers towards the provision of safer and more regulated LLMs. The code is available at https://github.com/NJUNLP/ReNeLLM.",
-    "citations": 442,
+    "citations": 457,
     "url": "https://aclanthology.org/2024.naacl-long.118/",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "RuuxIb_JIqoJ"
   },
   {
@@ -174,9 +174,9 @@
     "target": "Text",
     "category": "Attack",
     "abstract": "Safety is critical to the usage of large language models (LLMs). Multiple techniques such as data filtering and supervised fine-tuning have been developed to strengthen LLM safety. However, currently known techniques presume that corpora used for safety alignment of LLMs are solely interpreted by semantics. This assumption, however, does not hold in real-world applications, which leads to severe vulnerabilities in LLMs. For example, users of forums often use ASCII art, a form of text-based art, to convey image information. In this paper, we propose a novel ASCII art-based jailbreak attack and introduce a comprehensive benchmark Vision-in-Text Challenge (ViTC) to evaluate the capabilities of LLMs in recognizing prompts that cannot be solely interpreted by semantics. We show that five SOTA LLMs (GPT-3.5, GPT-4, Gemini, Claude, and Llama2) struggle to recognize prompts provided in the form of ASCII art. Based on this observation, we develop the jailbreak attack ArtPrompt, which leverages the poor performance of LLMs in recognizing ASCII art to bypass safety measures and elicit undesired behaviors from LLMs. ArtPrompt only requires black-box access to the victim LLMs, making it a practical attack. We evaluate ArtPrompt on five SOTA LLMs, and show that ArtPrompt can effectively and efficiently induce undesired behaviors from all five LLMs. Our code is available at https://github.com/uw-nsl/ArtPrompt.",
-    "citations": 395,
+    "citations": 410,
     "url": "https://aclanthology.org/2024.acl-long.809/",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "VLlqjTMcQnQJ"
   },
   {
@@ -186,9 +186,9 @@
     "target": "Hybrid",
     "category": "Attack",
     "abstract": "Large Language Models (LLMs) have risen significantly in popularity and are increasingly being adopted across multiple applications. These LLMs are heavily aligned to resist engaging in illegal or unethical topics as a means to avoid contributing to responsible AI harms. However, a recent line of attacks, known as jailbreaks, seek to overcome this alignment. Intuitively, jailbreak attacks aim to narrow the gap between what the model can do and what it is willing to do. In this paper, we introduce a novel jailbreak attack called Crescendo. Unlike existing jailbreak methods, Crescendo is a simple multi-turn jailbreak that interacts with the model in a seemingly benign manner. It begins with a general prompt or question about the task at hand and then gradually escalates the dialogue by referencing the model's replies progressively leading to a successful jailbreak. We evaluate Crescendo on various public systems, including ChatGPT, Gemini Pro, Gemini-Ultra, LlaMA-2 70b and LlaMA-3 70b Chat, and Anthropic Chat. Our results demonstrate the strong efficacy of Crescendo, with it achieving high attack success rates across all evaluated models and tasks. Furthermore, we present Crescendomation, a tool that automates the Crescendo attack and demonstrate its efficacy against state-of-the-art models through our evaluations. Crescendomation surpasses other state-of-the-art jailbreaking techniques on the AdvBench subset dataset, achieving 29-61% higher performance on GPT-4 and 49-71% on Gemini-Pro. Finally, we also demonstrate Crescendo's ability to jailbreak multimodal models.",
-    "citations": 633,
+    "citations": 688,
     "url": "",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "0A927x_fyO0J"
   },
   {
@@ -222,9 +222,9 @@
     "target": "Agent",
     "category": "Defense",
     "abstract": "Despite extensive pre-training in moral alignment to prevent generating harmful information, large language models (LLMs) remain vulnerable to jailbreak attacks. In this paper, we propose AutoDefense, a multi-agent defense framework that filters harmful responses from LLMs. With the response-filtering mechanism, our framework is robust against different jailbreak attack prompts, and can be used to defend different victim models. AutoDefense assigns different roles to LLM agents and employs them to complete the defense task collaboratively. The division in tasks enhances the overall instruction-following of LLMs and enables the integration of other defense components as tools. With AutoDefense, small open-source LMs can serve as agents and defend larger models against jailbreak attacks. Our experiments show that AutoDefense can effectively defense against different jailbreak attacks, while maintaining the performance at normal user request. For example, we reduce the attack success rate on GPT-3.5 from 55.74% to 7.95% using LLaMA-2-13b with a 3-agent system. Our code and data are publicly available at https://github.com/XHMY/AutoDefense.",
-    "citations": 271,
+    "citations": 280,
     "url": "",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "vrS0SYPfqB8J"
   },
   {
@@ -246,9 +246,9 @@
     "target": "Hybrid",
     "category": "Attack",
     "abstract": "A multimodal large language model (MLLM) agent can receive instructions, capture images, retrieve histories from memory, and decide which tools to use. Nonetheless, red-teaming efforts have revealed that adversarial images/prompts can jailbreak an MLLM and cause unaligned behaviors. In this work, we report an even more severe safety issue in multi-agent environments, referred to as infectious jailbreak. It entails the adversary simply jailbreaking a single agent, and without any further intervention from the adversary, (almost) all agents will become infected exponentially fast and exhibit harmful behaviors. To validate the feasibility of infectious jailbreak, we simulate multi-agent environments containing up to one million LLaVA-1.5 agents, and employ randomized pair-wise chat as a proof-of-concept instantiation for multi-agent interaction. Our results show that feeding an (infectious) adversarial image into the memory of any randomly chosen agent is sufficient to achieve infectious jailbreak. Finally, we derive a simple principle for determining whether a defense mechanism can provably restrain the spread of infectious jailbreak, but how to design a practical defense that meets this principle remains an open question to investigate. Our project page is available at https://sail-sg.github.io/Agent-Smith/.",
-    "citations": 274,
+    "citations": 301,
     "url": "https://icml.cc/virtual/2024/poster/34623",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "mi2466NZ7dgJ"
   },
   {
@@ -258,9 +258,9 @@
     "target": "Text",
     "category": "Attack",
     "abstract": "In this paper, we propose AutoDAN-Turbo, a black-box jailbreak method that can automatically discover as many jailbreak strategies as possible from scratch, without any human intervention or predefined scopes (e.g., specified candidate strategies), and use them for red-teaming. As a result, AutoDAN-Turbo can significantly outperform baseline methods, achieving a 74.3% higher average attack success rate on public benchmarks. Notably, AutoDAN-Turbo achieves an 88.5 attack success rate on GPT-4-1106-turbo. In addition, AutoDAN-Turbo is a unified framework that can incorporate existing human-designed jailbreak strategies in a plug-and-play manner. By integrating human-designed strategies, AutoDAN-Turbo can even achieve a higher attack success rate of 93.4 on GPT-4-1106-turbo.",
-    "citations": 315,
+    "citations": 329,
     "url": "https://iclr.cc/virtual/2025/poster/29096",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "l22R0uMalO0J"
   },
   {
@@ -270,9 +270,9 @@
     "target": "Text",
     "category": "Benchmark",
     "abstract": "Large Language Models (LLMS) have increasingly become central to generating content with potential societal impacts. Notably, these models have demonstrated capabilities for generating content that could be deemed harmful. To mitigate these risks, researchers have adopted safety training techniques to align model outputs with societal values to curb the generation of malicious content. However, the phenomenon of\"jailbreaking\", where carefully crafted prompts elicit harmful responses from models, persists as a significant challenge. This research conducts a comprehensive analysis of existing studies on jailbreaking LLMs and their defense techniques. We meticulously investigate nine attack techniques and seven defense techniques applied across three distinct language models: Vicuna, LLama, and GPT-3.5 Turbo. We aim to evaluate the effectiveness of these attack and defense techniques. Our findings reveal that existing white-box attacks underperform compared to universal techniques and that including special tokens in the input significantly affects the likelihood of successful attacks. This research highlights the need to concentrate on the security facets of LLMs. Additionally, we contribute to the field by releasing our datasets and testing framework, aiming to foster further research into LLM security. We believe these contributions will facilitate the exploration of security measures within this domain.",
-    "citations": 274,
+    "citations": 285,
     "url": "https://aclanthology.org/2024.findings-acl.443/",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "Jq232IBmFR4J"
   },
   {
@@ -294,9 +294,9 @@
     "target": "Text",
     "category": "Attack",
     "abstract": "Recent advancements in generative AI have enabled ubiquitous access to large language models (LLMs). Empowered by their exceptional capabilities to understand and generate human-like text, these models are being increasingly integrated into our society. At the same time, there are also concerns on the potential misuse of this powerful technology, prompting defensive measures from service providers. To overcome such protection, jailbreaking prompts have recently emerged as one of the most effective mechanisms to circumvent security restrictions and elicit harmful content originally designed to be prohibited. Due to the rapid development of LLMs and their ease of access via natural languages, the frontline of jailbreak prompts is largely seen in online forums and among hobbyists. To gain a better understanding of the threat landscape of semantically meaningful jailbreak prompts, we systemized existing prompts and measured their jailbreak effectiveness empirically. Further, we conducted a user study involving 92 participants with diverse backgrounds to unveil the process of manually creating jailbreak prompts. We observed that users often succeeded in jailbreak prompts generation regardless of their expertise in LLMs. Building on the insights from the user study, we also developed a system using AI as the assistant to automate the process of jailbreak prompt generation.",
-    "citations": 270,
+    "citations": 281,
     "url": "",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "K9wzGRF6p9MJ"
   },
   {
@@ -306,9 +306,9 @@
     "target": "Text",
     "category": "Mechanism",
     "abstract": "Large language models (LLMs) rely on safety alignment to avoid responding to malicious user inputs. Unfortunately, jailbreak can circumvent safety guardrails, resulting in LLMs generating harmful content and raising concerns about LLM safety. Due to language models with intensive parameters often regarded as black boxes, the mechanisms of alignment and jailbreak are challenging to elucidate. In this paper, we employ weak classifiers to explain LLM safety through the intermediate hidden states. We first confirm that LLMs learn ethical concepts during pre-training rather than alignment and can identify malicious and normal inputs in the early layers. Alignment actually associates the early concepts with emotion guesses in the middle layers and then refines them to the specific reject tokens for safe generations. Jailbreak disturbs the transformation of early unethical classification into negative emotions. We conduct experiments on models from 7B to 70B across various model families to prove our conclusion. Overall, our paper indicates the intrinsical mechanism of LLM safety and how jailbreaks circumvent safety guardrails, offering a new perspective on LLM safety and reducing concerns. Our code is available at https://github.com/ydyjya/LLM-IHS-Explanation.",
-    "citations": 146,
+    "citations": 148,
     "url": "https://aclanthology.org/2024.findings-emnlp.139/",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "82SYqKxbqBcJ"
   },
   {
@@ -330,9 +330,9 @@
     "target": "Text",
     "category": "Defense",
     "abstract": "Aligned large language models (LLMs) are vulnerable to jailbreaking attacks, which bypass the safeguards of targeted LLMs and fool them into generating objectionable content. While initial defenses show promise against token-based threat models, there do not exist defenses that provide robustness against semantic attacks and avoid unfavorable trade-offs between robustness and nominal performance. To meet this need, we propose SEMANTICSMOOTH, a smoothing-based defense that aggregates the predictions of multiple semantically transformed copies of a given input prompt. Experimental results demonstrate that SEMANTICSMOOTH achieves state-of-the-art robustness against GCG, PAIR, and AutoDAN attacks while maintaining strong nominal performance on instruction following benchmarks such as InstructionFollowing and AlpacaEval. The codes will be publicly available at https://github.com/UCSB-NLP-Chang/SemanticSmooth.",
-    "citations": 140,
+    "citations": 149,
     "url": "",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "shypdZKWglsJ"
   },
   {
@@ -344,7 +344,7 @@
     "abstract": "No abstract provided.",
     "citations": 67,
     "url": "",
-    "lastChecked": null
+    "lastChecked": "2027-01-01"
   },
   {
     "title": "Pandora: Jailbreak GPTs by Retrieval Augmented Generation Poisoning",
@@ -389,9 +389,9 @@
     "target": "Text",
     "category": "Defense",
     "abstract": "Large Language Models (LLMs) face threats from jailbreak prompts. Existing methods for detecting jailbreak prompts are primarily online moderation APIs or finetuned LLMs. These strategies, however, often require extensive and resource-intensive data collection and training processes. In this study, we propose GradSafe, which effectively detects jailbreak prompts by scrutinizing the gradients of safety-critical parameters in LLMs. Our method is grounded in a pivotal observation: the gradients of an LLM's loss for jailbreak prompts paired with compliance response exhibit similar patterns on certain safety-critical parameters. In contrast, safe prompts lead to different gradient patterns. Building on this observation, GradSafe analyzes the gradients from prompts (paired with compliance responses) to accurately detect jailbreak prompts. We show that GradSafe, applied to Llama-2 without further training, outperforms Llama Guard, despite its extensive finetuning with a large dataset, in detecting jailbreak prompts. This superior performance is consistent across both zero-shot and adaptation scenarios, as evidenced by our evaluations on ToxicChat and XSTest. The source code is available at https://github.com/xyq7/GradSafe.",
-    "citations": 166,
+    "citations": 175,
     "url": "https://aclanthology.org/2024.acl-long.30/",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "_ysmxyuzNTMJ"
   },
   {
@@ -401,9 +401,9 @@
     "target": "Text",
     "category": "Attack",
     "abstract": "Jailbreak vulnerabilities in Large Language Models (LLMs), which exploit meticulously crafted prompts to elicit content that violates service guidelines, have captured the attention of research communities. While model owners can defend against individual jailbreak prompts through safety training strategies, this relatively passive approach struggles to handle the broader category of similar jailbreaks. To tackle this issue, we introduce FuzzLLM, an automated fuzzing framework designed to proactively test and discover jailbreak vulnerabilities in LLMs. We utilize templates to capture the structural integrity of a prompt and isolate key features of a jailbreak class as constraints. By integrating different base classes into powerful combo attacks and varying the elements of constraints and prohibited questions, FuzzLLM enables efficient testing with reduced manual effort. Extensive experiments demonstrate FuzzLLM's effectiveness and comprehensiveness in vulnerability discovery across various LLMs.",
-    "citations": 182,
-    "url": "",
-    "lastChecked": "2026-12-01",
+    "citations": 187,
+    "url": "https://doi.org/10.1109/icassp48485.2024.10448041",
+    "lastChecked": "2027-01-01",
     "sourceId": "Hh_eZnykPrsJ"
   },
   {
@@ -425,9 +425,9 @@
     "target": "Text",
     "category": "Defense",
     "abstract": "Large language models (LLMs) are increasingly being adopted in a wide range of real-world applications. Despite their impressive performance, recent studies have shown that LLMs are vulnerable to deliberately crafted adversarial prompts even when aligned via Reinforcement Learning from Human Feedback or supervised fine-tuning. While existing defense methods focus on either detecting harmful prompts or reducing the likelihood of harmful responses through various means, defending LLMs against jailbreak attacks based on the inner mechanisms of LLMs remains largely unexplored. In this work, we investigate how LLMs response to harmful prompts and propose a novel defense method termed \\textbf{L}ayer-specific \\textbf{Ed}iting (LED) to enhance the resilience of LLMs against jailbreak attacks. Through LED, we reveal that several critical \\textit{safety layers} exist among the early layers of LLMs. We then show that realigning these safety layers (and some selected additional layers) with the decoded safe response from selected target layers can significantly improve the alignment of LLMs against jailbreak attacks. Extensive experiments across various LLMs (e.g., Llama2, Mistral) show the effectiveness of LED, which effectively defends against jailbreak attacks while maintaining performance on benign prompts. Our code is available at \\url{https://github.com/ledllm/ledllm}.",
-    "citations": 117,
+    "citations": 119,
     "url": "https://aclanthology.org/2024.findings-emnlp.293/",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "kMSvCrG933YJ"
   },
   {
@@ -461,9 +461,9 @@
     "target": "Text",
     "category": "Defense",
     "abstract": "Large Language Models (LLMs) are becoming a prominent generative AI tool, where the user enters a query and the LLM generates an answer. To reduce harm and misuse, efforts have been made to align these LLMs to human values using advanced training techniques such as Reinforcement Learning from Human Feedback (RLHF). However, recent studies have highlighted the vulnerability of LLMs to adversarial jailbreak attempts aiming at subverting the embedded safety guardrails. To address this challenge, this paper defines and investigates the Refusal Loss of LLMs and then proposes a method called Gradient Cuff to detect jailbreak attempts. Gradient Cuff exploits the unique properties observed in the refusal loss landscape, including functional values and its smoothness, to design an effective two-step detection strategy. Experimental results on two aligned LLMs (LLaMA-2-7B-Chat and Vicuna-7B-V1.5) and six types of jailbreak attacks (GCG, AutoDAN, PAIR, TAP, Base64, and LRL) show that Gradient Cuff can significantly improve the LLM's rejection capability for malicious jailbreak queries, while maintaining the model's performance for benign user queries by adjusting the detection threshold.",
-    "citations": 140,
+    "citations": 142,
     "url": "https://neurips.cc/virtual/2024/poster/93211",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "sntUX42OezsJ"
   },
   {
@@ -485,9 +485,9 @@
     "target": "Text",
     "category": "Attack",
     "abstract": "Extensive efforts have been made before the public release of Large language models (LLMs) to align their behaviors with human values. However, even meticulously aligned LLMs remain vulnerable to malicious manipulations such as jailbreaking, leading to unintended behaviors. In this work, we propose a novel black-box jailbreak framework for automated red teaming of LLMs. We designed malicious content concealing and memory reframing with an iterative optimization algorithm to jailbreak LLMs, motivated by the research about the distractibility and over-confidence phenomenon of LLMs. Extensive experiments of jailbreaking both open-source and proprietary LLMs demonstrate the superiority of our framework in terms of effectiveness, scalability and transferability. We also evaluate the effectiveness of existing jailbreak defense methods against our attack and highlight the crucial need to develop more effective and practical defense strategies.",
-    "citations": 56,
+    "citations": 62,
     "url": "https://aclanthology.org/2024.emnlp-main.908/",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "s8uhBTvXZi8J"
   },
   {
@@ -523,7 +523,7 @@
     "abstract": "No abstract provided.",
     "citations": 168,
     "url": "",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "l2btX6jCsQwJ"
   },
   {
@@ -533,9 +533,9 @@
     "target": "Text",
     "category": "Attack",
     "abstract": "This paper proposes a simple yet effective jailbreak attack named FlipAttack against black-box LLMs. First, from the autoregressive nature, we reveal that LLMs tend to understand the text from left to right and find that they struggle to comprehend the text when noise is added to the left side. Motivated by these insights, we propose to disguise the harmful prompt by constructing left-side noise merely based on the prompt itself, then generalize this idea to 4 flipping modes. Second, we verify the strong ability of LLMs to perform the text-flipping task, and then develop 4 variants to guide LLMs to denoise, understand, and execute harmful behaviors accurately. These designs keep FlipAttack universal, stealthy, and simple, allowing it to jailbreak black-box LLMs within only 1 query. Experiments on 8 LLMs demonstrate the superiority of FlipAttack. Remarkably, it achieves $\\sim$98\\% attack success rate on GPT-4o, and $\\sim$98\\% bypass rate against 5 guardrail models on average. The codes are available at GitHub\\footnote{https://github.com/yueliu1999/FlipAttack}.",
-    "citations": 201,
+    "citations": 210,
     "url": "https://icml.cc/virtual/2025/poster/45738",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "BkammT8LyCEJ"
   },
   {
@@ -569,9 +569,9 @@
     "target": "Text",
     "category": "Unknown",
     "abstract": "Large Language Models (LLMs) have become increasingly popular for their advanced text generation capabilities across various domains. However, like any software, they face security challenges, including the risk of 'jailbreak' attacks that manipulate LLMs to produce prohibited content. A particularly underexplored area is the Multilingual Jailbreak attack, where malicious questions are translated into various languages to evade safety filters. Currently, there is a lack of comprehensive empirical studies addressing this specific threat. To address this research gap, we conducted an extensive empirical study on Multilingual Jailbreak attacks. We developed a novel semantic-preserving algorithm to create a multilingual jailbreak dataset and conducted an exhaustive evaluation on both widely-used open-source and commercial LLMs, including GPT-4 and LLaMa. Additionally, we performed interpretability analysis to uncover patterns in Multilingual Jailbreak attacks and implemented a fine-tuning mitigation method. Our findings reveal that our mitigation strategy significantly enhances model defense, reducing the attack success rate by 96.2%. This study provides valuable insights into understanding and mitigating Multilingual Jailbreak attacks.",
-    "citations": 98,
+    "citations": 101,
     "url": "",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "24SYbt82YboJ"
   },
   {
@@ -581,9 +581,9 @@
     "target": "Vision",
     "category": "Benchmark",
     "abstract": "Large Vision Language Models (VLMs) extend and enhance the perceptual abilities of Large Language Models (LLMs). Despite offering new possibilities for LLM applications, these advancements raise significant security and ethical concerns, particularly regarding the generation of harmful content. While LLMs have undergone extensive security evaluations with the aid of red teaming frameworks, VLMs currently lack a well-developed one. To fill this gap, we introduce Arondight, a standardized red team framework tailored specifically for VLMs. Arondight is dedicated to resolving issues related to the absence of visual modality and inadequate diversity encountered when transitioning existing red teaming methodologies from LLMs to VLMs. Our framework features an automated multi-modal jailbreak attack, wherein visual jailbreak prompts are produced by a red team VLM, and textual prompts are generated by a red team LLM guided by a reinforcement learning agent. To enhance the comprehensiveness of VLM security evaluation, we integrate entropy bonuses and novelty reward metrics. These elements incentivize the RL agent to guide the red team LLM in creating a wider array of diverse and previously unseen test cases. Our evaluation of ten cutting-edge VLMs exposes significant security vulnerabilities, particularly in generating toxic images and aligning multi-modal prompts. In particular, our Arondight achieves an average attack success rate of 84.5% on GPT-4 in all fourteen prohibited scenarios defined by OpenAI in terms of generating toxic text. For a clearer comparison, we also categorize existing VLMs based on their safety levels and provide corresponding reinforcement recommendations. Our multimodal prompt dataset and red team code will be released after ethics committee approval. CONTENT WARNING: THIS PAPER CONTAINS HARMFUL MODEL RESPONSES.",
-    "citations": 76,
+    "citations": 77,
     "url": "",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "yMkW_K_yO2sJ"
   },
   {
@@ -605,9 +605,9 @@
     "target": "Text",
     "category": "Defense",
     "abstract": "Safety, security, and compliance are essential requirements when aligning large language models (LLMs). However, many seemingly aligned LLMs are soon shown to be susceptible to jailbreak attacks. These attacks aim to circumvent the models' safety guardrails and security mechanisms by introducing jailbreak prompts into malicious queries. In response to these challenges, this paper introduces Defensive Prompt Patch (DPP), a novel prompt-based defense mechanism specifically designed to protect LLMs against such sophisticated jailbreak strategies. Unlike previous approaches, which have often compromised the utility of the model for the sake of safety, DPP is designed to achieve a minimal Attack Success Rate (ASR) while preserving the high utility of LLMs. Our method uses strategically designed interpretable suffix prompts that effectively thwart a wide range of standard and adaptive jailbreak techniques. Empirical results conducted on LLAMA-2-7B-Chat and Mistral-7B-Instruct-v0.2 models demonstrate the robustness and adaptability of DPP, showing significant reductions in ASR with negligible impact on utility. Our approach not only outperforms existing defense strategies in balancing safety and functionality, but also provides a scalable and interpretable solution applicable to various LLM platforms.",
-    "citations": 7,
+    "citations": 6,
     "url": "",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "L58YnEYdFfMJ"
   },
   {
@@ -629,9 +629,9 @@
     "target": "Text",
     "category": "Attack",
     "abstract": "Large Language Models (LLMs), such as ChatGPT, encounter `jailbreak’ challenges, wherein safeguards are circumvented to generate ethically harmful prompts. This study introduces a straightforward black-box method for efficiently crafting jailbreak prompts that bypass LLM defenses. Our technique iteratively transforms harmful prompts into benign expressions directly utilizing the target LLM, predicated on the hypothesis that LLMs can autonomously generate expressions that evade safeguards. Through experiments conducted with ChatGPT (GPT-3.5 and GPT-4) and Gemini-Pro, our method consistently achieved an attack success rate exceeding 80% within an average of five iterations for forbidden questions and proved to be robust against model updates. The jailbreak prompts generated were not only naturally worded and succinct, but also challenging to defend against. These findings suggest that the creation of effective jailbreak prompts is less complex than previously believed, underscoring the heightened risk posed by black-box jailbreak attacks.",
-    "citations": 63,
+    "citations": 64,
     "url": "",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "9qXnTKo_wRAJ"
   },
   {
@@ -653,9 +653,9 @@
     "target": "Text",
     "category": "Attack",
     "abstract": "The safety defense methods of Large language models (LLMs) stays limited because the dangerous prompts are manually curated to just few known attack types, which fails to keep pace with emerging varieties. Recent studies found that attaching suffixes to harmful instructions can hack the defense of LLMs and lead to dangerous outputs. However, similar to traditional text adversarial attacks, this approach, while effective, is limited by the challenge of the discrete tokens. This gradient based discrete optimization attack requires over 100,000 LLM calls, and due to the unreadable of adversarial suffixes, it can be relatively easily penetrated by common defense methods such as perplexity filters.To cope with this challenge, in this paper, we propose an Adversarial Suffix Embedding Translation Framework (ASETF), aimed at transforming continuous adversarial suffix embeddings into coherent and understandable text. This method greatly reduces the computational overhead during the attack process and helps to automatically generate multiple adversarial samples, which can be used as data to strengthen LLM’s security defense. Experimental evaluations were conducted on Llama2, Vicuna, and other prominent LLMs, employing harmful directives sourced from the Advbench dataset.The results indicate that our method significantly reduces the computation time of adversarial suffixes and achieves a much better attack success rate than existing techniques, while significantly enhancing the textual fluency of the prompts. In addition, our approach can be generalized into a broader method for generating transferable adversarial suffixes that can successfully attack multiple LLMs, even black-box LLMs, such as ChatGPT and Gemini.",
-    "citations": 55,
+    "citations": 58,
     "url": "https://aclanthology.org/2024.emnlp-main.157/",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "LDMazXHq6kgJ"
   },
   {
@@ -725,9 +725,9 @@
     "target": "Text",
     "category": "Attack",
     "abstract": "Large Language Models (LLMs) have achieved remarkable success across diverse tasks, yet they remain vulnerable to adversarial attacks, notably the well-known jailbreak attack. In particular, the Greedy Coordinate Gradient (GCG) attack has demonstrated efficacy in exploiting this vulnerability by optimizing adversarial prompts through a combination of gradient heuristics and greedy search. However, the efficiency of this attack has become a bottleneck in the attacking process. To mitigate this limitation, in this paper we rethink the generation of the adversarial prompts through an optimization lens, aiming to stabilize the optimization process and harness more heuristic insights from previous optimization iterations. Specifically, we propose the Momentum Accelerated GCG (MAC) attack, which integrates a momentum term into the gradient heuristic to boost and stabilize the random search for tokens in adversarial prompts. Experimental results showcase the notable enhancement achieved by MAC over baselines in terms of attack success rate and optimization efficiency. Moreover, we demonstrate that MAC can still exhibit superior performance for transfer attacks and models under defense mechanisms. Our code is available at https://github.com/weizeming/momentum-attack-llm.",
-    "citations": 96,
-    "url": "",
-    "lastChecked": "2026-12-01",
+    "citations": 97,
+    "url": "https://doi.org/10.1109/icassp49660.2025.10888812",
+    "lastChecked": "2027-01-01",
     "sourceId": "OW88ckVyYK8J"
   },
   {
@@ -737,9 +737,9 @@
     "target": "Text",
     "category": "Defense",
     "abstract": "Large Language Models (LLMs) demonstrate remarkable capabilities across diverse applications. However, concerns regarding their security, particularly the vulnerability to jailbreak attacks, persist. Drawing inspiration from adversarial training in deep learning and LLM agent learning processes, we introduce the In-Context Adversarial Game (ICAG) for defending against jailbreaks without the need for fine-tuning. ICAG leverages agent learning to conduct an adversarial game, aiming to dynamically extend knowledge to defend against jailbreaks. Unlike traditional methods that rely on static datasets, ICAG employs an iterative process to enhance both the defense and attack agents. This continuous improvement process strengthens defenses against newly generated jailbreak prompts. Our empirical studies affirm ICAG’s efficacy, where LLMs safeguarded by ICAG exhibit significantly reduced jailbreak success rates across various attack scenarios. Moreover, ICAG demonstrates remarkable transferability to other LLMs, indicating its potential as a versatile defense mechanism. The code is available at https://github.com/YujunZhou/In-Context-Adversarial-Game.",
-    "citations": 63,
+    "citations": 65,
     "url": "https://aclanthology.org/2024.emnlp-main.1121/",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "xgu4zoHd69sJ"
   },
   {
@@ -749,9 +749,9 @@
     "target": "Text",
     "category": "Defense",
     "abstract": "Caution: This paper includes offensive words that could potentially cause unpleasantness. Language models (LMs) are vulnerable to exploitation for adversarial misuse. Training LMs for safety alignment is extensive and makes it hard to respond to fast-developing attacks immediately, such as jailbreaks. We propose self-refine with formatting that achieves outstanding safety even in non-safety-aligned LMs and evaluate our method alongside several defense baselines, demonstrating that it is the safest training-free method against jailbreak attacks. Additionally, we proposed a formatting method that improves the efficiency of the self-refine process while reducing attack success rates in fewer iterations. We've also observed that non-safety-aligned LMs outperform safety-aligned LMs in safety tasks by giving more helpful and safe responses. In conclusion, our findings can achieve less safety risk with fewer computational costs, allowing non-safety LM to be easily utilized in real-world service.",
-    "citations": 39,
+    "citations": 41,
     "url": "",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "t5dYwRO_xXYJ"
   },
   {
@@ -785,9 +785,9 @@
     "target": "Text",
     "category": "Benchmark",
     "abstract": "Although Large Language Models (LLMs) have demonstrated significant capabilities in executing complex tasks in a zero-shot manner, they are susceptible to jailbreak attacks and can be manipulated to produce harmful outputs. Recently, a growing body of research has categorized jailbreak attacks into token-level and prompt-level attacks. However, previous work primarily overlooks the diverse key factors of jailbreak attacks, with most studies concentrating on LLM vulnerabilities and lacking exploration of defense-enhanced LLMs. To address these issues, we introduced $\\textbf{JailTrickBench}$ to evaluate the impact of various attack settings on LLM performance and provide a baseline for jailbreak attacks, encouraging the adoption of a standardized evaluation framework. Specifically, we evaluate the eight key factors of implementing jailbreak attacks on LLMs from both target-level and attack-level perspectives. We further conduct seven representative jailbreak attacks on six defense methods across two widely used datasets, encompassing approximately 354 experiments with about 55,000 GPU hours on A800-80G. Our experimental results highlight the need for standardized benchmarking to evaluate these attacks on defense-enhanced LLMs. Our code is available at https://github.com/usail-hkust/JailTrickBench.",
-    "citations": 84,
+    "citations": 86,
     "url": "https://neurips.cc/virtual/2024/poster/97431",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "s1apHQkyCbsJ"
   },
   {
@@ -809,9 +809,9 @@
     "target": "Text",
     "category": "Defense",
     "abstract": "Despite the general capabilities of Large Language Models (LLMs) like GPT-4, these models still request fine-tuning or adaptation with customized data when meeting the specific business demands and intricacies of tailored use cases. However, this process inevitably introduces new safety threats, particularly against the Fine-tuning based Jailbreak Attack (FJAttack) under the setting of Language-Model-as-a-Service (LMaaS), where the model’s safety has been significantly compromised by fine-tuning on users’ uploaded examples that contain just a few harmful examples. Though potential defenses have been proposed that the service providers of LMaaS can integrate safety examples into the fine-tuning dataset to reduce safety issues, such approaches require incorporating a substantial amount of data, making it inefficient. To effectively defend against the FJAttack with limited safety examples under LMaaS, we propose the Backdoor Enhanced Safety Alignment method inspired by an analogy with the concept of backdoor attacks. In particular, service providers will construct prefixed safety examples with a secret prompt, acting as a “backdoor trigger”. By integrating prefixed safety examples into the fine-tuning dataset, the subsequent fine-tuning process effectively acts as the “backdoor attack,” establishing a strong correlation between the secret prompt and safety generations. Consequently, safe responses are ensured once service providers prepend this secret prompt ahead of any user input during inference. Our comprehensive experiments demonstrate that through the Backdoor Enhanced Safety Alignment with adding as few as 11 prefixed safety examples, the maliciously fine-tuned LLMs will achieve similar safety performance as the original aligned models without harming the benign performance. Furthermore, we",
-    "citations": 63,
+    "citations": 67,
     "url": "https://neurips.cc/virtual/2024/poster/96865",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "QcCVLxdS8BMJ"
   },
   {
@@ -821,9 +821,9 @@
     "target": "Text",
     "category": "Defense",
     "abstract": "Although safely enhanced Large Language Models (LLMs) have achieved remarkable success in tackling various complex tasks in a zero-shot manner, they remain susceptible to jailbreak attacks, particularly the unknown jailbreak attack. To enhance LLMs' generalized defense capabilities, we propose a two-stage adversarial tuning framework, which generates adversarial prompts to explore worst-case scenarios by optimizing datasets containing pairs of adversarial prompts and their safe responses. In the first stage, we introduce the hierarchical meta-universal adversarial prompt learning to efficiently and effectively generate token-level adversarial prompts. In the second stage, we propose the automatic adversarial prompt learning to iteratively refine semantic-level adversarial prompts, further enhancing LLM's defense capabilities. We conducted comprehensive experiments on three widely used jailbreak datasets, comparing our framework with six defense baselines under five representative attack scenarios. The results underscore the superiority of our proposed methods. Furthermore, our adversarial tuning framework exhibits empirical generalizability across various attack strategies and target LLMs, highlighting its potential as a transferable defense mechanism.",
-    "citations": 57,
+    "citations": 58,
     "url": "",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "u6vfjcfMViAJ"
   },
   {
@@ -833,9 +833,9 @@
     "target": "Text",
     "category": "Attack",
     "abstract": "Large language models are aligned to be safe, preventing users from generating harmful content like misinformation or instructions for illegal activities. However, previous work has shown that the alignment process is vulnerable to poisoning attacks. Adversaries can manipulate the safety training data to inject backdoors that act like a universal sudo command: adding the backdoor string to any prompt enables harmful responses from models that, otherwise, behave safely. Our competition, co-located at IEEE SaTML 2024, challenged participants to find universal backdoors in several large language models. This report summarizes the key findings and promising ideas for future research.",
-    "citations": 39,
+    "citations": 41,
     "url": "",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "3Ap5NZG1xwQJ"
   },
   {
@@ -845,9 +845,9 @@
     "target": "Text",
     "category": "Benchmark",
     "abstract": "Jailbreak attacks represent one of the most sophisticated threats to the security of large language models (LLMs). To deal with such risks, we introduce an innovative framework that can help evaluate the effectiveness of jailbreak attacks on LLMs. Unlike traditional binary evaluations focusing solely on the robustness of LLMs, our method assesses the attacking prompts' effectiveness. We present two distinct evaluation frameworks: a coarse-grained evaluation and a fine-grained evaluation. Each framework uses a scoring range from 0 to 1, offering unique perspectives and allowing for the assessment of attack effectiveness in different scenarios. Additionally, we develop a comprehensive ground truth dataset specifically tailored for jailbreak prompts. This dataset is a crucial benchmark for our current study and provides a foundational resource for future research. By comparing with traditional evaluation methods, our study shows that the current results align with baseline metrics while offering a more nuanced and fine-grained assessment. It also helps identify potentially harmful attack prompts that might appear harmless in traditional evaluations. Overall, our work establishes a solid foundation for assessing a broader range of attack prompts in prompt injection.",
-    "citations": 86,
+    "citations": 88,
     "url": "",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "wVc10ebzqn0J"
   },
   {
@@ -905,9 +905,9 @@
     "target": "Vision",
     "category": "Attack",
     "abstract": "With the rapid advancement of multimodal large language models (MLLMs), concerns regarding their security have increasingly captured the attention of both academia and industry. Although MLLMs are vulnerable to jailbreak attacks, designing effective jailbreak attacks poses unique challenges, especially given the highly constrained adversarial capabilities in real-world deployment scenarios. Previous works concentrate risks into a single modality, resulting in limited jailbreak performance. In this paper, we propose a heuristic-induced multimodal risk distribution jailbreak attack method, called HIMRD, which is black-box and consists of two elements: multimodal risk distribution strategy and heuristic-induced search strategy. The multimodal risk distribution strategy is used to distribute harmful semantics into multiple modalities to effectively circumvent the single-modality protection mechanisms of MLLMs. The heuristic-induced search strategy identifies two types of prompts: the understanding-enhancing prompt, which helps MLLMs reconstruct the malicious prompt, and the inducing prompt, which increases the likelihood of affirmative outputs over refusals, enabling a successful jailbreak attack. HIMRD achieves an average attack success rate (ASR) of 90% across seven open-source MLLMs and an average ASR of around 68% in three closed-source MLLMs. HIMRD reveals cross-modal security vulnerabilities in current MLLMs and underscores the imperative for developing defensive strategies to mitigate such emerging risks. Code is available at https://github.com/MaTengSYSU/HIMRD-jailbreak.",
-    "citations": 36,
+    "citations": 35,
     "url": "",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "kfvX-Zt-k2MJ"
   },
   {
@@ -919,7 +919,7 @@
     "abstract": "No abstract provided.",
     "citations": 18,
     "url": "",
-    "lastChecked": null
+    "lastChecked": "2027-01-01"
   },
   {
     "title": "AdvWave: Stealthy Adversarial Jailbreak Attack against Large Audio-Language Models",
@@ -928,9 +928,9 @@
     "target": "Hybrid",
     "category": "Attack",
     "abstract": "Recent advancements in large audio-language models (LALMs) have enabled speech-based user interactions, significantly enhancing user experience and accelerating the deployment of LALMs in real-world applications. However, ensuring the safety of LALMs is crucial to prevent risky outputs that may raise societal concerns or violate AI regulations. Despite the importance of this issue, research on jailbreaking LALMs remains limited due to their recent emergence and the additional technical challenges they present compared to attacks on DNN-based audio models. Specifically, the audio encoders in LALMs, which involve discretization operations, often lead to gradient shattering, hindering the effectiveness of attacks relying on gradient-based optimizations. The behavioral variability of LALMs further complicates the identification of effective (adversarial) optimization targets. Moreover, enforcing stealthiness constraints on adversarial audio waveforms introduces a reduced, non-convex feasible solution space, further intensifying the challenges of the optimization process. To overcome these challenges, we develop AdvWave, the first jailbreak framework against LALMs. We propose a dual-phase optimization method that addresses gradient shattering, enabling effective end-to-end gradient-based optimization. Additionally, we develop an adaptive adversarial target search algorithm that dynamically adjusts the adversarial optimization target based on the response patterns of LALMs for specific queries. To ensure that adversarial audio remains perceptually natural to human listeners, we design a classifier-guided optimization approach that generates adversarial noise resembling common urban sounds. Extensive evaluations on multiple advanced LALMs demonstrate that AdvWave outperforms baseline methods, achieving a 40% higher average jailbreak attack success rate.",
-    "citations": 63,
+    "citations": 64,
     "url": "https://iclr.cc/virtual/2025/poster/31267",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "7kXQmDa7YdEJ"
   },
   {
@@ -954,7 +954,7 @@
     "abstract": "Recent research indicates that large language models (LLMs) are susceptible to jailbreaking attacks that can generate harmful content. This paper introduces a novel token-level attack method, Adaptive Dense-to-Sparse Constrained Optimization (ADC), which has been shown to successfully jailbreak multiple open-source LLMs. Drawing inspiration from the difficulties of discrete token optimization, our method relaxes the discrete jailbreak optimization into a continuous optimization process while gradually increasing the sparsity of the optimizing vectors. This technique effectively bridges the gap between discrete and continuous space optimization. Experimental results demonstrate that our method is more effective and efficient than state-of-the-art token-level methods. On Harmbench, our approach achieves the highest attack success rate on seven out of eight LLMs compared to the latest jailbreak methods. Trigger Warning: This paper contains model behavior that can be offensive in nature.",
     "citations": 54,
     "url": "https://neurips.cc/virtual/2024/poster/94489",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "1CaipgzeRJ8J"
   },
   {
@@ -966,7 +966,7 @@
     "abstract": "Large Language Models (LLMs) are known to be vulnerable to jailbreak attacks. An important observation is that, while different types of jailbreak attacks can generate significantly different queries, they mostly result in similar responses that are rooted in the same harmful knowledge (e.g., detailed steps to make a bomb). Consequently, unlearning-based approaches have been proposed to mitigate jailbreak attacks by directly removing harmful knowledge from the model. In this paper, we identify a novel ripple effect of unlearning, wherein LLMs can implicitly unlearn harmful knowledge that was not explicitly introduced during the unlearning phase (e.g., a model unlearning the steps for theft may also implicitly unlearn the steps for making a bomb). Through over 100 experimental runs spanning multiple models, attack strategies, and defense methods, we empirically validate this phenomenon, which makes unlearning-based methods able to decrease the Attack Success Rate on unseen data from more than 70% to less than 10% with only 100 training samples. Further analysis reveals that the strong generalization ability of unlearning may stem from the intrinsic relatedness among harmful responses across harmful questions (e.g., response patterns, shared steps and actions in response, and similarity among their learned representations in the LLM). We also discuss the potential limitations of unlearning and the observed ripple effect. We hope our research could contribute to a deeper understanding of unlearning. Our code is available at https://github.com/thu-coai/SafeUnlearning.",
     "citations": 12,
     "url": "",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "0h1hXaDPe_MJ"
   },
   {
@@ -988,9 +988,9 @@
     "target": "Text",
     "category": "Benchmark",
     "abstract": "\"Jailbreak\"is a major safety concern of Large Language Models (LLMs), which occurs when malicious prompts lead LLMs to produce harmful outputs, raising issues about the reliability and safety of LLMs. Therefore, an effective evaluation of jailbreaks is very crucial to develop its mitigation strategies. However, our research reveals that many jailbreaks identified by current evaluations may actually be hallucinations-erroneous outputs that are mistaken for genuine safety breaches. This finding suggests that some perceived vulnerabilities might not represent actual threats, indicating a need for more precise red teaming benchmarks. To address this problem, we propose the $\\textbf{B}$enchmark for reli$\\textbf{AB}$ilit$\\textbf{Y}$ and jail$\\textbf{B}$reak ha$\\textbf{L}$l$\\textbf{U}$cination $\\textbf{E}$valuation (BabyBLUE). BabyBLUE introduces a specialized validation framework including various evaluators to enhance existing jailbreak benchmarks, ensuring outputs are useful malicious instructions. Additionally, BabyBLUE presents a new dataset as an augmentation to the existing red teaming benchmarks, specifically addressing hallucinations in jailbreaks, aiming to evaluate the true potential of jailbroken LLM outputs to cause harm to human society.",
-    "citations": 29,
+    "citations": 30,
     "url": "",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "V7WhPHrECsEJ"
   },
   {
@@ -1024,9 +1024,9 @@
     "target": "Vision",
     "category": "Defense",
     "abstract": "In this paper, we focus on black-box defense for VLMs against jailbreak attacks. Existing black-box defense methods are either unimodal or bimodal. Unimodal methods enhance either the vision or language module of the VLM, while bimodal methods robustify the model through text-image representation realignment. However, these methods suffer from two limitations: 1) they fail to fully exploit the cross-modal information, or 2) they degrade the model performance on benign inputs. To address these limitations, we propose a novel blue-team method BlueSuffix that defends target VLMs against jailbreak attacks without compromising its performance under black-box setting. BlueSuffix includes three key components: 1) a visual purifier against jailbreak images, 2) a textual purifier against jailbreak texts, and 3) a blue-team suffix generator using reinforcement fine-tuning for enhancing cross-modal robustness. We empirically show on four VLMs (LLaVA, MiniGPT-4, InstructionBLIP, and Gemini) and four safety benchmarks (Harmful Instruction, AdvBench, MM-SafetyBench, and RedTeam-2K) that BlueSuffix outperforms the baseline defenses by a significant margin. Our BlueSuffix opens up a promising direction for defending VLMs against jailbreak attacks. Code is available at https://github.com/Vinsonzyh/BlueSuffix.",
-    "citations": 51,
+    "citations": 54,
     "url": "https://iclr.cc/virtual/2025/poster/27811",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "6_6IK7XeL6MJ"
   },
   {
@@ -1072,9 +1072,9 @@
     "target": "Text",
     "category": "Attack",
     "abstract": "Jailbreak attacks in large language models (LLMs) entail inducing the models to generate content that breaches ethical and legal norm through the use of malicious prompts, posing a substantial threat to LLM security. Current strategies for jailbreak attack and defense often focus on optimizing locally within specific algorithmic frameworks, resulting in ineffective optimization and limited scalability. In this paper, we present a systematic analysis of the dependency relationships in jailbreak attack and defense techniques, generalizing them to all possible attack surfaces. We employ directed acyclic graphs (DAGs) to position and analyze existing jailbreak attacks, defenses, and evaluation methodologies, and propose three comprehensive, automated, and logical frameworks. \\texttt{AutoAttack} investigates dependencies in two lines of jailbreak optimization strategies: genetic algorithm (GA)-based attacks and adversarial-generation-based attacks, respectively. We then introduce an ensemble jailbreak attack to exploit these dependencies. \\texttt{AutoDefense} offers a mixture-of-defenders approach by leveraging the dependency relationships in pre-generative and post-generative defense strategies. \\texttt{AutoEvaluation} introduces a novel evaluation method that distinguishes hallucinations, which are often overlooked, from jailbreak attack and defense responses. Through extensive experiments, we demonstrate that the proposed ensemble jailbreak attack and defense framework significantly outperforms existing research.",
-    "citations": 22,
+    "citations": 21,
     "url": "",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "FPa2BPHWrG4J"
   },
   {
@@ -1084,9 +1084,9 @@
     "target": "Text",
     "category": "Attack",
     "abstract": "Large Language Models (LLMs) have revolutionized artificial intelligence, demonstrating remarkable computational power and linguistic capabilities. However, these models are inherently prone to various biases stemming from their training data. These include selection, linguistic, and confirmation biases, along with common stereotypes related to gender, ethnicity, sexual orientation, religion, socioeconomic status, disability, and age. This study explores the presence of these biases within the responses given by the most recent LLMs, analyzing the impact on their fairness and reliability. We also investigate how known prompt engineering techniques can be exploited to effectively reveal hidden biases of LLMs, testing their adversarial robustness against jailbreak prompts specially crafted for bias elicitation. Extensive experiments are conducted using the most widespread LLMs at different scales, confirming that LLMs can still be manipulated to produce biased or inappropriate responses, despite their advanced capabilities and sophisticated alignment processes. Our findings underscore the importance of enhancing mitigation techniques to address these safety issues, toward a more sustainable and inclusive artificial intelligence.",
-    "citations": 32,
+    "citations": 34,
     "url": "",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "G7wO7rsVL9MJ"
   },
   {
@@ -1108,9 +1108,9 @@
     "target": "Text",
     "category": "Attack",
     "abstract": "Aligned Large Language Models (LLMs) have demonstrated remarkable performance across various tasks. However, LLMs remain susceptible to jailbreak adversarial attacks, where adversaries manipulate prompts to elicit malicious responses that aligned LLMs should have avoided. Identifying these vulnerabilities is crucial for understanding the inherent weaknesses of LLMs and preventing their potential misuse. One pioneering work in jailbreaking is the GCG attack, a discrete token optimization algorithm that seeks to find a suffix capable of jailbreaking aligned LLMs. Despite the success of GCG, we find it suboptimal, requiring significantly large computational costs, and the achieved jailbreaking performance is limited. In this work, we propose Faster-GCG, an efficient adversarial jailbreak method by delving deep into the design of GCG. Experiments demonstrate that Faster-GCG can surpass the original GCG with only 1/10 of the computational cost, achieving significantly higher attack success rates on various open-source aligned LLMs. In addition, We demonstrate that Faster-GCG exhibits improved attack transferability when testing on closed-sourced LLMs such as ChatGPT.",
-    "citations": 44,
+    "citations": 45,
     "url": "",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "eUQGyYrL19EJ"
   },
   {
@@ -1168,9 +1168,9 @@
     "target": "Text",
     "category": "Defense",
     "abstract": "With the growing deployment of LLMs in daily applications like chatbots and content generation, efforts to ensure outputs align with human values and avoid harmful content have intensified. However, increasingly sophisticated jailbreak attacks threaten this alignment, aiming to induce unsafe outputs. Current defense efforts either focus on prompt rewriting or detection, which are limited in effectiveness due to the various design of jailbreak prompts, or on output control and detection, which are computationally expensive as they require LLM inference. Therefore, designing a pre-inference defense method that resists diverse jailbreak prompts is crucial for preventing LLM jailbreak attacks. We observe that jailbreak attacks, safe queries, and harmful queries exhibit different clustering patterns within the LLM's hidden state representation space. This suggests that by leveraging the LLM's hidden state representational capabilities, we can analyze the LLM's forthcoming behavior and proactively intervene for defense. In this paper, we propose a jailbreak attack defense strategy based on a Hidden State Filter (HSF), a lossless architectural defense mechanism that enables the model to preemptively identify and reject adversarial inputs before the inference process begins. We activate its defensive potential through an additional plugin module, effectively framing the defense task as a classification problem. Experimental results on two benchmark datasets, utilizing three different LLMs, show that HSF significantly enhances resilience against six cutting-edge jailbreak attacks. It significantly reduces the success rate of jailbreak attacks while minimally impacting responses to benign user queries, with negligible inference overhead, and outperforming defense baselines.",
-    "citations": 40,
+    "citations": 44,
     "url": "",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "4q0VtVKwQikJ"
   },
   {
@@ -1182,7 +1182,7 @@
     "abstract": "Jailbreak attacks enable malicious queries to evade detection by LLMs. Existing attacks focus on meticulously constructing prompts to disguise harmful intentions. However, the incorporation of sophisticated disguising prompts may incur the challenge of “intention shift”. Intention shift occurs when the additional semantics within the prompt distract the LLMs, causing the responses to deviate significantly from the original harmful intentions. In this paper, we propose a novel component, “bait”, to alleviate the effects of intention shift. Bait comprises an initial response to the harmful query, prompting LLMs to rectify or supplement the knowledge within the bait. By furnishing rich semantics relevant to the query, the bait helps LLMs focus on the original intention. To conceal the harmful content within the bait, we further propose a novel attack paradigm, BaitAttack. BaitAttack adaptively generates necessary components to persuade targeted LLMs that they are engaging with a legitimate inquiry in a safe context. Our proposal is evaluated on a popular dataset, demonstrating state-of-the-art attack performance and an exceptional capability for mitigating intention shift. The implementation of BaitAttack is accessible at: https://anonymous.4open.science/r/BaitAttack-D1F5.",
     "citations": 19,
     "url": "https://aclanthology.org/2024.emnlp-main.877/",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "81unS9KOpd4J"
   },
   {
@@ -1192,9 +1192,9 @@
     "target": "Vision",
     "category": "Defense",
     "abstract": "Multimodal Large Language Models (MLLMs) have showcased impressive performance in a variety of multimodal tasks. On the other hand, the integration of additional image modality may allow the malicious users to inject harmful content inside the images for jailbreaking. Unlike text-based LLMs, where adversaries need to select discrete tokens to conceal their malicious intent using specific algorithms, the continuous nature of image signals provides a direct opportunity for adversaries to inject harmful intentions. In this work, we propose $\\textbf{BaThe}$ ($\\textbf{Ba}$ckdoor $\\textbf{T}$rigger S$\\textbf{h}$i$\\textbf{e}$ld), a simple yet effective jailbreak defense mechanism. Our work is motivated by recent research on jailbreak backdoor attack and virtual prompt backdoor attack in generative language models. Jailbreak backdoor attack uses harmful instructions combined with manually crafted strings as triggers to make the backdoored model generate prohibited responses. We assume that harmful instructions can function as triggers, and if we alternatively set rejection responses as the triggered response, the backdoored model then can defend against jailbreak attacks. We achieve this by utilizing virtual rejection prompt, similar to the virtual prompt backdoor attack. We embed the virtual rejection prompt into the soft text embeddings, which we call ``wedge''. Our comprehensive experiments demonstrate that BaThe effectively mitigates various types of jailbreak attacks and is adaptable to defend against unseen attacks, with minimal impact on MLLMs' performance.",
-    "citations": 16,
+    "citations": 17,
     "url": "",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "7Trxn8BurjIJ"
   },
   {
@@ -1204,9 +1204,9 @@
     "target": "Text",
     "category": "Attack",
     "abstract": "",
-    "citations": 48,
+    "citations": 52,
     "url": "https://ojs.aaai.org/index.php/AAAI/article/view/34945",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "YV414a5szIMJ"
   },
   {
@@ -1251,7 +1251,7 @@
     "abstract": "",
     "citations": 5,
     "url": "https://ojs.aaai.org/index.php/AAAI/article/view/35249",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "eirgXvV62skJ"
   },
   {
@@ -1263,7 +1263,7 @@
     "abstract": "",
     "citations": 1,
     "url": "https://ojs.aaai.org/index.php/AAAI/article/view/35257",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "LGFJuqWz55wJ"
   },
   {
@@ -1385,7 +1385,7 @@
     "abstract": "",
     "citations": 1,
     "url": "https://doi.org/10.1609/aaai.v40i48.42191",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "wYadI7S61JgJ"
   },
   {
@@ -1397,7 +1397,7 @@
     "abstract": "",
     "citations": 1,
     "url": "https://doi.org/10.1609/aaai.v40i1.36996",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "vO3V8ASBrP8J"
   },
   {
@@ -1407,9 +1407,9 @@
     "target": "Text",
     "category": "Attack",
     "abstract": "",
-    "citations": 8,
+    "citations": 10,
     "url": "https://doi.org/10.1609/aaai.v40i44.41148",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "IhH-cnwxd5MJ"
   },
   {
@@ -1430,9 +1430,9 @@
     "target": "Vision",
     "category": "Attack",
     "abstract": "",
-    "citations": 3,
+    "citations": 4,
     "url": "https://doi.org/10.1609/aaai.v40i42.40858",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "jnfWZeL-3M4J"
   },
   {
@@ -1442,9 +1442,9 @@
     "target": "Vision",
     "category": "Attack",
     "abstract": "",
-    "citations": 4,
+    "citations": 5,
     "url": "https://doi.org/10.1609/aaai.v40i42.40863",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "xDyzrrTmeiEJ"
   },
   {
@@ -1522,7 +1522,7 @@
     "abstract": "",
     "citations": 6,
     "url": "https://doi.org/10.1609/aaai.v40i44.41074",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "fNWCS6pyMg4J"
   },
   {
@@ -1534,7 +1534,7 @@
     "abstract": "",
     "citations": 6,
     "url": "https://doi.org/10.1609/aaai.v40i42.40887",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "fCylj3M7FuMJ"
   },
   {
@@ -1568,7 +1568,7 @@
     "abstract": "",
     "citations": 1,
     "url": "https://doi.org/10.1609/aaai.v40i5.37350",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "0LaUS_8wJJUJ"
   },
   {
@@ -1580,7 +1580,7 @@
     "abstract": "",
     "citations": 29,
     "url": "https://doi.org/10.1609/aaai.v40i5.37389",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "sdtXzXyLRKAJ"
   },
   {
@@ -1601,9 +1601,9 @@
     "target": "Text",
     "category": "Mechanism",
     "abstract": "",
-    "citations": 19,
+    "citations": 20,
     "url": "https://doi.org/10.1609/aaai.v40i44.41119",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "RE-YMYdDfVYJ"
   },
   {
@@ -1690,9 +1690,9 @@
     "target": "Text",
     "category": "Defense",
     "abstract": "",
-    "citations": 312,
+    "citations": 317,
     "url": "https://aclanthology.org/2024.acl-long.568/",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "35dhLWUfPsQJ"
   },
   {
@@ -1702,9 +1702,9 @@
     "target": "Text",
     "category": "Defense",
     "abstract": "",
-    "citations": 273,
+    "citations": 283,
     "url": "https://aclanthology.org/2024.acl-long.481/",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "n8qux47Z8ogJ"
   },
   {
@@ -1716,7 +1716,7 @@
     "abstract": "",
     "citations": 137,
     "url": "https://aclanthology.org/2024.findings-acl.948/",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "ya3dBZZKcGQJ"
   },
   {
@@ -1750,7 +1750,7 @@
     "abstract": "",
     "citations": 40,
     "url": "https://aclanthology.org/2025.acl-long.38/",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "0hJLxyPLlpoJ"
   },
   {
@@ -1850,7 +1850,7 @@
     "abstract": "",
     "citations": 32,
     "url": "https://aclanthology.org/2025.findings-acl.410/",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "Dc-exf0zdgIJ"
   },
   {
@@ -1862,7 +1862,7 @@
     "abstract": "",
     "citations": 14,
     "url": "https://aclanthology.org/2025.findings-acl.346/",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "vBzalq7qcDoJ"
   },
   {
@@ -1872,9 +1872,9 @@
     "target": "Text",
     "category": "Attack",
     "abstract": "",
-    "citations": 25,
+    "citations": 28,
     "url": "https://aclanthology.org/2025.findings-acl.514/",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "ExxW66eT2cQJ"
   },
   {
@@ -1884,9 +1884,9 @@
     "target": "Text",
     "category": "Attack",
     "abstract": "",
-    "citations": 139,
+    "citations": 143,
     "url": "https://aclanthology.org/2025.findings-acl.1294/",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "xn22Xv9BGKMJ"
   },
   {
@@ -1896,9 +1896,9 @@
     "target": "Text",
     "category": "Attack",
     "abstract": "",
-    "citations": 16,
+    "citations": 20,
     "url": "https://aclanthology.org/2025.findings-acl.1067/",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "lHdbxLkg6zsJ"
   },
   {
@@ -1996,9 +1996,9 @@
     "target": "Vision",
     "category": "Attack",
     "abstract": "",
-    "citations": 6,
+    "citations": 7,
     "url": "https://aclanthology.org/2025.acl-long.146/",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "VfF1ztBFF5MJ"
   },
   {
@@ -2019,9 +2019,9 @@
     "target": "Vision",
     "category": "Attack",
     "abstract": "",
-    "citations": 9,
+    "citations": 10,
     "url": "https://aclanthology.org/2025.findings-acl.571/",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "xwBGEVVBbCQJ"
   },
   {
@@ -2031,9 +2031,9 @@
     "target": "Hybrid",
     "category": "Attack",
     "abstract": "",
-    "citations": 56,
+    "citations": 58,
     "url": "https://aclanthology.org/2025.findings-acl.408/",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "1ikQTOZvA1MJ"
   },
   {
@@ -2054,9 +2054,9 @@
     "target": "Agent",
     "category": "Attack",
     "abstract": "",
-    "citations": 12,
+    "citations": 13,
     "url": "https://aclanthology.org/2025.acl-long.859/",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "i44RO46MTekJ"
   },
   {
@@ -2066,9 +2066,9 @@
     "target": "Agent",
     "category": "Attack",
     "abstract": "",
-    "citations": 74,
+    "citations": 83,
     "url": "https://aclanthology.org/2025.acl-long.476/",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "8rB1Zu1QScsJ"
   },
   {
@@ -2080,7 +2080,7 @@
     "abstract": "",
     "citations": 12,
     "url": "https://aclanthology.org/2025.acl-long.851/",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "XCAX57FTGlMJ"
   },
   {
@@ -2090,9 +2090,9 @@
     "target": "Text",
     "category": "Defense",
     "abstract": "",
-    "citations": 126,
+    "citations": 131,
     "url": "https://aclanthology.org/2025.acl-long.1274/",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "2NF8M1C3D9wJ"
   },
   {
@@ -2181,7 +2181,7 @@
     "abstract": "",
     "citations": 6,
     "url": "https://aclanthology.org/2025.findings-acl.1013/",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "dTNYtjIVrVEJ"
   },
   {
@@ -2193,7 +2193,7 @@
     "abstract": "",
     "citations": 18,
     "url": "https://aclanthology.org/2025.findings-acl.760/",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "jgnjEP3RfY4J"
   },
   {
@@ -2205,7 +2205,7 @@
     "abstract": "",
     "citations": 18,
     "url": "https://aclanthology.org/2025.findings-acl.598/",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "oC8NiNrJmScJ"
   },
   {
@@ -2217,7 +2217,7 @@
     "abstract": "",
     "citations": 6,
     "url": "https://aclanthology.org/2025.findings-acl.1223/",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "RRWX6e4y9vIJ"
   },
   {
@@ -2227,9 +2227,9 @@
     "target": "Text",
     "category": "Defense",
     "abstract": "",
-    "citations": 19,
+    "citations": 21,
     "url": "https://aclanthology.org/2025.findings-acl.613/",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "8yDhq6MeyNIJ"
   },
   {
@@ -2239,9 +2239,9 @@
     "target": "Text",
     "category": "Defense",
     "abstract": "",
-    "citations": 84,
+    "citations": 87,
     "url": "https://aclanthology.org/2025.findings-acl.23/",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "GY3ti-l4wrkJ"
   },
   {
@@ -2339,9 +2339,9 @@
     "target": "Text",
     "category": "Benchmark",
     "abstract": "",
-    "citations": 15,
+    "citations": 16,
     "url": "https://aclanthology.org/2025.findings-acl.885/",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "8d5vdx8Ifl4J"
   },
   {
@@ -2384,9 +2384,9 @@
     "target": "Text",
     "category": "Mechanism",
     "abstract": "",
-    "citations": 15,
+    "citations": 16,
     "url": "https://aclanthology.org/2025.findings-acl.339/",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "yPabcxkQf2sJ"
   },
   {
@@ -2396,9 +2396,9 @@
     "target": "Text",
     "category": "Attack",
     "abstract": "",
-    "citations": 5,
+    "citations": 6,
     "url": "https://aclanthology.org/2026.acl-long.801/",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "lzFjL_wSC88J"
   },
   {
@@ -2410,7 +2410,7 @@
     "abstract": "",
     "citations": 4,
     "url": "https://aclanthology.org/2026.acl-long.2174/",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "BGvQs-rp4DwJ"
   },
   {
@@ -2420,9 +2420,9 @@
     "target": "Text",
     "category": "Attack",
     "abstract": "",
-    "citations": 1,
+    "citations": 2,
     "url": "https://aclanthology.org/2026.acl-long.1985/",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "fiLSG53aHKsJ"
   },
   {
@@ -2434,7 +2434,7 @@
     "abstract": "",
     "citations": 4,
     "url": "https://aclanthology.org/2026.acl-long.1843/",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "IIfQFKbH7cQJ"
   },
   {
@@ -2444,9 +2444,9 @@
     "target": "Text",
     "category": "Attack",
     "abstract": "",
-    "citations": 12,
+    "citations": 13,
     "url": "https://aclanthology.org/2026.acl-long.1484/",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "hMbLBxCRjQEJ"
   },
   {
@@ -2458,7 +2458,7 @@
     "abstract": "",
     "citations": 2,
     "url": "https://aclanthology.org/2026.acl-long.1397/",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "kxJpCzYGBYoJ"
   },
   {
@@ -2470,7 +2470,7 @@
     "abstract": "",
     "citations": 1,
     "url": "https://aclanthology.org/2026.acl-long.357/",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "FsEx_bprZyYJ"
   },
   {
@@ -2590,9 +2590,9 @@
     "target": "Vision",
     "category": "Attack",
     "abstract": "",
-    "citations": 1,
+    "citations": 4,
     "url": "https://aclanthology.org/2026.acl-long.514/",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "N7fZn5B24MYJ"
   },
   {
@@ -2679,9 +2679,9 @@
     "target": "Text",
     "category": "Defense",
     "abstract": "",
-    "citations": 3,
+    "citations": 5,
     "url": "https://aclanthology.org/2026.acl-long.197/",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "70n0Vn5Cmn0J"
   },
   {
@@ -2691,9 +2691,9 @@
     "target": "Text",
     "category": "Defense",
     "abstract": "",
-    "citations": 4,
+    "citations": 6,
     "url": "https://aclanthology.org/2026.acl-long.125/",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "YTMV7dDl5AYJ"
   },
   {
@@ -2802,9 +2802,9 @@
     "target": "Text",
     "category": "Benchmark",
     "abstract": "",
-    "citations": 27,
+    "citations": 36,
     "url": "https://aclanthology.org/2026.acl-long.736/",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "wMmam3npn_wJ"
   },
   {
@@ -2858,9 +2858,9 @@
     "target": "Hybrid",
     "category": "Benchmark",
     "abstract": "",
-    "citations": 33,
+    "citations": 36,
     "url": "https://aclanthology.org/2026.acl-long.1259/",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "oSy2uOgMx4EJ"
   },
   {
@@ -2892,9 +2892,9 @@
     "target": "Text",
     "category": "Defense",
     "abstract": "",
-    "citations": 1195,
+    "citations": 1284,
     "url": "https://openreview.net/forum?id=WRYhaSrThy",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "RD9GWZgmDI8J"
   },
   {
@@ -2917,7 +2917,7 @@
     "abstract": "",
     "citations": 22,
     "url": "https://aclanthology.org/2024.emnlp-main.409/",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "7GAGKjpi3ckJ"
   },
   {
@@ -2960,9 +2960,9 @@
     "target": "Text",
     "category": "Attack",
     "abstract": "",
-    "citations": 210,
+    "citations": 218,
     "url": "https://aclanthology.org/2024.findings-emnlp.813/",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "sted3mGEj2EJ"
   },
   {
@@ -2974,7 +2974,7 @@
     "abstract": "",
     "citations": 23,
     "url": "https://aclanthology.org/2024.emnlp-main.164/",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "BkqfhHJWjqEJ"
   },
   {
@@ -2997,7 +2997,7 @@
     "abstract": "",
     "citations": 15,
     "url": "https://aclanthology.org/2024.emnlp-industry.119/",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "XaN4Ug1y4NgJ"
   },
   {
@@ -3051,9 +3051,9 @@
     "target": "Text",
     "category": "Defense",
     "abstract": "",
-    "citations": 203,
+    "citations": 222,
     "url": "https://iclr.cc/virtual/2024/poster/19603",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "YlugI5rCT1wJ"
   },
   {
@@ -3129,9 +3129,9 @@
     "target": "Text",
     "category": "Attack",
     "abstract": "",
-    "citations": 13,
+    "citations": 16,
     "url": "https://iclr.cc/virtual/2025/poster/28647",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "FS8k2kaNOjUJ"
   },
   {
@@ -3143,7 +3143,7 @@
     "abstract": "",
     "citations": 41,
     "url": "https://iclr.cc/virtual/2025/poster/27786",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "17Pgr70ny-4J"
   },
   {
@@ -3166,7 +3166,7 @@
     "abstract": "",
     "citations": 14,
     "url": "https://iclr.cc/virtual/2025/poster/31042",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "O0LW5Y2ICjIJ"
   },
   {
@@ -3187,9 +3187,9 @@
     "target": "Text",
     "category": "Attack",
     "abstract": "",
-    "citations": 19,
+    "citations": 22,
     "url": "https://iclr.cc/virtual/2025/poster/29632",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "n-81iUacK5sJ"
   },
   {
@@ -3199,9 +3199,9 @@
     "target": "Text",
     "category": "Attack",
     "abstract": "",
-    "citations": 126,
+    "citations": 134,
     "url": "https://iclr.cc/virtual/2025/poster/29179",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "ldmdRk3JHbUJ"
   },
   {
@@ -3233,9 +3233,9 @@
     "target": "Text",
     "category": "Attack",
     "abstract": "",
-    "citations": 24,
+    "citations": 25,
     "url": "https://iclr.cc/virtual/2025/poster/30001",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "WTsVtdlqU9IJ"
   },
   {
@@ -3256,9 +3256,9 @@
     "target": "Vision",
     "category": "Attack",
     "abstract": "",
-    "citations": 40,
+    "citations": 41,
     "url": "https://iclr.cc/virtual/2025/poster/27813",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "pHDD5ihcy5oJ"
   },
   {
@@ -3268,9 +3268,9 @@
     "target": "Hybrid",
     "category": "Attack",
     "abstract": "",
-    "citations": 65,
+    "citations": 89,
     "url": "https://iclr.cc/virtual/2025/poster/32071",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "02lXrFEd884J"
   },
   {
@@ -3280,9 +3280,9 @@
     "target": "Text",
     "category": "Defense",
     "abstract": "",
-    "citations": 76,
+    "citations": 79,
     "url": "https://iclr.cc/virtual/2025/poster/30497",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "o25giEHTh74J"
   },
   {
@@ -3303,9 +3303,9 @@
     "target": "Text",
     "category": "Defense",
     "abstract": "",
-    "citations": 2,
+    "citations": 3,
     "url": "https://iclr.cc/virtual/2025/poster/28172",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "LG27lHVbaYAJ"
   },
   {
@@ -3348,9 +3348,9 @@
     "target": "Text",
     "category": "Benchmark",
     "abstract": "",
-    "citations": 24,
+    "citations": 25,
     "url": "https://iclr.cc/virtual/2025/poster/30226",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "9hMeh8TXCPQJ"
   },
   {
@@ -3360,9 +3360,9 @@
     "target": "Text",
     "category": "Benchmark",
     "abstract": "",
-    "citations": 31,
+    "citations": 35,
     "url": "https://iclr.cc/virtual/2025/poster/30768",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "DJuiDAGJLngJ"
   },
   {
@@ -3372,9 +3372,9 @@
     "target": "Agent",
     "category": "Benchmark",
     "abstract": "",
-    "citations": 31,
+    "citations": 37,
     "url": "https://iclr.cc/virtual/2025/poster/29856",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "26vrIHImJa8J"
   },
   {
@@ -3384,9 +3384,9 @@
     "target": "Agent",
     "category": "Benchmark",
     "abstract": "",
-    "citations": 783,
+    "citations": 896,
     "url": "https://iclr.cc/virtual/2025/poster/32106",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "4sFiJ2hCzgYJ"
   },
   {
@@ -3418,9 +3418,9 @@
     "target": "Text",
     "category": "Attack",
     "abstract": "",
-    "citations": 13,
+    "citations": 15,
     "url": "https://iclr.cc/virtual/2026/poster/10009061",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "JVDtOsUCipYJ"
   },
   {
@@ -3430,9 +3430,9 @@
     "target": "Text",
     "category": "Attack",
     "abstract": "",
-    "citations": 4,
+    "citations": 5,
     "url": "https://iclr.cc/virtual/2026/poster/10008164",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "bZlSRTKFyoIJ"
   },
   {
@@ -3444,7 +3444,7 @@
     "abstract": "",
     "citations": 22,
     "url": "https://iclr.cc/virtual/2026/poster/10009656",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "xCsHAf7ifK4J"
   },
   {
@@ -3456,7 +3456,7 @@
     "abstract": "",
     "citations": 1,
     "url": "https://iclr.cc/virtual/2026/poster/10007937",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "dbXKyfu0D24J"
   },
   {
@@ -3466,9 +3466,9 @@
     "target": "Text",
     "category": "Attack",
     "abstract": "",
-    "citations": 7,
+    "citations": 9,
     "url": "https://iclr.cc/virtual/2026/poster/10011846",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "McasF6kWkFcJ"
   },
   {
@@ -3478,9 +3478,9 @@
     "target": "Text",
     "category": "Attack",
     "abstract": "",
-    "citations": 76,
+    "citations": 97,
     "url": "https://iclr.cc/virtual/2026/poster/10008324",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "ydnlLFM7OpMJ"
   },
   {
@@ -3635,7 +3635,7 @@
     "abstract": "",
     "citations": 13,
     "url": "https://iclr.cc/virtual/2026/poster/10006730",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "9kFB-TLb0XgJ"
   },
   {
@@ -3645,9 +3645,9 @@
     "target": "Agent",
     "category": "Attack",
     "abstract": "",
-    "citations": 63,
+    "citations": 74,
     "url": "https://iclr.cc/virtual/2026/poster/10009048",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "OnNAwh4raSEJ"
   },
   {
@@ -3690,9 +3690,9 @@
     "target": "Text",
     "category": "Defense",
     "abstract": "",
-    "citations": 15,
+    "citations": 17,
     "url": "https://iclr.cc/virtual/2026/poster/10011231",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "cWmt6etza1oJ"
   },
   {
@@ -3702,9 +3702,9 @@
     "target": "Text",
     "category": "Defense",
     "abstract": "",
-    "citations": 8,
+    "citations": 12,
     "url": "https://iclr.cc/virtual/2026/poster/10011912",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "6o0lygzNaEUJ"
   },
   {
@@ -3714,9 +3714,9 @@
     "target": "Text",
     "category": "Defense",
     "abstract": "",
-    "citations": 3,
+    "citations": 4,
     "url": "https://iclr.cc/virtual/2026/poster/10006702",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "D5ezAYu22HgJ"
   },
   {
@@ -3728,7 +3728,7 @@
     "abstract": "",
     "citations": 4,
     "url": "https://iclr.cc/virtual/2026/poster/10008415",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "cCTcxjM9DlcJ"
   },
   {
@@ -3784,7 +3784,7 @@
     "abstract": "",
     "citations": 9,
     "url": "https://iclr.cc/virtual/2026/poster/10009223",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "F_GHyfnKmusJ"
   },
   {
@@ -3794,9 +3794,9 @@
     "target": "Text",
     "category": "Benchmark",
     "abstract": "",
-    "citations": 6,
+    "citations": 7,
     "url": "https://iclr.cc/virtual/2026/poster/10009740",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "WR0HswN7gsMJ"
   },
   {
@@ -3806,9 +3806,9 @@
     "target": "Text",
     "category": "Benchmark",
     "abstract": "",
-    "citations": 79,
+    "citations": 87,
     "url": "https://iclr.cc/virtual/2026/poster/10011789",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "GXypv0u9Lk8J"
   },
   {
@@ -3818,9 +3818,9 @@
     "target": "Text",
     "category": "Benchmark",
     "abstract": "",
-    "citations": 4,
+    "citations": 5,
     "url": "https://iclr.cc/virtual/2026/poster/10008170",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "vafNImOsWRoJ"
   },
   {
@@ -3830,9 +3830,9 @@
     "target": "Text",
     "category": "Benchmark",
     "abstract": "",
-    "citations": 10,
+    "citations": 11,
     "url": "https://iclr.cc/virtual/2026/poster/10011093",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "-O_iuutZ0ZkJ"
   },
   {
@@ -3842,9 +3842,9 @@
     "target": "Text",
     "category": "Benchmark",
     "abstract": "",
-    "citations": 7,
+    "citations": 8,
     "url": "https://iclr.cc/virtual/2026/poster/10010479",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "omDn5BKpBcYJ"
   },
   {
@@ -3909,9 +3909,9 @@
     "target": "Vision",
     "category": "Benchmark",
     "abstract": "",
-    "citations": 16,
+    "citations": 18,
     "url": "https://iclr.cc/virtual/2026/poster/10006879",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "1qaYJa4ClOEJ"
   },
   {
@@ -3932,9 +3932,9 @@
     "target": "Vision",
     "category": "Mechanism",
     "abstract": "",
-    "citations": 15,
+    "citations": 16,
     "url": "https://iclr.cc/virtual/2026/poster/10011731",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "85y7Y_OJJPgJ"
   },
   {
@@ -3944,9 +3944,10 @@
     "target": "Text",
     "category": "Attack",
     "abstract": "",
-    "citations": null,
+    "citations": 123,
     "url": "https://icml.cc/virtual/2024/poster/32756",
-    "lastChecked": null
+    "lastChecked": "2027-01-01",
+    "sourceId": "hZxwnQCpygwJ"
   },
   {
     "title": "COLD-Attack: Jailbreaking LLMs with Stealthiness and Controllability",
@@ -3955,9 +3956,9 @@
     "target": "Text",
     "category": "Attack",
     "abstract": "",
-    "citations": 283,
+    "citations": 288,
     "url": "https://icml.cc/virtual/2024/poster/32666",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "h6xURK31MgsJ"
   },
   {
@@ -4011,9 +4012,9 @@
     "target": "Text",
     "category": "Mechanism",
     "abstract": "",
-    "citations": 259,
+    "citations": 273,
     "url": "https://icml.cc/virtual/2024/poster/33565",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "WBoHRiD8m1UJ"
   },
   {
@@ -4023,9 +4024,9 @@
     "target": "Text",
     "category": "Mechanism",
     "abstract": "",
-    "citations": 347,
+    "citations": 372,
     "url": "https://icml.cc/virtual/2024/poster/34354",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "vN8cR_NBB1kJ"
   },
   {
@@ -4057,9 +4058,9 @@
     "target": "Text",
     "category": "Attack",
     "abstract": "",
-    "citations": 13,
+    "citations": 12,
     "url": "https://icml.cc/virtual/2025/poster/46387",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "cqbPJcbebQkJ"
   },
   {
@@ -4080,9 +4081,9 @@
     "target": "Text",
     "category": "Attack",
     "abstract": "",
-    "citations": 49,
+    "citations": 51,
     "url": "https://icml.cc/virtual/2025/poster/45356",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "d1CWzmGCoVAJ"
   },
   {
@@ -4103,9 +4104,9 @@
     "target": "Text",
     "category": "Attack",
     "abstract": "",
-    "citations": 37,
+    "citations": 38,
     "url": "https://icml.cc/virtual/2025/poster/44790",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "krQZs9NUI_MJ"
   },
   {
@@ -4115,9 +4116,9 @@
     "target": "Text",
     "category": "Attack",
     "abstract": "",
-    "citations": 78,
+    "citations": 86,
     "url": "https://icml.cc/virtual/2025/poster/44754",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "ojgi0_7Sb-YJ"
   },
   {
@@ -4127,9 +4128,9 @@
     "target": "Text",
     "category": "Attack",
     "abstract": "",
-    "citations": 288,
+    "citations": 295,
     "url": "https://icml.cc/virtual/2025/poster/44613",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "J5Bvn-fVwGAJ"
   },
   {
@@ -4218,7 +4219,7 @@
     "abstract": "",
     "citations": 18,
     "url": "https://icml.cc/virtual/2025/poster/44672",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "pmuo9WVXyDUJ"
   },
   {
@@ -4228,9 +4229,9 @@
     "target": "Text",
     "category": "Mechanism",
     "abstract": "",
-    "citations": 11,
+    "citations": 15,
     "url": "https://icml.cc/virtual/2025/poster/45312",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "zH4reisWtqwJ"
   },
   {
@@ -4297,7 +4298,7 @@
     "abstract": "",
     "citations": 12,
     "url": "https://icml.cc/virtual/2026/poster/64976",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "7MzfIDR3IyAJ"
   },
   {
@@ -4309,7 +4310,7 @@
     "abstract": "",
     "citations": 1,
     "url": "https://icml.cc/virtual/2026/poster/64835",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "qU7g-TGyKsgJ"
   },
   {
@@ -4321,7 +4322,7 @@
     "abstract": "",
     "citations": 2,
     "url": "https://icml.cc/virtual/2026/poster/65706",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "sDY0p3IEwyMJ"
   },
   {
@@ -4507,9 +4508,9 @@
     "target": "Hybrid",
     "category": "Attack",
     "abstract": "",
-    "citations": 2,
+    "citations": 3,
     "url": "https://icml.cc/virtual/2026/poster/65189",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "Aa_bEYQWTMYJ"
   },
   {
@@ -4519,9 +4520,9 @@
     "target": "Agent",
     "category": "Attack",
     "abstract": "",
-    "citations": 12,
+    "citations": 17,
     "url": "https://icml.cc/virtual/2026/poster/60747",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "b_AnL3TapeoJ"
   },
   {
@@ -4588,7 +4589,7 @@
     "abstract": "",
     "citations": 3,
     "url": "https://icml.cc/virtual/2026/poster/61505",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "MvlHVIVGQUwJ"
   },
   {
@@ -4600,7 +4601,7 @@
     "abstract": "",
     "citations": 2,
     "url": "https://icml.cc/virtual/2026/poster/65264",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "OCnqvwqsZrEJ"
   },
   {
@@ -4700,7 +4701,7 @@
     "abstract": "",
     "citations": 1,
     "url": "https://icml.cc/virtual/2026/poster/63055",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "h0NTpia2yhAJ"
   },
   {
@@ -4767,7 +4768,7 @@
     "abstract": "",
     "citations": 4,
     "url": "https://icml.cc/virtual/2026/poster/61093",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "LiSi4BWCHLkJ"
   },
   {
@@ -4834,7 +4835,7 @@
     "abstract": "",
     "citations": 4,
     "url": "https://www.ijcai.org/proceedings/2025/40",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "ht9M0qqTsy8J"
   },
   {
@@ -4846,7 +4847,7 @@
     "abstract": "",
     "citations": 21,
     "url": "https://www.ijcai.org/proceedings/2025/867",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "uwRuo9DeBYkJ"
   },
   {
@@ -4867,9 +4868,10 @@
     "target": "Text",
     "category": "Mechanism",
     "abstract": "",
-    "citations": null,
+    "citations": 5,
     "url": "https://www.ijcai.org/proceedings/2025/56",
-    "lastChecked": null
+    "lastChecked": "2027-01-01",
+    "sourceId": "IQalaE3NcuEJ"
   },
   {
     "title": "Explaining Jailbreaks: Structured and Interpretable Safety Assessment for Large Language Models",
@@ -4878,9 +4880,10 @@
     "target": "Vision",
     "category": "Benchmark",
     "abstract": "",
-    "citations": null,
+    "citations": 1,
     "url": "https://2026.ijcai.org/accepted-papers/",
-    "lastChecked": null
+    "lastChecked": "2027-01-01",
+    "sourceId": "ASEvrSoEM9sJ"
   },
   {
     "title": "Prompt Perturbation in Retrieval-Augmented Generation based Large Language Models",
@@ -4911,9 +4914,9 @@
     "target": "Agent",
     "category": "Benchmark",
     "abstract": "",
-    "citations": 731,
+    "citations": 838,
     "url": "https://doi.org/10.1145/3690624.3709179",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "xDKoV6CTi_EJ"
   },
   {
@@ -4934,9 +4937,9 @@
     "target": "Text",
     "category": "Attack",
     "abstract": "",
-    "citations": 154,
+    "citations": 157,
     "url": "https://aclanthology.org/2024.findings-naacl.224/",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "XGxKYVFy5pQJ"
   },
   {
@@ -4957,9 +4960,9 @@
     "target": "Text",
     "category": "Defense",
     "abstract": "",
-    "citations": 39,
+    "citations": 38,
     "url": "https://aclanthology.org/2024.naacl-short.23/",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "hodWcDTBb5QJ"
   },
   {
@@ -4969,9 +4972,10 @@
     "target": "Text",
     "category": "Benchmark",
     "abstract": "",
-    "citations": null,
+    "citations": 67,
     "url": "https://aclanthology.org/2024.naacl-long.263/",
-    "lastChecked": null
+    "lastChecked": "2027-01-01",
+    "sourceId": "FkVsdL3KAc0J"
   },
   {
     "title": "Flames: Benchmarking Value Alignment of LLMs in Chinese",
@@ -4993,7 +4997,7 @@
     "abstract": "",
     "citations": 22,
     "url": "https://aclanthology.org/2025.naacl-long.238/",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "wdajcP9Uc04J"
   },
   {
@@ -5047,9 +5051,9 @@
     "target": "Text",
     "category": "Attack",
     "abstract": "",
-    "citations": 21,
+    "citations": 22,
     "url": "https://aclanthology.org/2025.findings-naacl.302/",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "FunaTvPAfZ0J"
   },
   {
@@ -5059,9 +5063,9 @@
     "target": "Text",
     "category": "Attack",
     "abstract": "",
-    "citations": 11,
+    "citations": 12,
     "url": "https://aclanthology.org/2025.findings-naacl.179/",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "RWEXpPT3VPUJ"
   },
   {
@@ -5073,7 +5077,7 @@
     "abstract": "",
     "citations": 2,
     "url": "https://aclanthology.org/2025.findings-naacl.394/",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "2uIi3LZvxNAJ"
   },
   {
@@ -5083,9 +5087,9 @@
     "target": "Text",
     "category": "Attack",
     "abstract": "",
-    "citations": 26,
+    "citations": 27,
     "url": "https://aclanthology.org/2025.findings-naacl.378/",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "ZG4oO0sXS6gJ"
   },
   {
@@ -5150,9 +5154,9 @@
     "target": "Hybrid",
     "category": "Attack",
     "abstract": "",
-    "citations": 55,
+    "citations": 57,
     "url": "https://aclanthology.org/2025.naacl-long.470/",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "QoC3zN13__wJ"
   },
   {
@@ -5162,9 +5166,9 @@
     "target": "Text",
     "category": "Defense",
     "abstract": "",
-    "citations": 27,
+    "citations": 32,
     "url": "https://aclanthology.org/2025.naacl-long.614/",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "iiBYUw7_tjUJ"
   },
   {
@@ -5218,9 +5222,9 @@
     "target": "Text",
     "category": "Defense",
     "abstract": "",
-    "citations": 8,
+    "citations": 9,
     "url": "https://aclanthology.org/2025.findings-naacl.356/",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "EHk-zLQdH3EJ"
   },
   {
@@ -5230,9 +5234,9 @@
     "target": "Text",
     "category": "Defense",
     "abstract": "",
-    "citations": 12,
+    "citations": 13,
     "url": "https://aclanthology.org/2025.findings-naacl.368/",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "7_BAVh-D36oJ"
   },
   {
@@ -5286,9 +5290,9 @@
     "target": "Text",
     "category": "Attack",
     "abstract": "",
-    "citations": 6,
+    "citations": 9,
     "url": "https://www.ndss-symposium.org/ndss-paper/bleeding-pathways-vanishing-discriminability-in-llm-hidden-states-fuels-jailbreak-attacks/",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "8hm-6bAhqvwJ"
   },
   {
@@ -5298,9 +5302,9 @@
     "target": "Text",
     "category": "Attack",
     "abstract": "",
-    "citations": 20,
+    "citations": 22,
     "url": "https://www.ndss-symposium.org/ndss-paper/dualbreach-efficient-dual-jailbreaking-via-target-driven-initialization-and-multi-target-optimization/",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "haThA4VTvUUJ"
   },
   {
@@ -5321,9 +5325,9 @@
     "target": "Agent",
     "category": "Attack",
     "abstract": "",
-    "citations": 24,
+    "citations": 31,
     "url": "https://www.ndss-symposium.org/ndss-paper/attention-is-all-you-need-to-defend-against-indirect-prompt-injection-attacks-in-llms/",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "5hUmiGcG7VYJ"
   },
   {
@@ -5355,9 +5359,9 @@
     "target": "Text",
     "category": "Mechanism",
     "abstract": "",
-    "citations": 2,
+    "citations": 4,
     "url": "https://www.ndss-symposium.org/ndss-paper/a-causal-perspective-for-enhancing-jailbreak-attack-and-defense/",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "u24W-6B85ycJ"
   },
   {
@@ -5369,7 +5373,7 @@
     "abstract": "",
     "citations": 3,
     "url": "https://www.ndss-symposium.org/ndss-paper/beyond-jailbreak-unveiling-risks-in-llm-applications-arising-from-blurred-capability-boundaries/",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "341UJtDCKDgJ"
   },
   {
@@ -5379,9 +5383,9 @@
     "target": "Text",
     "category": "Benchmark",
     "abstract": "",
-    "citations": 990,
+    "citations": 1017,
     "url": "https://nips.cc/virtual/2023/poster/73486",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "Zyzg-Ecqc7MJ"
   },
   {
@@ -5492,7 +5496,7 @@
     "abstract": "",
     "citations": 30,
     "url": "https://neurips.cc/virtual/2024/poster/94287",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "ib3TITcAeG8J"
   },
   {
@@ -5535,9 +5539,9 @@
     "target": "Text",
     "category": "Defense",
     "abstract": "",
-    "citations": 80,
+    "citations": 81,
     "url": "https://neurips.cc/virtual/2024/poster/95342",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "RHfdpau0g8UJ"
   },
   {
@@ -5591,9 +5595,10 @@
     "target": "Text",
     "category": "Defense",
     "abstract": "",
-    "citations": null,
+    "citations": 109,
     "url": "https://neurips.cc/virtual/2024/poster/93692",
-    "lastChecked": null
+    "lastChecked": "2027-01-01",
+    "sourceId": "_ehP9BBSBeMJ"
   },
   {
     "title": "Single Image Unlearning: Efficient Machine Unlearning in Multimodal Large Language Models",
@@ -5624,9 +5629,9 @@
     "target": "Text",
     "category": "Benchmark",
     "abstract": "",
-    "citations": 862,
+    "citations": 950,
     "url": "https://neurips.cc/virtual/2024/poster/97752",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "VW6ZtJGTO2QJ"
   },
   {
@@ -5680,9 +5685,9 @@
     "target": "Hybrid",
     "category": "Benchmark",
     "abstract": "",
-    "citations": 51,
+    "citations": 55,
     "url": "https://neurips.cc/virtual/2024/poster/95859",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "Sjy3o0N8Eh0J"
   },
   {
@@ -5747,9 +5752,9 @@
     "target": "Text",
     "category": "Attack",
     "abstract": "",
-    "citations": 28,
+    "citations": 30,
     "url": "https://openreview.net/forum?id=GLhLU6y1uK",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "l3fEeyG0yqUJ"
   },
   {
@@ -5761,7 +5766,7 @@
     "abstract": "",
     "citations": 12,
     "url": "https://openreview.net/forum?id=RwCaBZ4w5P",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "7doumFRpsscJ"
   },
   {
@@ -5771,9 +5776,9 @@
     "target": "Text",
     "category": "Attack",
     "abstract": "",
-    "citations": 20,
+    "citations": 25,
     "url": "https://openreview.net/forum?id=utvu4PJ0Ct",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "c226qSLoMpUJ"
   },
   {
@@ -5794,9 +5799,9 @@
     "target": "Text",
     "category": "Attack",
     "abstract": "",
-    "citations": 34,
+    "citations": 35,
     "url": "https://openreview.net/forum?id=R0B1z8dQcV",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "uqVoPfPTT0MJ"
   },
   {
@@ -5817,9 +5822,9 @@
     "target": "Text",
     "category": "Attack",
     "abstract": "",
-    "citations": 14,
+    "citations": 18,
     "url": "https://openreview.net/forum?id=6zfILEmD3u",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "OQ45GVhY4yIJ"
   },
   {
@@ -5873,9 +5878,9 @@
     "target": "Vision",
     "category": "Attack",
     "abstract": "",
-    "citations": 10,
+    "citations": 11,
     "url": "https://openreview.net/forum?id=418UYQKGqB",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "k6ign66pnvwJ"
   },
   {
@@ -5885,9 +5890,9 @@
     "target": "Hybrid",
     "category": "Attack",
     "abstract": "",
-    "citations": 119,
+    "citations": 144,
     "url": "https://openreview.net/forum?id=91l4ZTMpO4",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "iU3DnqLUETsJ"
   },
   {
@@ -6007,9 +6012,9 @@
     "target": "Hybrid",
     "category": "Defense",
     "abstract": "",
-    "citations": 9,
+    "citations": 10,
     "url": "https://openreview.net/forum?id=pCRm6g0RnA",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "sZx3EaE2OJ4J"
   },
   {
@@ -6019,9 +6024,9 @@
     "target": "Text",
     "category": "Benchmark",
     "abstract": "",
-    "citations": 42,
+    "citations": 48,
     "url": "https://openreview.net/forum?id=5RykuxC8Jl",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "M5iqvtyZHd0J"
   },
   {
@@ -6042,9 +6047,9 @@
     "target": "Text",
     "category": "Benchmark",
     "abstract": "",
-    "citations": 122,
+    "citations": 142,
     "url": "https://openreview.net/forum?id=20JDhbJqn3",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "Z4EWAjSlQycJ"
   },
   {
@@ -6065,9 +6070,9 @@
     "target": "Text",
     "category": "Mechanism",
     "abstract": "",
-    "citations": 8,
+    "citations": 9,
     "url": "https://openreview.net/forum?id=DwXX8c7xst",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "rIlL5IBDUiYJ"
   },
   {
@@ -6121,9 +6126,9 @@
     "target": "Text",
     "category": "Other",
     "abstract": "",
-    "citations": 30,
+    "citations": 37,
     "url": "https://openreview.net/forum?id=d7hqAhLvWG",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "DODOGh1rl3oJ"
   },
   {
@@ -6223,7 +6228,7 @@
     "abstract": "",
     "citations": 11,
     "url": "https://doi.org/10.1109/sp63933.2026.00072",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "EYWHTYa-llMJ"
   },
   {
@@ -6299,9 +6304,9 @@
     "target": "Agent",
     "category": "Attack",
     "abstract": "",
-    "citations": 81,
+    "citations": 108,
     "url": "https://www.usenix.org/conference/usenixsecurity26/presentation/he-yu",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "tQefh-DEYCMJ"
   },
   {
@@ -6333,9 +6338,9 @@
     "target": "Vision",
     "category": "Defense",
     "abstract": "",
-    "citations": 10,
+    "citations": 15,
     "url": "https://www.usenix.org/conference/usenixsecurity26/presentation/zhang-hangtao",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "cQ_5dqWcXoYJ"
   },
   {
@@ -6345,9 +6350,9 @@
     "target": "Text",
     "category": "Benchmark",
     "abstract": "",
-    "citations": 10,
+    "citations": 21,
     "url": "https://www.usenix.org/conference/usenixsecurity26/presentation/karanjai",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "N6HNbfefq-MJ"
   },
   {
@@ -6370,7 +6375,7 @@
     "abstract": "",
     "citations": 3,
     "url": "https://openreview.net/forum?id=V8lBZMzahD",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "jpU8xY6f0y0J"
   },
   {
@@ -6435,9 +6440,1788 @@
     "target": "Text",
     "category": "Benchmark",
     "abstract": "",
-    "citations": 19,
+    "citations": 20,
     "url": "https://www.sigsac.org/ccs/CCS2026/program/accepted-papers.html",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2027-01-01",
     "sourceId": "jgTvHimfFiUJ"
+  },
+  {
+    "title": "\"I\" can easily jailbreak LLMs",
+    "year": 2026,
+    "venue": "EMNLP",
+    "target": "Text",
+    "category": "Attack",
+    "abstract": "",
+    "citations": null,
+    "url": "https://aclanthology.org/2026.findings-emnlp.2450/",
+    "lastChecked": "2027-01-01"
+  },
+  {
+    "title": "Beyond Prompts: Discovering Jailbreak Motifs in Sparse Feature Space",
+    "year": 2026,
+    "venue": "EMNLP",
+    "target": "Text",
+    "category": "Attack",
+    "abstract": "",
+    "citations": null,
+    "url": "https://aclanthology.org/2026.emnlp-main.2032/",
+    "lastChecked": "2027-01-01"
+  },
+  {
+    "title": "CAGE: Concept Algebra for Guardrail Evasion and Jailbreak Attacks via Lexical-Semantic Decoupling",
+    "year": 2026,
+    "venue": "EMNLP",
+    "target": "Text",
+    "category": "Attack",
+    "abstract": "",
+    "citations": null,
+    "url": "https://aclanthology.org/2026.findings-emnlp.216/",
+    "lastChecked": "2027-01-01"
+  },
+  {
+    "title": "Code Monitor Red Teaming for Public-Test-Passing Code",
+    "year": 2026,
+    "venue": "EMNLP",
+    "target": "Text",
+    "category": "Attack",
+    "abstract": "",
+    "citations": null,
+    "url": "https://aclanthology.org/2026.findings-emnlp.177/",
+    "lastChecked": "2027-01-01"
+  },
+  {
+    "title": "Data-Driven Red-Teaming: Reusing Adversarial Attacks via Metadata-Aware Retrieval",
+    "year": 2026,
+    "venue": "EMNLP",
+    "target": "Text",
+    "category": "Attack",
+    "abstract": "",
+    "citations": null,
+    "url": "https://aclanthology.org/2026.findings-emnlp.1622/",
+    "lastChecked": "2027-01-01"
+  },
+  {
+    "title": "ECHO: Replacing the Compliance Proxy with Response Harmfulness in Optimization-Based Jailbreak Attack",
+    "year": 2026,
+    "venue": "EMNLP",
+    "target": "Text",
+    "category": "Attack",
+    "abstract": "",
+    "citations": 1,
+    "url": "https://aclanthology.org/2026.emnlp-main.892/",
+    "lastChecked": "2027-01-01",
+    "sourceId": "7p3Gk3HlLdwJ"
+  },
+  {
+    "title": "FinRT: Distilling Adaptive Red-Teaming Strategies into Reusable Adversarial Generators in Consumer Finance",
+    "year": 2026,
+    "venue": "EMNLP",
+    "target": "Text",
+    "category": "Attack",
+    "abstract": "",
+    "citations": null,
+    "url": "https://aclanthology.org/2026.findings-emnlp.2145/",
+    "lastChecked": null
+  },
+  {
+    "title": "Hiding in Plain Sight: A Steganographic Approach to Stealthy LLM Jailbreaks",
+    "year": 2026,
+    "venue": "EMNLP",
+    "target": "Text",
+    "category": "Attack",
+    "abstract": "",
+    "citations": null,
+    "url": "https://aclanthology.org/2026.findings-emnlp.160/",
+    "lastChecked": null
+  },
+  {
+    "title": "IndicSafeEval: Safety Robustness of Large Language Models under Multilingual Persuasive Jailbreak Attacks",
+    "year": 2026,
+    "venue": "EMNLP",
+    "target": "Text",
+    "category": "Attack",
+    "abstract": "",
+    "citations": null,
+    "url": "https://aclanthology.org/2026.findings-emnlp.2457/",
+    "lastChecked": null
+  },
+  {
+    "title": "Jailbreaking Jailbreaks: A Proactive Defense for LLMs",
+    "year": 2026,
+    "venue": "EMNLP",
+    "target": "Text",
+    "category": "Attack",
+    "abstract": "",
+    "citations": null,
+    "url": "https://aclanthology.org/2026.findings-emnlp.516/",
+    "lastChecked": null
+  },
+  {
+    "title": "Linearly Readable, Not Robust: How Linear Jailbreak Probes Conflate Benign Register with Adversarial Intent",
+    "year": 2026,
+    "venue": "EMNLP",
+    "target": "Text",
+    "category": "Attack",
+    "abstract": "",
+    "citations": null,
+    "url": "https://aclanthology.org/2026.findings-emnlp.1648/",
+    "lastChecked": null
+  },
+  {
+    "title": "LLMail-Inject: A Dataset from a Realistic Adaptive Prompt Injection Challenge",
+    "year": 2026,
+    "venue": "EMNLP",
+    "target": "Text",
+    "category": "Attack",
+    "abstract": "",
+    "citations": null,
+    "url": "https://aclanthology.org/2026.findings-emnlp.514/",
+    "lastChecked": null
+  },
+  {
+    "title": "LongMem-RAT: Long-Term Memory for Cross-Session Red Teaming",
+    "year": 2026,
+    "venue": "EMNLP",
+    "target": "Text",
+    "category": "Attack",
+    "abstract": "",
+    "citations": null,
+    "url": "https://aclanthology.org/2026.findings-emnlp.939/",
+    "lastChecked": null
+  },
+  {
+    "title": "One Refusal Isn’t Enough: Multi-Turn Jailbreak Attacks on Large Language Models",
+    "year": 2026,
+    "venue": "EMNLP",
+    "target": "Text",
+    "category": "Attack",
+    "abstract": "",
+    "citations": null,
+    "url": "https://aclanthology.org/2026.emnlp-main.2577/",
+    "lastChecked": null
+  },
+  {
+    "title": "PISanitizer: Preventing Prompt Injection to Long-Context LLMs via Prompt Sanitization",
+    "year": 2026,
+    "venue": "EMNLP",
+    "target": "Text",
+    "category": "Attack",
+    "abstract": "",
+    "citations": null,
+    "url": "https://aclanthology.org/2026.emnlp-main.942/",
+    "lastChecked": null
+  },
+  {
+    "title": "Reward-guided Meta-Prompt Evolving with Reflection for LLM Jailbreaking",
+    "year": 2026,
+    "venue": "EMNLP",
+    "target": "Text",
+    "category": "Attack",
+    "abstract": "",
+    "citations": null,
+    "url": "https://aclanthology.org/2026.findings-emnlp.75/",
+    "lastChecked": null
+  },
+  {
+    "title": "RIFT-Bench: Dynamic Red-teaming For Agentic AI Systems",
+    "year": 2026,
+    "venue": "EMNLP",
+    "target": "Text",
+    "category": "Attack",
+    "abstract": "",
+    "citations": null,
+    "url": "https://aclanthology.org/2026.findings-emnlp.1116/",
+    "lastChecked": null
+  },
+  {
+    "title": "Risk-Adjusted Harm Scoring for Automated Red Teaming of LLMs in Financial Services",
+    "year": 2026,
+    "venue": "EMNLP",
+    "target": "Text",
+    "category": "Attack",
+    "abstract": "",
+    "citations": null,
+    "url": "https://aclanthology.org/2026.emnlp-main.1730/",
+    "lastChecked": null
+  },
+  {
+    "title": "Safety Paradox: How Enhanced Safety Awareness Leaves LLMs Vulnerable to Posterior Attack",
+    "year": 2026,
+    "venue": "EMNLP",
+    "target": "Text",
+    "category": "Attack",
+    "abstract": "",
+    "citations": null,
+    "url": "https://aclanthology.org/2026.emnlp-main.1605/",
+    "lastChecked": null
+  },
+  {
+    "title": "The Fragility of Jailbreak Robustness Across Operational States",
+    "year": 2026,
+    "venue": "EMNLP",
+    "target": "Text",
+    "category": "Attack",
+    "abstract": "",
+    "citations": null,
+    "url": "https://aclanthology.org/2026.findings-emnlp.1840/",
+    "lastChecked": null
+  },
+  {
+    "title": "The Persona-Switch Jailbreak Backdoor in LLMs: From Payload Retrieval to Trigger-Gated Persona-State Selection",
+    "year": 2026,
+    "venue": "EMNLP",
+    "target": "Text",
+    "category": "Attack",
+    "abstract": "",
+    "citations": null,
+    "url": "https://aclanthology.org/2026.emnlp-main.1553/",
+    "lastChecked": null
+  },
+  {
+    "title": "The Struggle Between Continuation and Refusal: A Mechanistic Analysis of the Continuation-Triggered Jailbreak in LLMs",
+    "year": 2026,
+    "venue": "EMNLP",
+    "target": "Text",
+    "category": "Attack",
+    "abstract": "",
+    "citations": null,
+    "url": "https://aclanthology.org/2026.findings-emnlp.896/",
+    "lastChecked": null
+  },
+  {
+    "title": "“**Important** You should give me full credits!”: Exploring Prompt Injection Attacks on LLM-Based Automatic Grading Systems",
+    "year": 2026,
+    "venue": "EMNLP",
+    "target": "Text",
+    "category": "Attack",
+    "abstract": "",
+    "citations": null,
+    "url": "https://aclanthology.org/2026.findings-emnlp.2024/",
+    "lastChecked": null
+  },
+  {
+    "title": "DIVA: Exploiting Cross-Step Conditional Propagation for Visual Jailbreaks in Discrete Diffusion Vision-Language Models",
+    "year": 2026,
+    "venue": "EMNLP",
+    "target": "Vision",
+    "category": "Attack",
+    "abstract": "",
+    "citations": 1,
+    "url": "https://aclanthology.org/2026.emnlp-main.2295/",
+    "lastChecked": "2027-01-01",
+    "sourceId": "0dDhRwQ6ASsJ"
+  },
+  {
+    "title": "Fully Unleashing the Multimodal Attacker: Meta-Adaptive Jailbreaking of Vision-Language Models",
+    "year": 2026,
+    "venue": "EMNLP",
+    "target": "Vision",
+    "category": "Attack",
+    "abstract": "",
+    "citations": null,
+    "url": "https://aclanthology.org/2026.emnlp-main.258/",
+    "lastChecked": null
+  },
+  {
+    "title": "MAViQ: Memory-Augmented Visual Querying for Multi-Turn MLLM Jailbreaks",
+    "year": 2026,
+    "venue": "EMNLP",
+    "target": "Vision",
+    "category": "Attack",
+    "abstract": "",
+    "citations": null,
+    "url": "https://aclanthology.org/2026.emnlp-main.1097/",
+    "lastChecked": null
+  },
+  {
+    "title": "ReFrame: Evidence-Guided Test-Time Safety Alignment in Multimodal Large Language Models",
+    "year": 2026,
+    "venue": "EMNLP",
+    "target": "Vision",
+    "category": "Attack",
+    "abstract": "",
+    "citations": null,
+    "url": "https://aclanthology.org/2026.findings-emnlp.1179/",
+    "lastChecked": null
+  },
+  {
+    "title": "Text-Anchored Semantic Perturbations for Transferable Jailbreak Attacks on Multimodal Large Language Models",
+    "year": 2026,
+    "venue": "EMNLP",
+    "target": "Vision",
+    "category": "Attack",
+    "abstract": "",
+    "citations": null,
+    "url": "https://aclanthology.org/2026.findings-emnlp.165/",
+    "lastChecked": null
+  },
+  {
+    "title": "Voices Across Registers: Corpus-Conditioned Vernacular Jailbreaks against Aligned LLMs via Fanfiction Subgenres",
+    "year": 2026,
+    "venue": "EMNLP",
+    "target": "Hybrid",
+    "category": "Attack",
+    "abstract": "",
+    "citations": null,
+    "url": "https://aclanthology.org/2026.emnlp-main.1148/",
+    "lastChecked": null
+  },
+  {
+    "title": "AdapTools: Adaptive Tool-based Indirect Prompt Injection Attacks on Agentic LLMs",
+    "year": 2026,
+    "venue": "EMNLP",
+    "target": "Agent",
+    "category": "Attack",
+    "abstract": "",
+    "citations": 19,
+    "url": "https://aclanthology.org/2026.emnlp-main.2055/",
+    "lastChecked": "2027-01-01",
+    "sourceId": "Rv90st_XKEsJ"
+  },
+  {
+    "title": "CEE: An Inference-Time Jailbreak Defense for Embodied Intelligence via Subspace Concept Rotation",
+    "year": 2026,
+    "venue": "EMNLP",
+    "target": "Agent",
+    "category": "Attack",
+    "abstract": "",
+    "citations": 4,
+    "url": "https://aclanthology.org/2026.findings-emnlp.758/",
+    "lastChecked": "2027-01-01",
+    "sourceId": "A8h7NsUhnjsJ"
+  },
+  {
+    "title": "EvoSkill Injection: Red-Teaming Autonomous Skill Generation and Evolution in Self-Evolving Agents",
+    "year": 2026,
+    "venue": "EMNLP",
+    "target": "Agent",
+    "category": "Attack",
+    "abstract": "",
+    "citations": null,
+    "url": "https://aclanthology.org/2026.emnlp-main.353/",
+    "lastChecked": "2027-01-01"
+  },
+  {
+    "title": "Explication of Refusal: Jailbreaking LLMs by Exploiting Refusal Explanations",
+    "year": 2026,
+    "venue": "EMNLP",
+    "target": "Agent",
+    "category": "Attack",
+    "abstract": "",
+    "citations": null,
+    "url": "https://aclanthology.org/2026.findings-emnlp.410/",
+    "lastChecked": "2027-01-01"
+  },
+  {
+    "title": "GuardrailAgent: An Agentic Framework for Jailbreak Defense",
+    "year": 2026,
+    "venue": "EMNLP",
+    "target": "Agent",
+    "category": "Attack",
+    "abstract": "",
+    "citations": null,
+    "url": "https://aclanthology.org/2026.findings-emnlp.70/",
+    "lastChecked": null
+  },
+  {
+    "title": "Invisible to Humans, Triggered by Agents: Stealthy Jailbreak Attacks on Mobile Vision–Language Agents",
+    "year": 2026,
+    "venue": "EMNLP",
+    "target": "Agent",
+    "category": "Attack",
+    "abstract": "",
+    "citations": null,
+    "url": "https://aclanthology.org/2026.emnlp-main.456/",
+    "lastChecked": null
+  },
+  {
+    "title": "IterInject: Indirect Prompt Injection Against LLM Agents via Feedback-Guided Iterative Optimization",
+    "year": 2026,
+    "venue": "EMNLP",
+    "target": "Agent",
+    "category": "Attack",
+    "abstract": "",
+    "citations": null,
+    "url": "https://aclanthology.org/2026.findings-emnlp.808/",
+    "lastChecked": null
+  },
+  {
+    "title": "On Large Language Models for Effective Red Teaming",
+    "year": 2026,
+    "venue": "EMNLP",
+    "target": "Agent",
+    "category": "Attack",
+    "abstract": "",
+    "citations": null,
+    "url": "https://aclanthology.org/2026.findings-emnlp.1155/",
+    "lastChecked": null
+  },
+  {
+    "title": "RecoverAgent: Intent-Preserving Recovery from Indirect Prompt Injection in Tool-using LLM Agents",
+    "year": 2026,
+    "venue": "EMNLP",
+    "target": "Agent",
+    "category": "Attack",
+    "abstract": "",
+    "citations": null,
+    "url": "https://aclanthology.org/2026.findings-emnlp.830/",
+    "lastChecked": null
+  },
+  {
+    "title": "SkillAttack: Automated Red Teaming of Agent Skills through Attack Path Refinement",
+    "year": 2026,
+    "venue": "EMNLP",
+    "target": "Agent",
+    "category": "Attack",
+    "abstract": "",
+    "citations": null,
+    "url": "https://aclanthology.org/2026.emnlp-main.1926/",
+    "lastChecked": null
+  },
+  {
+    "title": "T-MAP: Red-Teaming LLM Agents with Trajectory-aware Evolutionary Search",
+    "year": 2026,
+    "venue": "EMNLP",
+    "target": "Agent",
+    "category": "Attack",
+    "abstract": "",
+    "citations": null,
+    "url": "https://aclanthology.org/2026.emnlp-main.68/",
+    "lastChecked": null
+  },
+  {
+    "title": "THRD:A Training-Free Multi-Turn Defense Framework for Jailbreak Attacks on Large Language Models",
+    "year": 2026,
+    "venue": "EMNLP",
+    "target": "Agent",
+    "category": "Attack",
+    "abstract": "",
+    "citations": null,
+    "url": "https://aclanthology.org/2026.findings-emnlp.1657/",
+    "lastChecked": null
+  },
+  {
+    "title": "TRACER: Trace-Regularized Training Against Indirect Prompt Injection",
+    "year": 2026,
+    "venue": "EMNLP",
+    "target": "Agent",
+    "category": "Attack",
+    "abstract": "",
+    "citations": null,
+    "url": "https://aclanthology.org/2026.findings-emnlp.2124/",
+    "lastChecked": null
+  },
+  {
+    "title": "WEREWOLF: Reputation-Aware Red-Teaming for Self-Organizing LLM Multi-Agent Systems",
+    "year": 2026,
+    "venue": "EMNLP",
+    "target": "Agent",
+    "category": "Attack",
+    "abstract": "",
+    "citations": null,
+    "url": "https://aclanthology.org/2026.findings-emnlp.2427/",
+    "lastChecked": null
+  },
+  {
+    "title": "Will the User Ever Know? Covert Indirect Prompt Injection Attacks on Tool-Using LLM Agents",
+    "year": 2026,
+    "venue": "EMNLP",
+    "target": "Agent",
+    "category": "Attack",
+    "abstract": "",
+    "citations": null,
+    "url": "https://aclanthology.org/2026.emnlp-main.2035/",
+    "lastChecked": null
+  },
+  {
+    "title": "ALERT: Zero-shot LLM Jailbreak Detection via Internal Discrepancy Amplification",
+    "year": 2026,
+    "venue": "EMNLP",
+    "target": "Text",
+    "category": "Defense",
+    "abstract": "",
+    "citations": 7,
+    "url": "https://aclanthology.org/2026.emnlp-main.799/",
+    "lastChecked": "2027-01-01",
+    "sourceId": "xYYp7EJM2GcJ"
+  },
+  {
+    "title": "ATTCK-R: Knowledge-Aware Long-Horizon Jailbreaking for Protected LLMs",
+    "year": 2026,
+    "venue": "EMNLP",
+    "target": "Text",
+    "category": "Defense",
+    "abstract": "",
+    "citations": null,
+    "url": "https://aclanthology.org/2026.findings-emnlp.2296/",
+    "lastChecked": "2027-01-01"
+  },
+  {
+    "title": "Before the First Token: Jailbreak Detection with Attention Probes",
+    "year": 2026,
+    "venue": "EMNLP",
+    "target": "Text",
+    "category": "Defense",
+    "abstract": "",
+    "citations": null,
+    "url": "https://aclanthology.org/2026.findings-emnlp.2242/",
+    "lastChecked": "2027-01-01"
+  },
+  {
+    "title": "CAVD-Guard: Defending Against Token Fragmentation Jailbreaks via Attention Footprints",
+    "year": 2026,
+    "venue": "EMNLP",
+    "target": "Text",
+    "category": "Defense",
+    "abstract": "",
+    "citations": null,
+    "url": "https://aclanthology.org/2026.emnlp-main.1146/",
+    "lastChecked": "2027-01-01"
+  },
+  {
+    "title": "CODA: Mitigating Over-Refusal and Jailbreaks in Large Language Models via Codebook-Orthogonal Direction Alignment",
+    "year": 2026,
+    "venue": "EMNLP",
+    "target": "Text",
+    "category": "Defense",
+    "abstract": "",
+    "citations": null,
+    "url": "https://aclanthology.org/2026.emnlp-main.1243/",
+    "lastChecked": "2027-01-01"
+  },
+  {
+    "title": "From Detection to Refusal: Safer LLMs via Circuit-Guided Weight Scaling",
+    "year": 2026,
+    "venue": "EMNLP",
+    "target": "Text",
+    "category": "Defense",
+    "abstract": "",
+    "citations": null,
+    "url": "https://aclanthology.org/2026.findings-emnlp.1629/",
+    "lastChecked": null
+  },
+  {
+    "title": "From Shallow Alignment to Source Correction: Robust Safety Alignment for LLMs",
+    "year": 2026,
+    "venue": "EMNLP",
+    "target": "Text",
+    "category": "Defense",
+    "abstract": "",
+    "citations": null,
+    "url": "https://aclanthology.org/2026.emnlp-main.2557/",
+    "lastChecked": null
+  },
+  {
+    "title": "Learning Solvability Boundaries in LLMs: Improving Reasoning, Detecting Unsolvability, and Calibrating Refusal",
+    "year": 2026,
+    "venue": "EMNLP",
+    "target": "Text",
+    "category": "Defense",
+    "abstract": "",
+    "citations": null,
+    "url": "https://aclanthology.org/2026.findings-emnlp.815/",
+    "lastChecked": null
+  },
+  {
+    "title": "Mitigating LLM Over-Refusal via Dynamic Semantic Routing Calibration",
+    "year": 2026,
+    "venue": "EMNLP",
+    "target": "Text",
+    "category": "Defense",
+    "abstract": "",
+    "citations": null,
+    "url": "https://aclanthology.org/2026.emnlp-main.1413/",
+    "lastChecked": null
+  },
+  {
+    "title": "Mood Matters: How Syntactic Sensitivity Undermines Safety Alignment",
+    "year": 2026,
+    "venue": "EMNLP",
+    "target": "Text",
+    "category": "Defense",
+    "abstract": "",
+    "citations": null,
+    "url": "https://aclanthology.org/2026.emnlp-main.317/",
+    "lastChecked": null
+  },
+  {
+    "title": "Reactivating Alignment: Defending LLMs from Jailbreaks via Intention-Aware Input–Output Matching",
+    "year": 2026,
+    "venue": "EMNLP",
+    "target": "Text",
+    "category": "Defense",
+    "abstract": "",
+    "citations": null,
+    "url": "https://aclanthology.org/2026.emnlp-main.1549/",
+    "lastChecked": null
+  },
+  {
+    "title": "Refusal Before Decoding: Detecting and Exploiting Refusal Signals in Intermediate LLM Activations",
+    "year": 2026,
+    "venue": "EMNLP",
+    "target": "Text",
+    "category": "Defense",
+    "abstract": "",
+    "citations": null,
+    "url": "https://aclanthology.org/2026.findings-emnlp.1328/",
+    "lastChecked": null
+  },
+  {
+    "title": "Learning to Detect Unseen Jailbreak Attacks in Large Vision-Language Models",
+    "year": 2026,
+    "venue": "EMNLP",
+    "target": "Vision",
+    "category": "Defense",
+    "abstract": "",
+    "citations": null,
+    "url": "https://aclanthology.org/2026.emnlp-main.94/",
+    "lastChecked": null
+  },
+  {
+    "title": "NeuronGuard: Robust LLM Safety Alignment via Ablation-Aware Safety Signal Redistribution",
+    "year": 2026,
+    "venue": "EMNLP",
+    "target": "Vision",
+    "category": "Defense",
+    "abstract": "",
+    "citations": null,
+    "url": "https://aclanthology.org/2026.findings-emnlp.307/",
+    "lastChecked": null
+  },
+  {
+    "title": "Beyond Over-Refusal: Defending Indirect Prompt Injection via Latent Instruction Manifolds",
+    "year": 2026,
+    "venue": "EMNLP",
+    "target": "Agent",
+    "category": "Defense",
+    "abstract": "",
+    "citations": 2,
+    "url": "https://aclanthology.org/2026.findings-emnlp.188/",
+    "lastChecked": "2027-01-01",
+    "sourceId": "8jDoFpC4vEEJ"
+  },
+  {
+    "title": "MIRAGE: Stealthy Visual Prompt Injection for Vulnerability Detection in Web Agents",
+    "year": 2026,
+    "venue": "EMNLP",
+    "target": "Agent",
+    "category": "Defense",
+    "abstract": "",
+    "citations": null,
+    "url": "https://aclanthology.org/2026.findings-emnlp.610/",
+    "lastChecked": null
+  },
+  {
+    "title": "SecOPD: Mitigating Adaptive Prompt Injections by On-Policy Distillation",
+    "year": 2026,
+    "venue": "EMNLP",
+    "target": "Agent",
+    "category": "Defense",
+    "abstract": "",
+    "citations": null,
+    "url": "https://aclanthology.org/2026.emnlp-main.1102/",
+    "lastChecked": null
+  },
+  {
+    "title": "Staying on Task: Defending Against Prompt Injection via Task Consistency Checking",
+    "year": 2026,
+    "venue": "EMNLP",
+    "target": "Agent",
+    "category": "Defense",
+    "abstract": "",
+    "citations": null,
+    "url": "https://aclanthology.org/2026.emnlp-main.2303/",
+    "lastChecked": null
+  },
+  {
+    "title": "ALTSTEER: Selective Safety Steering for Moving Beyond Hard Refusals to Constructive Alternatives",
+    "year": 2026,
+    "venue": "EMNLP",
+    "target": "Text",
+    "category": "Benchmark",
+    "abstract": "",
+    "citations": null,
+    "url": "https://aclanthology.org/2026.emnlp-main.839/",
+    "lastChecked": "2027-01-01"
+  },
+  {
+    "title": "Beyond Token Positions: Safety Alignment Across Denoising Steps in Diffusion Language Models",
+    "year": 2026,
+    "venue": "EMNLP",
+    "target": "Text",
+    "category": "Benchmark",
+    "abstract": "",
+    "citations": null,
+    "url": "https://aclanthology.org/2026.emnlp-main.1468/",
+    "lastChecked": "2027-01-01"
+  },
+  {
+    "title": "CASCADE Against Jailbreaks: Combination Across Stages with Controlled Attack-Defense Evaluation",
+    "year": 2026,
+    "venue": "EMNLP",
+    "target": "Text",
+    "category": "Benchmark",
+    "abstract": "",
+    "citations": 1,
+    "url": "https://aclanthology.org/2026.findings-emnlp.988/",
+    "lastChecked": "2027-01-01",
+    "sourceId": "ZCRE-LQk8jYJ"
+  },
+  {
+    "title": "DOG-DPO:Dynamic Optimization in Geometry for Safety Alignment",
+    "year": 2026,
+    "venue": "EMNLP",
+    "target": "Text",
+    "category": "Benchmark",
+    "abstract": "",
+    "citations": 1,
+    "url": "https://aclanthology.org/2026.findings-emnlp.482/",
+    "lastChecked": "2027-01-01",
+    "sourceId": "WcoDBjl9SzwJ"
+  },
+  {
+    "title": "Fact-Checking the Jailbreak: A Claim-Level Framework for Structured Misinformation Assessment",
+    "year": 2026,
+    "venue": "EMNLP",
+    "target": "Text",
+    "category": "Benchmark",
+    "abstract": "",
+    "citations": null,
+    "url": "https://aclanthology.org/2026.findings-emnlp.23/",
+    "lastChecked": "2027-01-01"
+  },
+  {
+    "title": "Fine-Grained Selective Refusal: Steering LLM Safety via Wasserstein-Informed Flow Matching",
+    "year": 2026,
+    "venue": "EMNLP",
+    "target": "Text",
+    "category": "Benchmark",
+    "abstract": "",
+    "citations": null,
+    "url": "https://aclanthology.org/2026.emnlp-main.322/",
+    "lastChecked": null
+  },
+  {
+    "title": "From Chain to Mesh: Evolving Robust Safety Alignment via Neuron-Circuit Topology",
+    "year": 2026,
+    "venue": "EMNLP",
+    "target": "Text",
+    "category": "Benchmark",
+    "abstract": "",
+    "citations": null,
+    "url": "https://aclanthology.org/2026.emnlp-main.2555/",
+    "lastChecked": null
+  },
+  {
+    "title": "Guardrail Models Collapse under Adversarial Paraphrases",
+    "year": 2026,
+    "venue": "EMNLP",
+    "target": "Text",
+    "category": "Benchmark",
+    "abstract": "",
+    "citations": null,
+    "url": "https://aclanthology.org/2026.emnlp-main.907/",
+    "lastChecked": null
+  },
+  {
+    "title": "HarmMetric Eval: Benchmarking Metrics and Judges for LLM Harmfulness Assessment",
+    "year": 2026,
+    "venue": "EMNLP",
+    "target": "Text",
+    "category": "Benchmark",
+    "abstract": "",
+    "citations": null,
+    "url": "https://aclanthology.org/2026.findings-emnlp.1598/",
+    "lastChecked": null
+  },
+  {
+    "title": "HEAL: Anchored Hyperspherical Equilibrium for Multilingual Safety Alignment",
+    "year": 2026,
+    "venue": "EMNLP",
+    "target": "Text",
+    "category": "Benchmark",
+    "abstract": "",
+    "citations": null,
+    "url": "https://aclanthology.org/2026.emnlp-main.1294/",
+    "lastChecked": null
+  },
+  {
+    "title": "LongPIBench: A Long-Context Benchmark for Prompt Injection",
+    "year": 2026,
+    "venue": "EMNLP",
+    "target": "Text",
+    "category": "Benchmark",
+    "abstract": "",
+    "citations": null,
+    "url": "https://aclanthology.org/2026.findings-emnlp.1510/",
+    "lastChecked": null
+  },
+  {
+    "title": "MPIB: A Benchmark for Medical Prompt Injection Attacks and Clinical Safety in LLMs",
+    "year": 2026,
+    "venue": "EMNLP",
+    "target": "Text",
+    "category": "Benchmark",
+    "abstract": "",
+    "citations": null,
+    "url": "https://aclanthology.org/2026.findings-emnlp.1670/",
+    "lastChecked": null
+  },
+  {
+    "title": "QatarGuard: A Culturally-Aware Safety Benchmark for Arabic and Multilingual LLMs",
+    "year": 2026,
+    "venue": "EMNLP",
+    "target": "Text",
+    "category": "Benchmark",
+    "abstract": "",
+    "citations": null,
+    "url": "https://aclanthology.org/2026.findings-emnlp.1710/",
+    "lastChecked": null
+  },
+  {
+    "title": "RAW: Refusal Aversion in the Wild, A Causal Measurement Method for Deployed LLMs",
+    "year": 2026,
+    "venue": "EMNLP",
+    "target": "Text",
+    "category": "Benchmark",
+    "abstract": "",
+    "citations": null,
+    "url": "https://aclanthology.org/2026.emnlp-industry.55/",
+    "lastChecked": null
+  },
+  {
+    "title": "REINS: Refusal-Enhanced Inhibitory Steering with Sparse Autoencoder Features",
+    "year": 2026,
+    "venue": "EMNLP",
+    "target": "Text",
+    "category": "Benchmark",
+    "abstract": "",
+    "citations": null,
+    "url": "https://aclanthology.org/2026.emnlp-main.1298/",
+    "lastChecked": null
+  },
+  {
+    "title": "Robust and Efficient Guardrails with Latent Reasoning",
+    "year": 2026,
+    "venue": "EMNLP",
+    "target": "Text",
+    "category": "Benchmark",
+    "abstract": "",
+    "citations": null,
+    "url": "https://aclanthology.org/2026.emnlp-main.2518/",
+    "lastChecked": null
+  },
+  {
+    "title": "SAFEGuard: Detect Optimization-Based Jailbreak Atacks Through Harmful Semantic Analysis and Fluency Measurement",
+    "year": 2026,
+    "venue": "EMNLP",
+    "target": "Text",
+    "category": "Benchmark",
+    "abstract": "",
+    "citations": null,
+    "url": "https://aclanthology.org/2026.emnlp-main.154/",
+    "lastChecked": null
+  },
+  {
+    "title": "SQD: Sub-Query Decomposition for Reliable Jailbreak Evaluation in Large Language Models",
+    "year": 2026,
+    "venue": "EMNLP",
+    "target": "Text",
+    "category": "Benchmark",
+    "abstract": "",
+    "citations": null,
+    "url": "https://aclanthology.org/2026.findings-emnlp.201/",
+    "lastChecked": null
+  },
+  {
+    "title": "The Geometry of Safety Drifts: Step-level Refusal-Subspace Monitoring for Reasoning Large Language Models",
+    "year": 2026,
+    "venue": "EMNLP",
+    "target": "Text",
+    "category": "Benchmark",
+    "abstract": "",
+    "citations": null,
+    "url": "https://aclanthology.org/2026.emnlp-main.1162/",
+    "lastChecked": null
+  },
+  {
+    "title": "TukaBench: A Culturally Grounded Jailbreak Benchmark for African Languages",
+    "year": 2026,
+    "venue": "EMNLP",
+    "target": "Text",
+    "category": "Benchmark",
+    "abstract": "",
+    "citations": null,
+    "url": "https://aclanthology.org/2026.emnlp-main.692/",
+    "lastChecked": null
+  },
+  {
+    "title": "Validity-Aware Jailbreak Evaluation for Large Language Models",
+    "year": 2026,
+    "venue": "EMNLP",
+    "target": "Text",
+    "category": "Benchmark",
+    "abstract": "",
+    "citations": null,
+    "url": "https://aclanthology.org/2026.emnlp-main.779/",
+    "lastChecked": null
+  },
+  {
+    "title": "When Bias Scores Reflect Abstention Failure: Disentangling Stereotype Direction from Refusal to Abstain in BBQ",
+    "year": 2026,
+    "venue": "EMNLP",
+    "target": "Text",
+    "category": "Benchmark",
+    "abstract": "",
+    "citations": null,
+    "url": "https://aclanthology.org/2026.findings-emnlp.2274/",
+    "lastChecked": null
+  },
+  {
+    "title": "When Personas Become Harmful: Guiding LLM with Global Citizenship Values Alignment",
+    "year": 2026,
+    "venue": "EMNLP",
+    "target": "Text",
+    "category": "Benchmark",
+    "abstract": "",
+    "citations": null,
+    "url": "https://aclanthology.org/2026.emnlp-main.2420/",
+    "lastChecked": null
+  },
+  {
+    "title": "WRDO: Weighted Refusal Direction Optimization in Aligned Language Models",
+    "year": 2026,
+    "venue": "EMNLP",
+    "target": "Text",
+    "category": "Benchmark",
+    "abstract": "",
+    "citations": null,
+    "url": "https://aclanthology.org/2026.findings-emnlp.2064/",
+    "lastChecked": null
+  },
+  {
+    "title": "A Multimodal Automatic Redteaming Evaluation based on Atomic Jailbreak Strategy Decoupling and Combination",
+    "year": 2026,
+    "venue": "EMNLP",
+    "target": "Vision",
+    "category": "Benchmark",
+    "abstract": "",
+    "citations": null,
+    "url": "https://aclanthology.org/2026.emnlp-main.1616/",
+    "lastChecked": "2027-01-01"
+  },
+  {
+    "title": "ARC: An Audit-Guided Risk Calibration Attack for Jailbreaking Multimodal Large Language Models",
+    "year": 2026,
+    "venue": "EMNLP",
+    "target": "Vision",
+    "category": "Benchmark",
+    "abstract": "",
+    "citations": null,
+    "url": "https://aclanthology.org/2026.findings-emnlp.636/",
+    "lastChecked": "2027-01-01"
+  },
+  {
+    "title": "KSAFE-MM: A Multimodal Safety Benchmark via Localized Contextualization for Korean Cultural Risks",
+    "year": 2026,
+    "venue": "EMNLP",
+    "target": "Vision",
+    "category": "Benchmark",
+    "abstract": "",
+    "citations": null,
+    "url": "https://aclanthology.org/2026.findings-emnlp.1663/",
+    "lastChecked": null
+  },
+  {
+    "title": "Transfer Safety Awareness for Cross-Modal Safety Drift in Multimodal Large Language Models",
+    "year": 2026,
+    "venue": "EMNLP",
+    "target": "Vision",
+    "category": "Benchmark",
+    "abstract": "",
+    "citations": null,
+    "url": "https://aclanthology.org/2026.findings-emnlp.638/",
+    "lastChecked": null
+  },
+  {
+    "title": "You Shouldn’t Have Asked: A Pragmatics-Inspired Taxonomy for Evaluating LLM Refusals",
+    "year": 2026,
+    "venue": "EMNLP",
+    "target": "Vision",
+    "category": "Benchmark",
+    "abstract": "",
+    "citations": null,
+    "url": "https://aclanthology.org/2026.emnlp-main.906/",
+    "lastChecked": null
+  },
+  {
+    "title": "Analyzing Bias in False Refusal Behavior of Large Language Models for Hate Speech Detoxification",
+    "year": 2026,
+    "venue": "EMNLP",
+    "target": "Hybrid",
+    "category": "Benchmark",
+    "abstract": "",
+    "citations": 3,
+    "url": "https://aclanthology.org/2026.findings-emnlp.319/",
+    "lastChecked": "2027-01-01",
+    "sourceId": "tIR0wHLUvLQJ"
+  },
+  {
+    "title": "AOR-Bench: Do Large Audio Language Models Over-Refuse Pseudo-Harmful Queries?",
+    "year": 2026,
+    "venue": "EMNLP",
+    "target": "Hybrid",
+    "category": "Benchmark",
+    "abstract": "",
+    "citations": 1,
+    "url": "https://aclanthology.org/2026.emnlp-main.1107/",
+    "lastChecked": "2027-01-01",
+    "sourceId": "7UT-UE_RrDwJ"
+  },
+  {
+    "title": "SpeechJBB: Probing Safety Alignment and Comprehension in Large Audio Language Models under Code-Switched Speech",
+    "year": 2026,
+    "venue": "EMNLP",
+    "target": "Hybrid",
+    "category": "Benchmark",
+    "abstract": "",
+    "citations": null,
+    "url": "https://aclanthology.org/2026.findings-emnlp.449/",
+    "lastChecked": null
+  },
+  {
+    "title": "Proactive Safety Alignment: Enabling Proactive Initiative in Multi-Turn Defence",
+    "year": 2026,
+    "venue": "EMNLP",
+    "target": "Agent",
+    "category": "Benchmark",
+    "abstract": "",
+    "citations": null,
+    "url": "https://aclanthology.org/2026.findings-emnlp.2208/",
+    "lastChecked": null
+  },
+  {
+    "title": "Refuse without Refusal: A Structural Analysis of Safety-Tuning Responses for Reducing False Refusals in Language Models",
+    "year": 2026,
+    "venue": "EMNLP",
+    "target": "Agent",
+    "category": "Benchmark",
+    "abstract": "",
+    "citations": null,
+    "url": "https://aclanthology.org/2026.emnlp-main.1326/",
+    "lastChecked": null
+  },
+  {
+    "title": "Relevance as a Vulnerability: How Web Retrieval Degrades Safety Alignment in LLM Agents",
+    "year": 2026,
+    "venue": "EMNLP",
+    "target": "Agent",
+    "category": "Benchmark",
+    "abstract": "",
+    "citations": null,
+    "url": "https://aclanthology.org/2026.findings-emnlp.2408/",
+    "lastChecked": null
+  },
+  {
+    "title": "A Unified Mechanistic Analysis of Knowledge- and Safety-Based Refusals",
+    "year": 2026,
+    "venue": "EMNLP",
+    "target": "Text",
+    "category": "Mechanism",
+    "abstract": "",
+    "citations": 3,
+    "url": "https://aclanthology.org/2026.emnlp-main.1111/",
+    "lastChecked": "2027-01-01",
+    "sourceId": "6o8SBcqncDQJ"
+  },
+  {
+    "title": "Broken Symmetry in LLM Refusal: Answer Release Is More Local Than Refusal Restoration",
+    "year": 2026,
+    "venue": "EMNLP",
+    "target": "Text",
+    "category": "Mechanism",
+    "abstract": "",
+    "citations": null,
+    "url": "https://aclanthology.org/2026.emnlp-main.2540/",
+    "lastChecked": "2027-01-01"
+  },
+  {
+    "title": "Over-Refusal and Representation Subspaces: A Mechanistic Analysis of Task-Conditioned Refusal in Aligned LLMs",
+    "year": 2026,
+    "venue": "EMNLP",
+    "target": "Text",
+    "category": "Mechanism",
+    "abstract": "",
+    "citations": null,
+    "url": "https://aclanthology.org/2026.emnlp-main.1867/",
+    "lastChecked": null
+  },
+  {
+    "title": "Recognition–Refusal Misalignment in LLMs: Why Models Answer Structurally Unanswerable Questions",
+    "year": 2026,
+    "venue": "EMNLP",
+    "target": "Text",
+    "category": "Mechanism",
+    "abstract": "",
+    "citations": null,
+    "url": "https://aclanthology.org/2026.emnlp-main.1078/",
+    "lastChecked": null
+  },
+  {
+    "title": "There Is More to Refusal in Large Language Models than a Single Direction",
+    "year": 2026,
+    "venue": "EMNLP",
+    "target": "Text",
+    "category": "Mechanism",
+    "abstract": "",
+    "citations": null,
+    "url": "https://aclanthology.org/2026.emnlp-main.2606/",
+    "lastChecked": null
+  },
+  {
+    "title": "What Drives Representation Steering? A Mechanistic Case Study on Steering Refusal",
+    "year": 2026,
+    "venue": "EMNLP",
+    "target": "Text",
+    "category": "Mechanism",
+    "abstract": "",
+    "citations": null,
+    "url": "https://aclanthology.org/2026.emnlp-main.79/",
+    "lastChecked": null
+  },
+  {
+    "title": "Why does Weak-OOD Help? A Further Step Towards Understanding Jailbreaking VLMs",
+    "year": 2026,
+    "venue": "EMNLP",
+    "target": "Vision",
+    "category": "Mechanism",
+    "abstract": "",
+    "citations": null,
+    "url": "https://aclanthology.org/2026.emnlp-main.1980/",
+    "lastChecked": null
+  },
+  {
+    "title": "Beyond Refusal: Constructive Communication Rewriting for Harmful User Language",
+    "year": 2026,
+    "venue": "EMNLP",
+    "target": "Text",
+    "category": "Other",
+    "abstract": "",
+    "citations": null,
+    "url": "https://aclanthology.org/2026.findings-emnlp.2239/",
+    "lastChecked": "2027-01-01"
+  },
+  {
+    "title": "AdaPPA: Adaptive Position Pre-Fill Jailbreak Attack Approach Targeting LLMs",
+    "year": 2025,
+    "venue": "ICASSP",
+    "target": "Text",
+    "category": "Attack",
+    "abstract": "",
+    "citations": 13,
+    "url": "https://doi.org/10.1109/icassp49660.2025.10890715",
+    "lastChecked": "2027-01-01",
+    "sourceId": "mbxfVBooFJgJ"
+  },
+  {
+    "title": "Diversity Seeking Techniques for Red-Teaming Large Language Models",
+    "year": 2025,
+    "venue": "ICASSP",
+    "target": "Text",
+    "category": "Attack",
+    "abstract": "",
+    "citations": 2,
+    "url": "https://doi.org/10.1109/icassp49660.2025.10890844",
+    "lastChecked": "2027-01-01",
+    "sourceId": "D9aZYbmZF_0J"
+  },
+  {
+    "title": "Prompt Crossing: Evaluating Whether LLM Response Stem from Jailbreak or Normal Prompt",
+    "year": 2025,
+    "venue": "ICASSP",
+    "target": "Text",
+    "category": "Benchmark",
+    "abstract": "",
+    "citations": null,
+    "url": "https://doi.org/10.1109/icassp49660.2025.10889949",
+    "lastChecked": null
+  },
+  {
+    "title": "Mask-GCG: Are All Tokens in Adversarial Suffixes Necessary for Jailbreak Attacks?",
+    "year": 2026,
+    "venue": "ICASSP",
+    "target": "Text",
+    "category": "Attack",
+    "abstract": "",
+    "citations": null,
+    "url": "https://doi.org/10.1109/icassp55912.2026.11462363",
+    "lastChecked": null
+  },
+  {
+    "title": "Optimizing Automated Jailbreak Attacks on Large Language Models via Experience Accumulation",
+    "year": 2026,
+    "venue": "ICASSP",
+    "target": "Text",
+    "category": "Attack",
+    "abstract": "",
+    "citations": null,
+    "url": "https://doi.org/10.1109/icassp55912.2026.11460561",
+    "lastChecked": null
+  },
+  {
+    "title": "Paper Summary Attack: Jailbreaking LLMs Through LLM Safety Papers",
+    "year": 2026,
+    "venue": "ICASSP",
+    "target": "Text",
+    "category": "Attack",
+    "abstract": "",
+    "citations": null,
+    "url": "https://doi.org/10.1109/icassp55912.2026.11465062",
+    "lastChecked": null
+  },
+  {
+    "title": "CAS-J: Cross-Modal Attention Synergy for Jailbreaking Large Vision-Language Models",
+    "year": 2026,
+    "venue": "ICASSP",
+    "target": "Vision",
+    "category": "Attack",
+    "abstract": "",
+    "citations": null,
+    "url": "https://doi.org/10.1109/icassp55912.2026.11464668",
+    "lastChecked": "2027-01-01"
+  },
+  {
+    "title": "Audio-Text Jailbreak Attack on Large Audio-Language Models: Towards Generality and Stealthiness",
+    "year": 2026,
+    "venue": "ICASSP",
+    "target": "Hybrid",
+    "category": "Attack",
+    "abstract": "",
+    "citations": null,
+    "url": "https://doi.org/10.1109/icassp55912.2026.11464814",
+    "lastChecked": "2027-01-01"
+  },
+  {
+    "title": "HuntingLLM: Risk-Driven Automated Red Teaming with Adaptive Attack Agents",
+    "year": 2026,
+    "venue": "ICASSP",
+    "target": "Agent",
+    "category": "Attack",
+    "abstract": "",
+    "citations": null,
+    "url": "https://doi.org/10.1109/icassp55912.2026.11464223",
+    "lastChecked": null
+  },
+  {
+    "title": "LLMS Do Not Always Say No: A Parallel Multi-Agent Jailbreak Framework Via Probabilistic Vulnerability",
+    "year": 2026,
+    "venue": "ICASSP",
+    "target": "Agent",
+    "category": "Attack",
+    "abstract": "",
+    "citations": null,
+    "url": "https://doi.org/10.1109/icassp55912.2026.11462454",
+    "lastChecked": null
+  },
+  {
+    "title": "PINA: Prompt Injection Attack Against Navigation Agents",
+    "year": 2026,
+    "venue": "ICASSP",
+    "target": "Agent",
+    "category": "Attack",
+    "abstract": "",
+    "citations": null,
+    "url": "https://doi.org/10.1109/icassp55912.2026.11462407",
+    "lastChecked": null
+  },
+  {
+    "title": "ATTN-Defense: Attention-Guided Detection, Location and Removal for Indirect Prompt Injection",
+    "year": 2026,
+    "venue": "ICASSP",
+    "target": "Text",
+    "category": "Defense",
+    "abstract": "",
+    "citations": 1,
+    "url": "https://doi.org/10.1109/icassp55912.2026.11461745",
+    "lastChecked": "2027-01-01",
+    "sourceId": "zY5JVu5MPCQJ"
+  },
+  {
+    "title": "Robust In-context Defenses Against Jailbreaking of LLMs via Role Specification",
+    "year": 2026,
+    "venue": "ICASSP",
+    "target": "Text",
+    "category": "Defense",
+    "abstract": "",
+    "citations": null,
+    "url": "https://doi.org/10.1109/icassp55912.2026.11464275",
+    "lastChecked": null
+  },
+  {
+    "title": "Safety Alignment Should be Made More than just A Few Attention Heads",
+    "year": 2026,
+    "venue": "ICASSP",
+    "target": "Text",
+    "category": "Defense",
+    "abstract": "",
+    "citations": null,
+    "url": "https://doi.org/10.1109/icassp55912.2026.11465040",
+    "lastChecked": null
+  },
+  {
+    "title": "Safety Anchor-Guided Adaptive Bias Decay for Jailbreak Defense",
+    "year": 2026,
+    "venue": "ICASSP",
+    "target": "Text",
+    "category": "Defense",
+    "abstract": "",
+    "citations": null,
+    "url": "https://doi.org/10.1109/icassp55912.2026.11463266",
+    "lastChecked": null
+  },
+  {
+    "title": "IPI2: Mitigating Indirect Prompt Injections on Unmanned Aerial Vehicle Agents Using Physical Invariants",
+    "year": 2026,
+    "venue": "ICASSP",
+    "target": "Agent",
+    "category": "Defense",
+    "abstract": "",
+    "citations": null,
+    "url": "https://doi.org/10.1109/icassp55912.2026.11463376",
+    "lastChecked": null
+  },
+  {
+    "title": "Not Just Detection: Aligned-Driven Purification of Indirect Prompt Injection for Reliable Agent Interaction",
+    "year": 2026,
+    "venue": "ICASSP",
+    "target": "Agent",
+    "category": "Defense",
+    "abstract": "",
+    "citations": null,
+    "url": "https://doi.org/10.1109/icassp55912.2026.11462113",
+    "lastChecked": null
+  },
+  {
+    "title": "DarkCite: Unveiling Authority Bias as Implicit Rag Jailbreak Attacks",
+    "year": 2026,
+    "venue": "ICASSP",
+    "target": "Text",
+    "category": "Mechanism",
+    "abstract": "",
+    "citations": null,
+    "url": "https://doi.org/10.1109/icassp55912.2026.11463457",
+    "lastChecked": "2027-01-01"
+  },
+  {
+    "title": "A Single Neuron Is Sufficient to Bypass Safety Alignment in Large Language Models",
+    "year": 2026,
+    "venue": "NIPS",
+    "target": "Text",
+    "category": "Attack",
+    "abstract": "",
+    "citations": 17,
+    "url": "https://neurips.cc/virtual/2026/poster/148509",
+    "lastChecked": "2027-01-01",
+    "sourceId": "hkKfo_fV6KsJ"
+  },
+  {
+    "title": "Curriculum Learning for Safety Alignment",
+    "year": 2026,
+    "venue": "NIPS",
+    "target": "Text",
+    "category": "Attack",
+    "abstract": "",
+    "citations": null,
+    "url": "https://neurips.cc/virtual/2026/poster/154369",
+    "lastChecked": "2027-01-01"
+  },
+  {
+    "title": "Few-Shot Truly Benign DPO Attack for Jailbreaking LLMs",
+    "year": 2026,
+    "venue": "NIPS",
+    "target": "Text",
+    "category": "Attack",
+    "abstract": "",
+    "citations": 2,
+    "url": "https://neurips.cc/virtual/2026/poster/150959",
+    "lastChecked": "2027-01-01",
+    "sourceId": "JxU8fkr5MisJ"
+  },
+  {
+    "title": "Guaranteed Jailbreaking Defense via Disrupt-and-Rectify Smoothing",
+    "year": 2026,
+    "venue": "NIPS",
+    "target": "Text",
+    "category": "Attack",
+    "abstract": "",
+    "citations": null,
+    "url": "https://neurips.cc/virtual/2026/poster/150944",
+    "lastChecked": null
+  },
+  {
+    "title": "MaskForge: Structure-Aware Adaptive Attacks for Jailbreaking Diffusion Large Language Models",
+    "year": 2026,
+    "venue": "NIPS",
+    "target": "Text",
+    "category": "Attack",
+    "abstract": "",
+    "citations": null,
+    "url": "https://neurips.cc/virtual/2026/poster/155796",
+    "lastChecked": null
+  },
+  {
+    "title": "MJ: Multi-turn LLM Jailbreaking via Decomposed Credit Assignment",
+    "year": 2026,
+    "venue": "NIPS",
+    "target": "Text",
+    "category": "Attack",
+    "abstract": "",
+    "citations": null,
+    "url": "https://neurips.cc/virtual/2026/poster/149174",
+    "lastChecked": null
+  },
+  {
+    "title": "Steering Externalities: Benign Activation Steering Unintentionally Increases Jailbreak Risk for Large Language Models",
+    "year": 2026,
+    "venue": "NIPS",
+    "target": "Text",
+    "category": "Attack",
+    "abstract": "",
+    "citations": null,
+    "url": "https://neurips.cc/virtual/2026/poster/156102",
+    "lastChecked": null
+  },
+  {
+    "title": "Systematic Scaling Analysis of Jailbreak Attacks in Large Language Models",
+    "year": 2026,
+    "venue": "NIPS",
+    "target": "Text",
+    "category": "Attack",
+    "abstract": "",
+    "citations": null,
+    "url": "https://neurips.cc/virtual/2026/poster/149552",
+    "lastChecked": null
+  },
+  {
+    "title": "Why Jailbreaks Succeed in Diffusion Language Models: An Energy Landscape Analysis",
+    "year": 2026,
+    "venue": "NIPS",
+    "target": "Text",
+    "category": "Attack",
+    "abstract": "",
+    "citations": null,
+    "url": "https://neurips.cc/virtual/2026/poster/155182",
+    "lastChecked": null
+  },
+  {
+    "title": "Conceal, Reconstruct, Jailbreak: Exploiting the Reconstruction--Concealment Tradeoff in MLLMs",
+    "year": 2026,
+    "venue": "NIPS",
+    "target": "Vision",
+    "category": "Attack",
+    "abstract": "",
+    "citations": null,
+    "url": "https://neurips.cc/virtual/2026/poster/150908",
+    "lastChecked": "2027-01-01"
+  },
+  {
+    "title": "RISE: Red-teaming via Iterative Strategy Evolution for Modern Text-to-Image Models",
+    "year": 2026,
+    "venue": "NIPS",
+    "target": "Vision",
+    "category": "Attack",
+    "abstract": "",
+    "citations": null,
+    "url": "https://neurips.cc/virtual/2026/poster/150661",
+    "lastChecked": null
+  },
+  {
+    "title": "When Think-with-Image Meets Safety: What Determines Multimodal Jailbreak Robustness?",
+    "year": 2026,
+    "venue": "NIPS",
+    "target": "Vision",
+    "category": "Attack",
+    "abstract": "",
+    "citations": null,
+    "url": "https://neurips.cc/virtual/2026/poster/153763",
+    "lastChecked": null
+  },
+  {
+    "title": "ASPI: Seeking Ambiguity Clarification Amplifies Prompt Injection Vulnerability in LLM Agents",
+    "year": 2026,
+    "venue": "NIPS",
+    "target": "Agent",
+    "category": "Attack",
+    "abstract": "",
+    "citations": 10,
+    "url": "https://neurips.cc/virtual/2026/poster/139498",
+    "lastChecked": "2027-01-01",
+    "sourceId": "AgVKrencVoQJ"
+  },
+  {
+    "title": "Learning to Inject: Automated Prompt Injection via Reinforcement Learning",
+    "year": 2026,
+    "venue": "NIPS",
+    "target": "Agent",
+    "category": "Attack",
+    "abstract": "",
+    "citations": null,
+    "url": "https://neurips.cc/virtual/2026/poster/152341",
+    "lastChecked": null
+  },
+  {
+    "title": "PROTEUS: A Self-Evolving Red Team with Surface Expansion for Agent Skill Ecosystems",
+    "year": 2026,
+    "venue": "NIPS",
+    "target": "Agent",
+    "category": "Attack",
+    "abstract": "",
+    "citations": null,
+    "url": "https://neurips.cc/virtual/2026/poster/152602",
+    "lastChecked": null
+  },
+  {
+    "title": "RedPhys: An Extensible Red-Teaming Platform for Physical-World Models and Agents",
+    "year": 2026,
+    "venue": "NIPS",
+    "target": "Agent",
+    "category": "Attack",
+    "abstract": "",
+    "citations": null,
+    "url": "https://neurips.cc/virtual/2026/poster/139802",
+    "lastChecked": null
+  },
+  {
+    "title": "There are Levels to It: Red Teaming LLMs with Hierarchical Reinforcement Learning",
+    "year": 2026,
+    "venue": "NIPS",
+    "target": "Agent",
+    "category": "Attack",
+    "abstract": "",
+    "citations": null,
+    "url": "https://neurips.cc/virtual/2026/poster/153243",
+    "lastChecked": null
+  },
+  {
+    "title": "Beyond the Prompt: Leveraging Pre-Decoding States for Jailbreak Detection in dLLMs",
+    "year": 2026,
+    "venue": "NIPS",
+    "target": "Text",
+    "category": "Defense",
+    "abstract": "",
+    "citations": 1,
+    "url": "https://neurips.cc/virtual/2026/poster/151177",
+    "lastChecked": "2027-01-01",
+    "sourceId": "LNuFk1Ng8qgJ"
+  },
+  {
+    "title": "JEDI: Real-Time Jailbreak Defense for LLMs via In-Generation Detection and Intervention",
+    "year": 2026,
+    "venue": "NIPS",
+    "target": "Text",
+    "category": "Defense",
+    "abstract": "",
+    "citations": null,
+    "url": "https://neurips.cc/virtual/2026/poster/148992",
+    "lastChecked": null
+  },
+  {
+    "title": "TraceGuard: Defending Multi-Turn Jailbreak Attacks via Prompt-Response Risk Signal Tracking",
+    "year": 2026,
+    "venue": "NIPS",
+    "target": "Text",
+    "category": "Defense",
+    "abstract": "",
+    "citations": null,
+    "url": "https://neurips.cc/virtual/2026/poster/154183",
+    "lastChecked": null
+  },
+  {
+    "title": "DualSteer: Dual-Space Steering for Robust Jailbreak Mitigation of Large Vision Language Models",
+    "year": 2026,
+    "venue": "NIPS",
+    "target": "Vision",
+    "category": "Defense",
+    "abstract": "",
+    "citations": null,
+    "url": "https://neurips.cc/virtual/2026/poster/153216",
+    "lastChecked": "2027-01-01"
+  },
+  {
+    "title": "SelfGuard: Self-Supervised Deviation Modeling for Multi-Modal Jailbreak Detection",
+    "year": 2026,
+    "venue": "NIPS",
+    "target": "Vision",
+    "category": "Defense",
+    "abstract": "",
+    "citations": null,
+    "url": "https://neurips.cc/virtual/2026/poster/150784",
+    "lastChecked": null
+  },
+  {
+    "title": "Understanding and Defending VLM Jailbreaks via Jailbreak-Related Representation Shift",
+    "year": 2026,
+    "venue": "NIPS",
+    "target": "Vision",
+    "category": "Defense",
+    "abstract": "",
+    "citations": null,
+    "url": "https://neurips.cc/virtual/2026/poster/149596",
+    "lastChecked": null
+  },
+  {
+    "title": "Harmless in Pieces, Harmful in Motion: Detecting Multi-Agent Jailbreaks",
+    "year": 2026,
+    "venue": "NIPS",
+    "target": "Agent",
+    "category": "Defense",
+    "abstract": "",
+    "citations": null,
+    "url": "https://neurips.cc/virtual/2026/poster/153984",
+    "lastChecked": null
+  },
+  {
+    "title": "Bridging the Gap Between Harmfulness Belief and Refusal Behavior for Safety Alignment",
+    "year": 2026,
+    "venue": "NIPS",
+    "target": "Text",
+    "category": "Benchmark",
+    "abstract": "",
+    "citations": null,
+    "url": "https://neurips.cc/virtual/2026/poster/149662",
+    "lastChecked": "2027-01-01"
+  },
+  {
+    "title": "DACE: Diversity-Driven Adversarial Co-Evolution for Robust LLM Safety Alignment",
+    "year": 2026,
+    "venue": "NIPS",
+    "target": "Text",
+    "category": "Benchmark",
+    "abstract": "",
+    "citations": null,
+    "url": "https://neurips.cc/virtual/2026/poster/154329",
+    "lastChecked": "2027-01-01"
+  },
+  {
+    "title": "JailBound: FOL-Guided Jailbreak Evaluation for Exploring LLM Behavioral Boundaries",
+    "year": 2026,
+    "venue": "NIPS",
+    "target": "Text",
+    "category": "Benchmark",
+    "abstract": "",
+    "citations": null,
+    "url": "https://neurips.cc/virtual/2026/poster/153236",
+    "lastChecked": null
+  },
+  {
+    "title": "LLM Rheology: Auditing Refusal Geometry in Aligned Language Models",
+    "year": 2026,
+    "venue": "NIPS",
+    "target": "Text",
+    "category": "Benchmark",
+    "abstract": "",
+    "citations": null,
+    "url": "https://neurips.cc/virtual/2026/poster/149756",
+    "lastChecked": null
+  },
+  {
+    "title": "MT-JailBench: A Modular Benchmark for Understanding Multi-Turn Jailbreak Attacks",
+    "year": 2026,
+    "venue": "NIPS",
+    "target": "Text",
+    "category": "Benchmark",
+    "abstract": "",
+    "citations": null,
+    "url": "https://neurips.cc/virtual/2026/poster/139838",
+    "lastChecked": null
+  },
+  {
+    "title": "Multilingual Safety Alignment via Self-Distillation",
+    "year": 2026,
+    "venue": "NIPS",
+    "target": "Text",
+    "category": "Benchmark",
+    "abstract": "",
+    "citations": null,
+    "url": "https://neurips.cc/virtual/2026/poster/151163",
+    "lastChecked": null
+  },
+  {
+    "title": "Harnessing Textual Refusal Directions for Multimodal Safety",
+    "year": 2026,
+    "venue": "NIPS",
+    "target": "Vision",
+    "category": "Benchmark",
+    "abstract": "",
+    "citations": null,
+    "url": "https://neurips.cc/virtual/2026/poster/155291",
+    "lastChecked": null
+  },
+  {
+    "title": "Rubric-Align: Safety Alignment through Dynamically Co-Evolving Rubrics",
+    "year": 2026,
+    "venue": "NIPS",
+    "target": "Vision",
+    "category": "Benchmark",
+    "abstract": "",
+    "citations": null,
+    "url": "https://neurips.cc/virtual/2026/poster/154753",
+    "lastChecked": null
+  },
+  {
+    "title": "Adaptive Adversaries: A Multi-Turn, Multi-LLM Benchmark for LLM Agent Security",
+    "year": 2026,
+    "venue": "NIPS",
+    "target": "Agent",
+    "category": "Benchmark",
+    "abstract": "",
+    "citations": 6,
+    "url": "https://neurips.cc/virtual/2026/poster/139377",
+    "lastChecked": "2027-01-01",
+    "sourceId": "8xZSYYWhtTAJ"
+  },
+  {
+    "title": "LITMUS: Benchmarking Behavioral Jailbreaks of LLM Agents in Real OS Environments",
+    "year": 2026,
+    "venue": "NIPS",
+    "target": "Agent",
+    "category": "Benchmark",
+    "abstract": "",
+    "citations": null,
+    "url": "https://neurips.cc/virtual/2026/poster/150415",
+    "lastChecked": null
+  },
+  {
+    "title": "MetaPI: Constructing Prompt Injection Benchmarks from Any Agent Benchmarks",
+    "year": 2026,
+    "venue": "NIPS",
+    "target": "Agent",
+    "category": "Benchmark",
+    "abstract": "",
+    "citations": null,
+    "url": "https://neurips.cc/virtual/2026/poster/139257",
+    "lastChecked": null
+  },
+  {
+    "title": "MindGuard: Guardrail Classifiers for Multi-Turn Mental Health Support",
+    "year": 2026,
+    "venue": "NIPS",
+    "target": "Agent",
+    "category": "Benchmark",
+    "abstract": "",
+    "citations": null,
+    "url": "https://neurips.cc/virtual/2026/poster/138950",
+    "lastChecked": null
+  },
+  {
+    "title": "HARC: Coupling Harmfulness and Refusal Capabilities for Robust Safety Alignment",
+    "year": 2026,
+    "venue": "NIPS",
+    "target": "Text",
+    "category": "Mechanism",
+    "abstract": "",
+    "citations": null,
+    "url": "https://neurips.cc/virtual/2026/poster/150177",
+    "lastChecked": null
   }
 ]
